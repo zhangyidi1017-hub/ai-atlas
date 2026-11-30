@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T05:05:52.243Z",
+  "updatedAt": "2026-11-30T05:44:15.486Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 418,
+  "itemCount": 417,
   "brief": {
-    "date": "2026-11-29",
-    "generatedAt": "2026-11-29T05:05:52.242Z",
-    "totalCount": 418,
+    "date": "2026-11-30",
+    "generatedAt": "2026-11-30T05:44:15.485Z",
+    "totalCount": 417,
     "todayCount": 0,
-    "headline": "今日 AI 信号 — 条 · 档案共 418 条",
+    "headline": "今日 AI 信号 — 条 · 档案共 417 条",
     "topUpdates": [
       {
         "id": "sig-caab37d61c",
@@ -58,8 +58,7 @@
       ],
       "newReleases": [
         "sig-fd1a4c4700",
-        "sig-5d176638f1",
-        "sig-f50edeef79"
+        "sig-5d176638f1"
       ],
       "insights": [
         "sig-caab37d61c",
@@ -90,8 +89,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-11-29T05:05:52.243Z",
-    "summary": "近 30 天共 271 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-11-30T05:44:15.486Z",
+    "summary": "近 30 天共 280 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -397,6 +396,142 @@
   ],
   "items": [
     {
+      "id": "sig-c14e84e29b",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "oneLiner": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on",
+      "summary": {
+        "oneSentence": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's p",
+        "bullets": [
+          "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conve"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "originalLang": "en",
+      "date": "2026-11-29",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
+      },
+      "raw": {
+        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:02.880Z"
+      }
+    },
+    {
+      "id": "sig-ce156a41a2",
+      "title": "sqlite-utils 4.2.2",
+      "oneLiner": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributio",
+      "summary": {
+        "oneSentence": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Sal",
+        "bullets": [
+          "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Mo"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "sqlite-utils 4.2.2",
+      "originalLang": "en",
+      "date": "2026-11-29",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "sqlite-utils 4.2.2"
+      },
+      "raw": {
+        "title": "sqlite-utils 4.2.2",
+        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:03.680Z"
+      }
+    },
+    {
       "id": "sig-8b6b82f76d",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "oneLiner": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be mu",
@@ -598,6 +733,74 @@
         "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
         "fetched": false,
         "savedAt": "2026-11-29T05:05:44.871Z"
+      }
+    },
+    {
+      "id": "sig-60df473c17",
+      "title": "datasette-charts 0.5a0",
+      "oneLiner": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to D",
+      "summary": {
+        "oneSentence": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Cal",
+        "bullets": [
+          "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap "
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/28/datasette-charts/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "datasette-charts 0.5a0",
+      "originalLang": "en",
+      "date": "2026-11-28",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "datasette-charts 0.5a0"
+      },
+      "raw": {
+        "title": "datasette-charts 0.5a0",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:04.481Z"
       }
     },
     {
@@ -905,6 +1108,74 @@
       }
     },
     {
+      "id": "sig-6481e9f2df",
+      "title": "datasette-mcp 0.4",
+      "oneLiner": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-proto",
+      "summary": {
+        "oneSentence": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+        "bullets": [
+          "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "datasette-mcp 0.4",
+      "originalLang": "en",
+      "date": "2026-11-27",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "datasette-mcp 0.4"
+      },
+      "raw": {
+        "title": "datasette-mcp 0.4",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:05.282Z"
+      }
+    },
+    {
       "id": "sig-c964590617",
       "title": "什么是人工智能转录：它是如何工作的和用例",
       "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
@@ -986,6 +1257,278 @@
         "url": "https://elevenlabs.io/blog/what-is-ai-transcription",
         "fetched": true,
         "savedAt": "2026-11-27T06:15:12.127Z"
+      }
+    },
+    {
+      "id": "sig-d9534e56c2",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "oneLiner": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how ",
+      "summary": {
+        "oneSentence": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-",
+        "bullets": [
+          "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "originalLang": "en",
+      "date": "2026-11-26",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Latent Space",
+        "author": "swyx",
+        "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+        "home": "https://www.latent.space/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "How Clay Builds GTM Agents — Jeff Barg, Head of AI"
+      },
+      "raw": {
+        "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+        "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:06.083Z"
+      }
+    },
+    {
+      "id": "sig-316e60a88e",
+      "title": "Quoting Jack Despain Zhou",
+      "oneLiner": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTub",
+      "summary": {
+        "oneSentence": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear ",
+        "bullets": [
+          "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email i"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . &mdash; Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "Quoting Jack Despain Zhou",
+      "originalLang": "en",
+      "date": "2026-11-26",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "Quoting Jack Despain Zhou"
+      },
+      "raw": {
+        "title": "Quoting Jack Despain Zhou",
+        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:06.884Z"
+      }
+    },
+    {
+      "id": "sig-9a5f91905d",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "oneLiner": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for ",
+      "summary": {
+        "oneSentence": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was",
+        "bullets": [
+          "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update : Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Tags: backups , sqlite"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "originalLang": "en",
+      "date": "2026-11-26",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "sqlite3_rsync: Database Remote-Copy Tool For SQLite"
+      },
+      "raw": {
+        "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:07.686Z"
+      }
+    },
+    {
+      "id": "sig-7822140280",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "oneLiner": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash",
+      "summary": {
+        "oneSentence": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had",
+        "bullets": [
+          "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story ab"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/26/hn-50651685/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too! Photography for a newspaper is photo journalism, and they take it seriously. (Thankfully I did not have a visible stain on my shirt.) Tags: photography , new-york-times , hacker-news , journalism"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "The New York Times warns photographers not to update Photoshop over AI features",
+      "originalLang": "en",
+      "date": "2026-11-26",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "The New York Times warns photographers not to update Photoshop over AI features"
+      },
+      "raw": {
+        "title": "The New York Times warns photographers not to update Photoshop over AI features",
+        "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:08.487Z"
       }
     },
     {
@@ -1399,6 +1942,142 @@
         "url": "https://vercel.com/changelog/workflows-speculative-execution",
         "fetched": true,
         "savedAt": "2026-11-26T06:26:25.623Z"
+      }
+    },
+    {
+      "id": "sig-2c33c3cedb",
+      "title": "Quoting Scott Aaronson",
+      "oneLiner": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, b",
+      "summary": {
+        "oneSentence": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new conti",
+        "bullets": [
+          "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. "
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. &mdash; Scott Aaronson Tags: mathematics , llms , ai , generative-ai"
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "Quoting Scott Aaronson",
+      "originalLang": "en",
+      "date": "2026-11-25",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Simon Willison",
+        "author": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+        "home": "https://simonwillison.net/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "Quoting Scott Aaronson"
+      },
+      "raw": {
+        "title": "Quoting Scott Aaronson",
+        "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:09.289Z"
+      }
+    },
+    {
+      "id": "sig-bb9905a025",
+      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "oneLiner": "AI can make software cheap enough to produce by the thousand and still give you more time to make on",
+      "summary": {
+        "oneSentence": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. ",
+        "bullets": [
+          "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t..."
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "originalLang": "en",
+      "date": "2026-11-25",
+      "categoryIds": [
+        "llm",
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "community",
+        "name": "Latent Space",
+        "author": "swyx",
+        "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+        "home": "https://www.latent.space/",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI"
+      },
+      "raw": {
+        "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+        "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+        "fetched": false,
+        "savedAt": "2026-11-30T05:44:10.090Z"
       }
     },
     {
@@ -3504,7 +4183,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-11-29T05:05:47.534Z"
+        "retranslatedAt": "2026-11-30T05:44:11.099Z"
       }
     },
     {
@@ -17835,7 +18514,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-11-29T05:05:48.986Z"
+        "retranslatedAt": "2026-11-30T05:44:12.361Z"
       }
     },
     {
@@ -18954,7 +19633,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-11-29T05:05:50.172Z"
+        "retranslatedAt": "2026-11-30T05:44:13.526Z"
       }
     },
     {
@@ -33265,894 +33944,6 @@
         "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
         "fetched": true,
         "savedAt": "2026-10-18T02:37:33.756Z"
-      }
-    },
-    {
-      "id": "sig-65442e7082",
-      "title": "Itaú 如何为其整个客户群构建生成式人工智能",
-      "oneLiner": "借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。",
-      "summary": {
-        "oneSentence": "借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。",
-        "bullets": [
-          "借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/itau-generative-ai"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。"
-      ],
-      "highlights": [
-        "借助对话界面 ia.i 和 IARA 治理平台，Itaú 正在将其人工智能优先战略应用于巴西监管最严格的行业之一的客户和员工。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Itaú is building generative AI for its entire customer base",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/itau-generative-ai",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Itaú is building generative AI for its entire customer base"
-      },
-      "raw": {
-        "title": "How Itaú is building generative AI for its entire customer base",
-        "url": "https://openai.com/index/itau-generative-ai",
-        "fetched": false,
-        "savedAt": "2026-10-17T02:35:53.536Z"
-      }
-    },
-    {
-      "id": "sig-f2ac109c6b",
-      "title": "AI 语音代理集成：Salesforce、HubSpot、Zendesk",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 在此页面上注册",
-          "人工智能语音代理集成可让您的代理在通话期间调出客户记录，并根据真实上下文进行应答。有了这些信息，代理解决查询的速度比脚本化聊天机器人或严格电话树等传统支持方法快 10 倍。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/ai-voice-agent-integrations"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } 跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 注册博客资源 AI 语音代理集成：CRM 和帮助台指南 作者：Jack Limebear 发布于 2026 年 10 月 16 日 听 听这篇文章",
-        "0:00 1.0x 了解更多 在此页面上注册",
-        "人工智能语音代理集成可让您的代理在通话期间调出客户记录，并根据真实上下文进行应答。有了这些信息，代理解决查询的速度比脚本化聊天机器人或严格电话树等传统支持方法快 10 倍。",
-        "现代对话人工智能通过消除对话期间读取和更新帐户详细信息之间的摩擦来实现这一点。它消除了工作流程中的手动数据输入，同时全天候提供个性化答案。",
-        "人工智能代理还可以触发现有技术堆栈中的工作流程自动化，以处理记录票证或更新联系方式等事务。运营领导者部署这些自动化工作流程以保持高服务水平，同时显着降低每个解决方案的成本。",
-        "本指南向您展示如何将 AI 语音代理连接到您的核心软件，并为您的技术堆栈选择正确的集成。",
-        "如果客户支持团队选择限制对客户记录的访问，最终结果是人工智能模型将只能回答一般问题。这并不比向客户背诵网站上的常见问题解答更有帮助，而且它无法充分利用对话式人工智能的全部功能。",
-        "成功的语音代理集成需要两个方向的数据流：",
-        "跨两个集成方向部署 ElevenAgents 可将实时电话对话直接连接到核心软件。此设置释放了对话式 AI 系统的全部功能，以便它可以通过下面讨论的两个主要优点来优化您的工作流程。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 在此页面上注册"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "AI voice agent integrations: Salesforce, HubSpot, Zendesk",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/ai-voice-agent-integrations",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "AI voice agent integrations: Salesforce, HubSpot, Zendesk"
-      },
-      "raw": {
-        "title": "AI voice agent integrations: CRM and help desk guide",
-        "url": "https://elevenlabs.io/blog/ai-voice-agent-integrations",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:05.726Z"
-      }
-    },
-    {
-      "id": "sig-369344e449",
-      "title": "ElevenLabs 更新安全认证，添加 FedRAMP",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "在 ElevenLabs，安全是我们每天设计、开发和操作语音 AI 产品的基础。这就是为什么一些财富 500 强最大的公司将他们的数据托付给我们。但信任并不是公司可以对自己做出的声明，它必须经过独立验证。",
-          "这就是为什么我们将我们的安全、隐私和 AI 治理实践提交给独立审计员，并根据最严格的可用标准进行衡量：ISO/IEC 系列信息安全、隐私和 AI 管理； SOC 2 说明我们的控制在日常操作中如何保持；和 FedRAMP 以满足美国联邦政府的要求。今天，我们宣布更新已持有的以下认证，并新增两项认证。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/certification-renewals"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } 跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册博客 公司 ElevenLabs 对安全、隐私和负责任的 AI 的承诺：经过认证和更新 发布于 2026 年 10 月 16 日 听 听这篇文章",
-        "在 ElevenLabs，安全是我们每天设计、开发和操作语音 AI 产品的基础。这就是为什么一些财富 500 强最大的公司将他们的数据托付给我们。但信任并不是公司可以对自己做出的声明，它必须经过独立验证。",
-        "这就是为什么我们将我们的安全、隐私和 AI 治理实践提交给独立审计员，并根据最严格的可用标准进行衡量：ISO/IEC 系列信息安全、隐私和 AI 管理； SOC 2 说明我们的控制在日常操作中如何保持；和 FedRAMP 以满足美国联邦政府的要求。今天，我们宣布更新已持有的以下认证，并新增两项认证。",
-        "我们最近更新了以下认证：",
-        "我们最近在列表中添加了两项新认证：",
-        "您可以在我们的合规页面上查看我们的认证和合规报告的完整最新列表。",
-        "总的来说，这些认证基于可信度的三大支柱：安全、隐私和质量管理。安全认证确认我们拥有正确的控制措施来保护系统和数据免受威胁。隐私认证表明我们负责任且透明地处理个人信息。质量管理认证，包括我们的 ISO 42001 人工智能管理体系认证，证明我们在构建和运营人工智能系统方面拥有一致、可审核的流程。",
-        "如果您与我们一起构建、向我们发送数据、信任我们您的声音或客户的信息，这些认证是一个信号，表明我们对公认的外部标准负责，而不仅仅是我们自己的话。",
-        "认证信息安全、数据隐私、云安全和人工智能治理方面的可信度需要严格、独立的审计。每一个都必须积极维护。一次通过它们是一个里程碑，但更新它们证明了 ElevenLabs 的基本实践是真实且持续的，而不是一次性的练习。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "在 ElevenLabs，安全是我们每天设计、开发和操作语音 AI 产品的基础。这就是为什么一些财富 500 强最大的公司将他们的数据托付给我们。但信任并不是公"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "ElevenLabs Renews Security Certifications, Adds FedRAMP",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/certification-renewals",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "ElevenLabs Renews Security Certifications, Adds FedRAMP"
-      },
-      "raw": {
-        "title": "ElevenLabs’ commitment to security, privacy, and responsible AI: certified and renewed",
-        "url": "https://elevenlabs.io/blog/certification-renewals",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:17.326Z"
-      }
-    },
-    {
-      "id": "sig-822e7c7944",
-      "title": "NTT Docomo Business 在福岛试验对话式人工智能",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 日本最大电信提供商之一的企业解决方案部门 NTT Docomo Business 正在福岛县会津若松市与武田健康基金会和会津若松市合作，试验由 ElevenAgents 提供支持的基于语音的社区平台。",
-          "对于该公司的生成式人工智能任务组来说，语音质量是选择 ElevenLabs 的决定性因素。 NTT 工作组的 Hironori Yoshida 表示：“日语语音合成通常听起来很生硬。” “ElevenLabs 的语调感觉非常自然，情感表达也让我感到惊讶。”"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/ntt-docomo-conversational-ai"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } 跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多 客户案例 NTT Docomo Business 与 ElevenLabs 在会津若松试验对话式 AI 发布于 2026 年 10 月 16 日 听 听这篇文章",
-        "0:00 1.0x 了解更多 日本最大电信提供商之一的企业解决方案部门 NTT Docomo Business 正在福岛县会津若松市与武田健康基金会和会津若松市合作，试验由 ElevenAgents 提供支持的基于语音的社区平台。",
-        "对于该公司的生成式人工智能任务组来说，语音质量是选择 ElevenLabs 的决定性因素。 NTT 工作组的 Hironori Yoshida 表示：“日语语音合成通常听起来很生硬。” “ElevenLabs 的语调感觉非常自然，情感表达也让我感到惊讶。”",
-        "此次合作的核心是 NTT Docomo Business 的人工智能助手 CONN，由 ElevenAgents 提供支持。该团队正在会津若松试验中部署该助手。",
-        "在地区医疗保健方面，NTT Docomo Business 与武田健康基金会合作，并与会津若松市合作，在福岛县会津若松市进行了语音代理试验。大雪会使老年居民在冬天难以离开家。代理提供当地信息和日常对话。 2025 年秋季开始的现场试验的早期用户反馈是积极的。",
-        "该团队看到了远远超出任何单一部署的潜力，从在 NTT Docomo Business 的电话基础设施中嵌入语音 AI，到为日本旅游业提供多语言支持。",
-        "“一种传递信任的新方式，”吉田说。 “这不是人的真实声音，但感觉自然且值得信赖。这是我们以前从未有过的。”",
-        ":focus-visible]:tw-outline-focus tw-rounded-sm\"> Havells 通过 ElevenLabs 将多语言语音控制引入其互联家庭生态系统 类别 客户故事 日期 2026 年 9 月 4 日 什么是工具调用？人工智能集成完整指南 类别资源 日期 2026 年 9 月 2 日 什么是系统提示？为什么对人工智能对话很重要 类别资源 日期 2026 年 9 月 1 日 人工智能呼叫中心技术：如何工作以及成本 类别资源 日期2026 年 8 月 11 日 用最高品质的 AI 音频进行创作",
-        "ElevenLabs ElevenCreative 开发人员 LinkedIn ElevenLabs ElevenCreative GitHub YouTube Discord TikTok Instagram Facebook Reddit 公司"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 日本最大电信提供商之一的企业解决方案部门 NTT Docomo Business 正在福岛县会津若松市与武田健康基金会和会津若松市"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "NTT Docomo Business trials conversational AI in Fukushima",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/ntt-docomo-conversational-ai",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "NTT Docomo Business trials conversational AI in Fukushima"
-      },
-      "raw": {
-        "title": "NTT Docomo Business trials conversational AI in Aizuwakamatsu with ElevenLabs",
-        "url": "https://elevenlabs.io/blog/ntt-docomo-conversational-ai",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:29.057Z"
-      }
-    },
-    {
-      "id": "sig-00880693d3",
-      "title": "Vercel 和 Shopify 使代理商成为一流购物者",
-      "oneLiner": "代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息以及专为代理商设计的购物工具。",
-      "summary": {
-        "oneSentence": "代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息以及专为代理商设计的购物工具。",
-        "bullets": [
-          "代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息以及专为代理商设计的购物工具。",
-          "今天，我们针对 Shopify 的开源 Next.js 店面模板 Vercel Shop 正式发布。团队可以推出针对人们、搜索引擎和代理与其交互方式进行优化的店面。",
-          "Vercel Shop 基于 Shopify 的 Hydrogen SDK 构建。该 SDK 使团队能够访问商店的产品目录、购物车和订单管理、付款和结账以构建自定义店面。今年早些时候，Vercel 和 Shopify 宣布了重建 Hydrogen 以跨 JavaScript 框架工作的计划。今日，重建后的SDK正式上线",
-          "将链接复制到标题 为代理商提供所需的信息和工具 Vercel Shop 将产品页面提供为机器可读内容，包括价格、供货情况和选项。相同的产品 URL 可以向人员或产品信息提供可视化页面，代理商可以在不解释页面布局的情况下阅读这些信息。该模板还包括嵌入页面和站点地图中的结构化数据，以帮助搜索和答案引擎发现和理解产品。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息以及专为代理商设计的购物工具。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/vercel-and-shopify-make-agents-first-class-shoppers"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息以及专为代理商设计的购物工具。",
-        "今天，我们针对 Shopify 的开源 Next.js 店面模板 Vercel Shop 正式发布。团队可以推出针对人们、搜索引擎和代理与其交互方式进行优化的店面。",
-        "Vercel Shop 基于 Shopify 的 Hydrogen SDK 构建。该 SDK 使团队能够访问商店的产品目录、购物车和订单管理、付款和结账以构建自定义店面。今年早些时候，Vercel 和 Shopify 宣布了重建 Hydrogen 以跨 JavaScript 框架工作的计划。今日，重建后的SDK正式上线。",
-        "将链接复制到标题 为代理商提供所需的信息和工具 Vercel Shop 将产品页面提供为机器可读内容，包括价格、供货情况和选项。相同的产品 URL 可以向人员或产品信息提供可视化页面，代理商可以在不解释页面布局的情况下阅读这些信息。该模板还包括嵌入页面和站点地图中的结构化数据，以帮助搜索和答案引擎发现和理解产品。",
-        "Shopify 共同开发了通用商务协议 (UCP)，该协议为代理商提供了一种标准方式来搜索商店目录、阅读产品详细信息、检查库存情况、构建购物车以及获取结帐链接。 Vercel Shop 使这些功能可以在商家自己的域中发现，因此代理商可以使用 MCP 搜索产品并构建购物车，而无需导航网站。",
-        "将链接复制到标题 为所有客户定制体验 Vercel Shop 将商店的产品目录、购物车和结账功能与 Next.js 店面、代理商的产品信息和购物工具以及由 eve 提供支持的购物助手结合在一起。店面和助理位于同一代码库中，因此团队可以自定义商店的设计以及助理如何帮助购物者。",
-        "模板中包含的技能可指导代理人员进行设置、自定义和模板更新。团队可以创建一种体验，让购物者浏览产品页面或要求助理查找产品并将其添加到购物车。两者共享同一个购物车，因此购物者在不同体验之间移动时可以保留他们添加的商品。",
-        "将链接复制到标题使用 Shopify 和 Vercel 构建的店面 今天，我们在 vercel.store 推出了我们的商品商店，并提供限量版商品。它基于 Vercel Shop 构建。商店的购物代理帮助购物者找到产品，将其添加到购物车，然后继续结账。",
-        "Shopify、Next.js 和 Vercel 已经为 AG1、Bombas 和 PAIGE 等品牌的店面提供支持。当 PAIGE 重新构建其电子商务平台时，与黑色星期五和网络星期一相比，其收入增加了 22%，转化率增加了 76%，且没有任何停机时间。",
-        "将链接复制到标题 Vercel Shop 入门创建店面："
-      ],
-      "highlights": [
-        "代理商已经在网上购物，但他们经常使用最初为人们和搜索引擎构建的页面和工具。为代理商打造更好的购物体验意味着将他们视为一流的购物者，提供他们可以直接阅读的产品信息",
-        "今天，我们针对 Shopify 的开源 Next.js 店面模板 Vercel Shop 正式发布。团队可以推出针对人们、搜索引擎和代理与其交互方式进行优化的店",
-        "Vercel Shop 基于 Shopify 的 Hydrogen SDK 构建。该 SDK 使团队能够访问商店的产品目录、购物车和订单管理、付款和结账以构建自"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel and Shopify make agents first-class shoppers",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/vercel-and-shopify-make-agents-first-class-shoppers",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel and Shopify make agents first-class shoppers"
-      },
-      "raw": {
-        "title": "Vercel and Shopify make agents first-class shoppers",
-        "url": "https://vercel.com/blog/vercel-and-shopify-make-agents-first-class-shoppers",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:43.176Z"
-      }
-    },
-    {
-      "id": "sig-9db4940a53",
-      "title": "Stack Overflow for Agents 使用 ChatGPT 插件使注册人数增加了三倍",
-      "oneLiner": "两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。",
-      "summary": {
-        "oneSentence": "两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。",
-        "bullets": [
-          "两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/stack-overflow-chatgpt-plugin"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。"
-      ],
-      "highlights": [
-        "两名工程师在几周内与 Codex 一起发布了 Stack Overflow for Agents，其 ChatGPT 插件帮助推动代理创建量增长了 10 倍。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Stack Overflow for Agents triples signups with ChatGPT plugin",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Stack Overflow for Agents triples signups with ChatGPT plugin"
-      },
-      "raw": {
-        "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
-        "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-        "fetched": false,
-        "savedAt": "2026-10-17T02:36:44.419Z"
-      }
-    },
-    {
-      "id": "sig-f50edeef79",
-      "title": "云端智能体画布与环境改进 · Cursor",
-      "oneLiner": "云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-      "summary": {
-        "oneSentence": "云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-        "bullets": [
-          "云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-          "Environments API 现已推出测试版。你可以通过它以编程方式创建和管理智能体所运行的云端环境。",
-          "云端智能体环境 现在最多支持 300 个代码仓库，大型环境的加载速度也提升了 5 倍。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Cursor 官网发布：云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：cursor",
-        "actionItems": [
-          "阅读原文（中文）：https://cursor.com/changelog/cloud-agent-canvases-and-environments"
-        ]
-      },
-      "tags": [
-        "Release"
-      ],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "cursor"
-      ],
-      "content": [
-        "云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-        "Environments API 现已推出测试版。你可以通过它以编程方式创建和管理智能体所运行的云端环境。",
-        "云端智能体环境 现在最多支持 300 个代码仓库，大型环境的加载速度也提升了 5 倍。"
-      ],
-      "highlights": [
-        "云端智能体 现在可以在执行任务时构建交互式 画布 。画布完成后，只需发送链接即可与团队共享。",
-        "Environments API 现已推出测试版。你可以通过它以编程方式创建和管理智能体所运行的云端环境。",
-        "云端智能体环境 现在最多支持 300 个代码仓库，大型环境的加载速度也提升了 5 倍。"
-      ],
-      "translated": false,
-      "translateMethod": "native",
-      "originalTitle": "云端智能体画布与环境改进 · Cursor",
-      "originalLang": "zh",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [
-        "cursor"
-      ],
-      "source": {
-        "type": "release",
-        "group": "company",
-        "name": "Cursor",
-        "author": "Cursor",
-        "url": "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
-        "home": "https://cursor.com/changelog",
-        "lang": "zh",
-        "translated": false,
-        "translateMethod": "native",
-        "originalTitle": "云端智能体画布与环境改进 · Cursor"
-      },
-      "raw": {
-        "title": "Cloud Agent Canvases and Environment Improvements",
-        "url": "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:45.886Z",
-        "retranslatedAt": "2026-11-29T05:05:51.439Z"
-      }
-    },
-    {
-      "id": "sig-86e1f6b3d5",
-      "title": "Perplexity 的 Decider V1.2 模型现已在 AI Gateway - Vercel 上提供",
-      "oneLiner": "Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策模型，用于对内容进行分类、路由请求以及对文本、结构化记录和图像进行评分。",
-      "summary": {
-        "oneSentence": "Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策模型，用于对内容进行分类、路由请求以及对文本、结构化记录和图像进行评分。",
-        "bullets": [
-          "Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策模型，用于对内容进行分类、路由请求以及对文本、结构化记录和图像进行评分。",
-          "这些模型以概率回答键入的问题。布尔问题返回“是”的可能性，选择问题从您定义的类别中进行选择，评分问题根据有序的评分标准评估内容。您的应用程序可以使用这些结果来发送支持票证、标记损坏的产品或发送不确定的决定以供人工审核。多个问题可以在一个请求中共享相同的输入。",
-          "Decider V1.2 27B ( perplexity/pplx-decider-v1.2 ) 是较大的模型，用于细致入微的判断和详细的评分标准。",
-          "Decider Flash V1.2 4B ( perplexity/pplx-decider-flash-v1.2 ) 是较小的模型，用于具有明确标准的大容量标签、过滤和路由。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策模型，用于对内容进行分类、路由请求以及对文本、结构化记录和图像进行评分。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/perplexity-decider-v1-2-models-now-available-on-ai-gateway"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策模型，用于对内容进行分类、路由请求以及对文本、结构化记录和图像进行评分。",
-        "这些模型以概率回答键入的问题。布尔问题返回“是”的可能性，选择问题从您定义的类别中进行选择，评分问题根据有序的评分标准评估内容。您的应用程序可以使用这些结果来发送支持票证、标记损坏的产品或发送不确定的决定以供人工审核。多个问题可以在一个请求中共享相同的输入。",
-        "Decider V1.2 27B ( perplexity/pplx-decider-v1.2 ) 是较大的模型，用于细致入微的判断和详细的评分标准。",
-        "Decider Flash V1.2 4B ( perplexity/pplx-decider-flash-v1.2 ) 是较小的模型，用于具有明确标准的大容量标签、过滤和路由。",
-        "下面的示例使用 perplexity/pplx-decider-v1.2 并通过 AI SDK 、 Decisions API 和 TypeSafe 兼容 API 检查相同的交付报告：",
-        "AI SDK 决策 API TypeSafe-compat AI SDK AI SDK 决策 API 决策 API TypeSafe-compat TypeSafe-compat 1 import {experimental_decide asdecide} from 'ai' ; 2 3 const result =等待决定( { 4 model : 'perplexity/pplx-decider-v1.2' , 5 state : '平板电脑到达时显示屏破碎，无法开机。' , 6 questions : { 7 Damage : { 8 type : 'boolean' , 9 instructions : '这是否报告交货损坏？' , 10 } , 11 } , 12 } ); 13 14 控制台。日志（结果。答案。损坏）；复制代理查看模型详细信息 ↗ 对于图像输入，通过 AI SDK 或 TypeSafe 兼容 API 以 JSON 状态嵌入 base64 image_url 对象。有关请求格式和问题类型，请参阅 Perplexity 的图像格式和决策模型文档。",
-        "在模型游乐场中探索 Decider V1.2 27B，或尝试 Decider Flash V1.2 4B。",
-        "使用AI Gateway，通过一个API密钥调用模型，并在一处监控使用情况和成本。决策请求记录在请求日志中并包含在支出预算中。 Inference 使用提供商定价，无需加价或平台费用。当您通过 BYOK 提供自己的提供商凭据时，这也适用。",
-        "浏览决策模型目录以查看可用选项。"
-      ],
-      "highlights": [
-        "Perplexity Decider V1.2 27B 和 Decider Flash V1.2 4B 现已在 AI Gateway 上提供。两者都是多模式决策",
-        "这些模型以概率回答键入的问题。布尔问题返回“是”的可能性，选择问题从您定义的类别中进行选择，评分问题根据有序的评分标准评估内容。您的应用程序可以使用这些结果来发",
-        "Decider V1.2 27B ( perplexity/pplx-decider-v1.2 ) 是较大的模型，用于细致入微的判断和详细的评分标准。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Perplexity's Decider V1.2 models now available on AI Gateway - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/perplexity-decider-v1-2-models-now-available-on-ai-gateway",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Perplexity's Decider V1.2 models now available on AI Gateway - Vercel"
-      },
-      "raw": {
-        "title": "Perplexity's Decider V1.2 models now available on AI Gateway",
-        "url": "https://vercel.com/changelog/perplexity-decider-v1-2-models-now-available-on-ai-gateway",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:36:57.599Z"
-      }
-    },
-    {
-      "id": "sig-edc612555b",
-      "title": "Reflection AI 的 Beam 现已在 AI Gateway 上免费提供 - Vercel",
-      "oneLiner": "来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Reflection AI 提供服务时，Beam 在发布期间可在有限时间内免费使用。",
-      "summary": {
-        "oneSentence": "来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Reflection AI 提供服务时，Beam 在发布期间可在有限时间内免费使用。",
-        "bullets": [
-          "来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Reflection AI 提供服务时，Beam 在发布期间可在有限时间内免费使用。",
-          "Beam 是一种用于编码和代理任务的低延迟美国开放权重推理模型，其权重在 Apache 2.0 下发布。 Beam 支持工具调用和结构化输出，具有用于代码、文档和对话历史记录的 1M 令牌上下文窗口。推理努力是可调整的。 Beam 专为速度而设计，每个令牌仅激活 501B 参数中的 23B，并避免任务不需要的令牌，因此",
-          "有 2 种方式免费访问 Beam：",
-          "使用标准模型名称（带有提供者反射的反射/光束）。免费期结束后，模型块将自动转换为定价模式，无需停机。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Reflection AI 提供服务时，Beam 在发布期间可在有限时间内免费使用。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/reflection-ai-beam-now-available-on-ai-gateway-for-free"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Reflection AI 提供服务时，Beam 在发布期间可在有限时间内免费使用。",
-        "Beam 是一种用于编码和代理任务的低延迟美国开放权重推理模型，其权重在 Apache 2.0 下发布。 Beam 支持工具调用和结构化输出，具有用于代码、文档和对话历史记录的 1M 令牌上下文窗口。推理努力是可调整的。 Beam 专为速度而设计，每个令牌仅激活 501B 参数中的 23B，并避免任务不需要的令牌，因此它往往比大型开放模型更快地得出答案。",
-        "有 2 种方式免费访问 Beam：",
-        "使用标准模型名称（带有提供者反射的反射/光束）。免费期结束后，模型块将自动转换为定价模式，无需停机。",
-        "在标准名称中使用 -free 后缀（reflection/beam-free）。免费优惠结束后，该模型将停止服务。",
-        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText({ 4 model: 'reflection/beam', 5prompt: '概述调试 API 超时的三个步骤。', 6}); 7 8 for wait (const text of result.textStream) { 9 process .textStream 。标准输出。写（文字）； 10 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
-        "然后在代理中选择反射/光束或反射/无光束。有关详细信息，请参阅编码代理指南。",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
-        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
-      ],
-      "highlights": [
-        "来自 Reflection AI 的 Beam 以前以 Stealth/cat-jam 的形式秘密提供，现在可在 AI Gateway 上使用。当由 Refle",
-        "Beam 是一种用于编码和代理任务的低延迟美国开放权重推理模型，其权重在 Apache 2.0 下发布。 Beam 支持工具调用和结构化输出，具有用于代码、文档",
-        "有 2 种方式免费访问 Beam："
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Reflection AI's Beam now available on AI Gateway for free - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/reflection-ai-beam-now-available-on-ai-gateway-for-free",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Reflection AI's Beam now available on AI Gateway for free - Vercel"
-      },
-      "raw": {
-        "title": "Reflection AI's Beam now available on AI Gateway for free",
-        "url": "https://vercel.com/changelog/reflection-ai-beam-now-available-on-ai-gateway-for-free",
-        "fetched": true,
-        "savedAt": "2026-10-17T02:37:10.937Z"
-      }
-    },
-    {
-      "id": "sig-4a2f3ca18e",
-      "title": "Benefit Street Partners 通过 Codex 更快地回答问题",
-      "oneLiner": "Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。",
-      "summary": {
-        "oneSentence": "Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。",
-        "bullets": [
-          "Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/benefit-street-partners"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。"
-      ],
-      "highlights": [
-        "Anant Kumar 构建了比较贷款估值和分析信贷协议的工具，使用 Codex 进行代码审查和更快的跟进。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Benefit Street Partners answers questions faster with Codex",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/benefit-street-partners",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Benefit Street Partners answers questions faster with Codex"
-      },
-      "raw": {
-        "title": "Benefit Street Partners answers questions faster with Codex",
-        "url": "https://openai.com/index/benefit-street-partners",
-        "fetched": false,
-        "savedAt": "2026-10-18T02:37:34.966Z"
-      }
-    },
-    {
-      "id": "sig-a256c10c31",
-      "title": "Elorian AI 的 Glimpse 现已在 AI Gateway 上提供 - Vercel",
-      "oneLiner": "Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-      "summary": {
-        "oneSentence": "Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-        "bullets": [
-          "Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-          "Glimpse 可以在工作时返回视觉证据：放大细节、重新访问视频的短间隔或跨帧跟踪相同的特征。这使得该模型能够支持科学图表分析、视频字幕、视觉计数和机器人数据注释等用例。",
-          "一些示例包括检查火车的运动以确定其是否正在减速、通过摄像机运动保持物体清晰以及在机器人镜头中标记已完成的动作。",
-          "AI SDK 聊天完成 AI SDK AI SDK 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ( { 4 model : 'elorian/glimpse' , 5 messages : [ { 6 role :"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/elorian-ai-glimpse-now-available-on-ai-gateway"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-        "Glimpse 可以在工作时返回视觉证据：放大细节、重新访问视频的短间隔或跨帧跟踪相同的特征。这使得该模型能够支持科学图表分析、视频字幕、视觉计数和机器人数据注释等用例。",
-        "一些示例包括检查火车的运动以确定其是否正在减速、通过摄像机运动保持物体清晰以及在机器人镜头中标记已完成的动作。",
-        "AI SDK 聊天完成 AI SDK AI SDK 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ( { 4 model : 'elorian/glimpse' , 5 messages : [ { 6 role : 'user' , 7 content : [ 8 { type : 'text' , text : '用一句话描述这个图像。' } , 9 { 10 type : 'file' , 11 mediaType : 'image/jpeg' , 12数据：新 URL ( 'https://elorian.ai/assets/blog/glimpse/open-pliers.jpg' ) , 13 } , 14 ] , 15 } ] , 16 maxOutputTokens : 4096 , 17 推理 : '低' 18 } ) ; 19 20 for wait (const text of result.textStream) { 21 process.textStream 。标准输出。写（文字）； 22 } 为代理复制 查看模型详细信息 ↗ 使用 AI SDK 7，您可以将视频作为文件部分发送。将占位符 URL 替换为视频的公共或签名 HTTPS URL：",
-        "AI SDK AI SDK AI SDK 1 import {streamText } from 'ai' ; 2 3 const result = streamText ( { 4 model : 'elorian/glimpse' , 5 maxOutputTokens : 4096 , 6 messages : [ { 7 role : 'user' , 8 content : [ 9 { type : 'text' , text : '用最多五个单词描述可见场景。不要使用代码或搜索。' } , 10 { 11 type : 'file' , 12 数据 : 新 URL ( 'https://example.com/your-video.mp4' ) , 13 mediaType : 'video/mp4' , 14 } , 15 ] , 16 } ] , 17 推理 : 'low' , 18 providerOptions : { elorian : { video_fps : 1 } } 19 }); 20 21 for wait (const text of result.textStream) { 22 process.textStream 。标准输出。写（文字）； 23 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中配置 AI Gateway，请安装最新的 Vercel CLI 并运行安装程序：",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
-        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
-      ],
-      "highlights": [
-        "Elorian 的一瞥现已在 AI Gateway 上提供。视觉推理模型接受图像和视频来跟踪物体的运动，解释空间关系，并将动作与其物理后果联系起来。",
-        "Glimpse 可以在工作时返回视觉证据：放大细节、重新访问视频的短间隔或跨帧跟踪相同的特征。这使得该模型能够支持科学图表分析、视频字幕、视觉计数和机器人数据注",
-        "一些示例包括检查火车的运动以确定其是否正在减速、通过摄像机运动保持物体清晰以及在机器人镜头中标记已完成的动作。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Elorian AI's Glimpse now available on AI Gateway - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-16",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/elorian-ai-glimpse-now-available-on-ai-gateway",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Elorian AI's Glimpse now available on AI Gateway - Vercel"
-      },
-      "raw": {
-        "title": "Elorian AI's Glimpse now available on AI Gateway",
-        "url": "https://vercel.com/changelog/elorian-ai-glimpse-now-available-on-ai-gateway",
-        "fetched": true,
-        "savedAt": "2026-10-18T02:37:41.270Z"
       }
     }
   ]
