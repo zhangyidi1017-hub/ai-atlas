@@ -1,74 +1,74 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T19:44:00.339Z",
+  "updatedAt": "2026-12-03T23:19:12.383Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 435,
+  "itemCount": 437,
   "brief": {
-    "date": "2026-12-02",
-    "generatedAt": "2026-12-02T19:44:00.338Z",
-    "totalCount": 435,
-    "todayCount": 5,
-    "headline": "今日 AI 信号 5 条 · 档案共 435 条",
+    "date": "2026-12-03",
+    "generatedAt": "2026-12-03T23:19:12.381Z",
+    "totalCount": 437,
+    "todayCount": 10,
+    "headline": "今日 AI 信号 10 条 · 档案共 437 条",
     "topUpdates": [
       {
-        "id": "sig-c0b156a083",
-        "title": "我们如何保护 Figma 的多人代理平台 | Figma 博客",
+        "id": "sig-92b4b5db79",
+        "title": "Vercel CDN 为框架添加缓存绕过规则",
         "stars": 4,
-        "oneLiner": "对不受信任的代码进行沙箱处理很常见，但授予其在共享文件中代表用户执行操作的权限则不然。以下是我们如何在 Figma Make 和 Figma 代理中隔离和限制代理。",
+        "oneLiner": "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
         "readMinutes": 5
       },
       {
-        "id": "sig-3a585d075c",
-        "title": "Vercel MCP 现在可以运行 AI 网关模型",
+        "id": "sig-cc1f9018dd",
+        "title": "在 Gemini API 中引入对话中指令",
         "stars": 4,
-        "oneLiner": "您现在可以使用 Vercel MCP 直接从代理运行 AI Gateway 模型。",
+        "oneLiner": "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
         "readMinutes": 5
       },
       {
-        "id": "sig-9ad1938fb7",
-        "title": "构建理解克里特岛方言的语音人工智能",
+        "id": "sig-37e2b0d2c2",
+        "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
         "stars": 4,
-        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "oneLiner": "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
         "readMinutes": 5
       },
       {
-        "id": "sig-472e764eb8",
-        "title": "在 ChatGPT 中为更多人带来点",
+        "id": "sig-4794c667a7",
+        "title": "如何防止设计系统中的漂移？ Figma 博客",
         "stars": 4,
-        "oneLiner": "现在有了 ChatGPT Plus，您将获得一位非常有能力、积极主动的助手。",
+        "oneLiner": "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
         "readMinutes": 5
       },
       {
-        "id": "sig-633efbe9ce",
-        "title": "SubQ Savant 1.4 现已在 AI Gateway - Vercel 上提供",
+        "id": "sig-cf4c73d793",
+        "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
         "stars": 4,
-        "oneLiner": "Subquadratic 的 SubQ Savant 1.4 现已在 AI Gateway 上提供。",
+        "oneLiner": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
         "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
-        "sig-c0b156a083",
-        "sig-3a585d075c",
-        "sig-9ad1938fb7",
-        "sig-472e764eb8",
-        "sig-633efbe9ce",
-        "sig-9085d1bb13"
+        "sig-92b4b5db79",
+        "sig-cc1f9018dd",
+        "sig-37e2b0d2c2",
+        "sig-4794c667a7",
+        "sig-cf4c73d793",
+        "sig-7269235ed2"
       ],
       "newReleases": [
         "sig-fd1a4c4700",
         "sig-5d176638f1"
       ],
       "insights": [
-        "sig-c0b156a083",
-        "sig-3a585d075c",
-        "sig-9ad1938fb7",
-        "sig-472e764eb8",
-        "sig-633efbe9ce",
-        "sig-9085d1bb13",
-        "sig-9facc2ff01",
-        "sig-ad221e6503"
+        "sig-92b4b5db79",
+        "sig-cc1f9018dd",
+        "sig-37e2b0d2c2",
+        "sig-4794c667a7",
+        "sig-cf4c73d793",
+        "sig-7269235ed2",
+        "sig-ec02305e0a",
+        "sig-bffaeb1110"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -89,8 +89,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-02T19:44:00.339Z",
-    "summary": "近 30 天共 286 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-03T23:19:12.382Z",
+    "summary": "近 30 天共 282 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -105,6 +105,78 @@
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-cc1f9018dd",
+      "title": "在 Gemini API 中引入对话中指令",
+      "oneLiner": "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+      "date": "2026-12-03",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-37e2b0d2c2",
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
+      "oneLiner": "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+      "date": "2026-12-03",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-cf4c73d793",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+      "oneLiner": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+      "date": "2026-12-03",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-7269235ed2",
+      "title": "双子座的 3 个假期趋势 — 以及尝试的提示",
+      "oneLiner": "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+      "date": "2026-12-03",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-ec02305e0a",
+      "title": "我们如何衡量一致性",
+      "oneLiner": "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估",
+      "date": "2026-12-03",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-66a22631f3",
+      "title": "Pillsbury 正在重新考虑获取其集体法律知识的途径",
+      "oneLiner": "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+      "date": "2026-12-03",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
     {
       "id": "sig-472e764eb8",
       "title": "在 ChatGPT 中为更多人带来点",
@@ -320,81 +392,867 @@
       "source": "Google AI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-9dddeb89e4",
-      "title": "通过代理和形式验证寻找更快的量子算法",
-      "oneLiner": "谢尔盖·希罗博科夫、本·贾德伯格和瑞安·巴布什",
-      "date": "2026-11-23",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google DeepMind",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-f8a4e02f42",
-      "title": "内部法律的互联智能",
-      "oneLiner": "观看 OpenAI 的 Stacey Wang 和 Craig Bruney、LECG 的 Mary O’Carroll 和 Cooley 的 Richard Segal 探索 AI 如何帮助内部法律团队连接业务环境、构建可重复使用的工作流",
-      "date": "2026-11-23",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-680b35173b",
-      "title": "Richpanel 帮助公司在 30 天内自动化实现 50% 的支持",
-      "oneLiner": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 支持代理配备工具和程序，并使用 GPT-6 Luna 进行对话。",
-      "date": "2026-11-23",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-de5cd1a6d5",
-      "title": "困惑与智慧",
-      "oneLiner": "作者：Jakub Pachocki，OpenAI 首席科学家",
-      "date": "2026-11-22",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-3ea993db7e",
-      "title": "打击对抗性蒸馏",
-      "oneLiner": "我们如何解决蒸馏的安全风险以及我们在加强整个行业的保障措施方面吸取的经验教训。",
-      "date": "2026-11-20",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-d15c456432",
-      "title": "Hebbia 通过 GPT-6 Astra 看到了金融研究的进步",
-      "oneLiner": "Hebbia 在 GPT-6 Astra 测试中看到了金融研究方面的进展。",
-      "date": "2026-11-20",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-92b4b5db79",
+      "title": "Vercel CDN 为框架添加缓存绕过规则",
+      "oneLiner": "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+      "summary": {
+        "oneSentence": "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+        "bullets": [
+          "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+          "绕过规则是通过 Build Output API 设置的，框架可使用该 API 生成具有 Vercel 函数、路由和缓存等平台功能的 Vercel 部署。",
+          ".vercel/output/config.json 1 { 2 \"version\" : 3 , 3 \"afterCacheBypass\" : [ 4 { 5 \"name\" : \"HTML Limited Bots\" , 6 \"hasAll\" : [ 7 { 8 \"type\" : \"request.header\" , ",
+          "Vercel 按顺序检查规则。如果规则匹配，Vercel 会绕过缓存并调用该函数，并使用 x-vercel-cache: BYPASS 提供响应。如果没有规则匹配，Vercel 将提供缓存页面。规则仅适用于预渲染页面，不适用于 API 路由或服务器渲染页面。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+        "绕过规则是通过 Build Output API 设置的，框架可使用该 API 生成具有 Vercel 函数、路由和缓存等平台功能的 Vercel 部署。",
+        ".vercel/output/config.json 1 { 2 \"version\" : 3 , 3 \"afterCacheBypass\" : [ 4 { 5 \"name\" : \"HTML Limited Bots\" , 6 \"hasAll\" : [ 7 { 8 \"type\" : \"request.header\" , 9 \"key\" : \"user-agent\" , 10 \"value\" : { \"re\" : \"Bingbot|Discordbot|Slackbot|Twitterbot|WhatsApp\" } 11 } , 12 { 13 \"type\" : \"cache.response.header\" , 14 \"key\" : \"x-has-head-metadata\" , 15 \"value\" : { \"eq\" : \"0\" } 16 } 17 ] 18 } 19 ] 20当缓存页面缺少元数据时，绕过 HTML 限制机器人的缓存",
+        "Vercel 按顺序检查规则。如果规则匹配，Vercel 会绕过缓存并调用该函数，并使用 x-vercel-cache: BYPASS 提供响应。如果没有规则匹配，Vercel 将提供缓存页面。规则仅适用于预渲染页面，不适用于 API 路由或服务器渲染页面。",
+        "Next.js 是第一个使用这些规则的框架。以前，在部分预渲染的页面上，Next.js 会绕过来自 HTML 限制机器人（例如 Bingbot 和 Slackbot）的每个请求的缓存。这些机器人需要完整的 <head> 元数据，而 Next.js 无法判断缓存的页面是否包含它。 Next.js 16.5 仅在元数据丢失时才会绕过，除了升级之外没有任何配置。在 nextjs.org 上，超过 70% 的请求现在都是缓存命中。",
+        "阅读 afterCacheBypass 文档来配置您的第一个规则。"
+      ],
+      "highlights": [
+        "框架现在可以添加 afterCacheBypass 规则，这些规则根据请求、缓存响应或两者的标头提供或绕过缓存页面。",
+        "绕过规则是通过 Build Output API 设置的，框架可使用该 API 生成具有 Vercel 函数、路由和缓存等平台功能的 Vercel 部署。",
+        ".vercel/output/config.json 1 { 2 \"version\" : 3 , 3 \"afterCacheBypass\" : [ 4 { 5 "
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel CDN adds cache bypass rules for frameworks",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel CDN adds cache bypass rules for frameworks"
+      },
+      "raw": {
+        "title": "Vercel CDN adds cache bypass rules for frameworks",
+        "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:17:28.731Z"
+      }
+    },
+    {
+      "id": "sig-cc1f9018dd",
+      "title": "在 Gemini API 中引入对话中指令",
+      "oneLiner": "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+      "summary": {
+        "oneSentence": "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+        "bullets": [
+          "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+          "您的浏览器不支持音频元素。",
+          "今天，对话中系统指令和工具更改可通过 Interactions API 在 Gemini API 中预览。这使得代理可以在会话中适应新的规则和工具，而无需重新阅读整个对话或增加成本。",
+          "长期运行的代理通常会工作数十甚至数百轮。在此过程中，规则、权限和可用工具都会发生变化。到目前为止，您无法在不使缓存失效的情况下为模型提供新的系统指令或更新工具。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+        "您的浏览器不支持音频元素。",
+        "今天，对话中系统指令和工具更改可通过 Interactions API 在 Gemini API 中预览。这使得代理可以在会话中适应新的规则和工具，而无需重新阅读整个对话或增加成本。",
+        "长期运行的代理通常会工作数十甚至数百轮。在此过程中，规则、权限和可用工具都会发生变化。到目前为止，您无法在不使缓存失效的情况下为模型提供新的系统指令或更新工具。",
+        "开发人员通常依赖两种解决方法：",
+        "现在，交互 API 允许您通过系统指令或工具更改随时发送 system_input 步骤。它具有与顶级系统指令相同的权限，并且优先于用户消息，而较早的指令会保留缓存。",
+        "要在对话中发送指令，请在 previous_interaction_id 中传递上一回合的 ID，并将 system_input 步骤直接放在输入数组中的 user_input 之前。保持顶级 system_instruction 各轮不变，以便提示前缀在缓存中保持有效：",
+        "from google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) system_instruction = \"您是基础设施故障排除助理。\" turn1 = client.interactions.create( model=\"gemini-4-neon\", system_instruction=system_instruction, input=\"我们的服务延迟突然飙升。我应该先检查什么？\", ) Turn2 = client.interactions.create( model=\"gemini-4-neon\", previous_interaction_id=turn1.id, system_instruction=system_instruction, input=[ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": ( \"生产部署冻结现已激活。\" \"建议只读诊断，不允许进一步部署。\" ), } ], }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"给我部署新版本的命令。\", } ], }, ], ) print(turn2.output_text) 每个 system_input 作为自己的步骤附加到对话历史记录中，并与顶级 system_instruction 一起在会话的其余部分保持活动状态。涵盖不同主题的规则仍然有效。当较新的 system_input 与较早的指令发生冲突时，模型会优先使用最新的指令。",
+        "当您检索与 client.interactions.get(id=turn2.id) 的交互时，每个 system_input 步骤都会与 user_input 和 model_output 一起按顺序显示，从而使多回合代理跟踪易于审核和调试：",
+        "{ \"steps\": [ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": \"生产部署冻结现已激活。建议只读诊断，不允许进一步推出。\" } ] }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"给我部署新版本的命令。\" } ] }, { \"type\": \"model_output\", \"content\": [ { \"type\": \"text\", \"text\": \"生产部署冻结处于活动状态，因此我们无法发布。以下是您可以运行的一些检查...\" } ] } ] } 由于 system_input 附加在当前回合边界，因此所有前面的令牌在回合之间保持相同，并重用提示缓存。您可以每回合直接在 user_input 之前发送一个 system_input 步骤，包含文本内容、工具更新或两者。"
+      ],
+      "highlights": [
+        "开发人员现在可以在对话过程中更新系统指令或工具，同时保持提示缓存完好无损。",
+        "您的浏览器不支持音频元素。",
+        "今天，对话中系统指令和工具更改可通过 Interactions API 在 Gemini API 中预览。这使得代理可以在会话中适应新的规则和工具，而无需重新阅"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Introducing mid-conversation instructions in the Gemini API"
+      },
+      "raw": {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:17:40.651Z"
+      }
+    },
+    {
+      "id": "sig-37e2b0d2c2",
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
+      "oneLiner": "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+      "summary": {
+        "oneSentence": "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+        "bullets": [
+          "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+          "您的浏览器不支持音频元素。",
+          "20 多年来，我们投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。为了让您及时了解我们的进展，我们定期汇总 Google 的最新人工智能新闻。",
+          "以下是我们 11 月份发布的一些人工智能公告的回顾。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+        "您的浏览器不支持音频元素。",
+        "20 多年来，我们投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。为了让您及时了解我们的进展，我们定期汇总 Google 的最新人工智能新闻。",
+        "以下是我们 11 月份发布的一些人工智能公告的回顾。",
+        "本月的头条新闻属于我们不断扩展的 Gemini 4 系列，我们介绍了 Gemini 4 Neon、Carbon 和 Hydrogen。这些模型旨在平衡快速执行与深度推理，可以解决从复杂编码和自主安全工作流程到快速完成日常任务的所有问题。我们还在 Genie 4 中通过实时世界生成添加了新的创意和空间前沿，并在 Gemini Omni 1.2 Flash 中扩展了视频创建。在我们的消费者生态系统中，Gemini 正在让日常生活变得更简单——在搜索中提供更丰富的响应，在 Google Workspace 中提供虚拟任务，并在 Pixel 10、Apple CarPlay 和我们的新型智能眼镜上提供免提便利。最后，我们在科学和基础设施方面取得了重大突破，扩大了我们的第八代 TPU 产品阵容，并展示了我们如何利用 AlphaGenome 加速疾病研究。",
+        "使用 Gemini 4 Neon 更快地完成复杂的工作。我们的最新模型将前沿智能与快速的端到端任务完成相结合，帮助您处理编码、深入研究和科学工作流程，而无需等待较慢的系统。 Neon 以 100 万个令牌上下文窗口为后盾，能够以无与伦比的精度处理电子表格、PDF 和高分辨率图像等密集文件。它现在通过 Google AI Studio 中的 Gemini API、Google Workspace 中的 Gemini、以及 Google AI Pro 和 Ultra 订阅者的 Gemini 应用程序和 Google Antigravity 中推出。",
+        "让 Gemini 4 Carbon 来完成您最艰巨的项目。 Gemini 4 Carbon——我们最强大的模型，可以帮助您完成最困难的长期项目和深入研究——现在可供开发人员、企业、科学家和消费者等使用。开发人员可以开始在 Google AI Studio 和 Android Studio 中使用 Carbon 进行构建，同时在 Google Antigravity 中提供新的 /swarm 预览，以便通过单一提示协调协作代理团队。如果您正在寻找灵感，请了解五位建造者已经使用 Gemini 4 Carbon 进行的创作。",
+        "使用 Gemini 4 Hydrogen 将尖端智能带入日常工作。 Gemini 4 Hydrogen 专为日常编码和代理工作流程的速度和效率而设计，在速度和智能方面实现了显着飞跃，在许多开发人员和企业工作流程中优于同类其他模型。对于那些运输软件，Gemini 4 Hydrogen 可以在四个可配置的思维级别上加快日常编码、调试和实时 Web 原型设计 - 单独运行或与 Carbon 等前沿模型一起运行。",
+        "与 Genie 4 一起走进互动世界。我们将通过更新的 Project Genie 体验向符合资格的 Google AI Ultra 订阅者开放 Genie 4（我们的实时世界生成模型）的访问权限。现在，您可以使用自然语言提示来动态控制环境 - 改变天气、添加角色以及听到自适应本地音频 - 与新的 Project Genie 代理合作，并在社区画廊中分享您的创作。此外，开发人员还可以在 Gemini API 和 Google AI Studio 中使用 Genie 4 进行构建，根据文本提示或参考图像以每秒 24 帧的速度生成连续的 720p 世界。",
+        "使用 Gemini Omni 1.2 Flash 生成更长、更一致的 AI 视频。 Gemini Omni 1.2 Flash 现已在 Gemini API 和 Gemini for Google Workspace 中全面推出，它引入了原生 15 秒视频创建、更强的视觉一致性和多轮对话式编辑，而成本却降低了 30%。您也无需成为开发人员即可尝试：任何拥有 Google 帐户或 Workspace 订阅的人每月都可以在 Google Vids 中免费生成最多三个 15 秒的 Omni 1.2 Flash 视频。"
+      ],
+      "highlights": [
+        "以下是我们 11 月份以来的一些重大更新的回顾，包括 Gemini 4 Neon、Carbon 和 Hydrogen 的发布。",
+        "您的浏览器不支持音频元素。",
+        "20 多年来，我们投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "The latest AI news we announced in November 2026",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "The latest AI news we announced in November 2026"
+      },
+      "raw": {
+        "title": "The latest AI news we announced in November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:17:53.048Z"
+      }
+    },
+    {
+      "id": "sig-4794c667a7",
+      "title": "如何防止设计系统中的漂移？ Figma 博客",
+      "oneLiner": "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+      "summary": {
+        "oneSentence": "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+        "bullets": [
+          "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+          "我职业生涯的大部分时间都在别人的设计系统中度过。十五年多来，我还没有开过一家像其主人想象的那样干净的图书馆。某处总会有一个独立的实例，或者一种本来应该是令牌但现在是十六进制值的颜色。",
+          "在很长一段时间里，这是可以控制的。大多数设计系统都有点混乱，但团队对系统足够了解，可以发现什么是非品牌的。工程师在规范中看到不熟悉的十六进制值，并知道用哪个标记替换它。设计师在评论中发现了错误的按钮，并且确切地知道如何修复它。这些都没有记录在案；该系统之所以有效，是因为使用该系统的人凭直觉知道当下什么是正确的。",
+          "考虑 Figma 中的按钮组件集。看起来不错——每个变体都通过了目视检查。但在此过程中，一些变体失去了变量绑定。边框、背景或标签颜色现在使用令牌引用所属的硬编码值。当你把这套东西交给代理人时，你就会遇到问题。使用 Figma 的 MCP 服务器 MCP 的长话短说：为什么上下文很重要以及如何让它发挥作用 Figma 的"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Figma 官网发布：生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+        "我职业生涯的大部分时间都在别人的设计系统中度过。十五年多来，我还没有开过一家像其主人想象的那样干净的图书馆。某处总会有一个独立的实例，或者一种本来应该是令牌但现在是十六进制值的颜色。",
+        "在很长一段时间里，这是可以控制的。大多数设计系统都有点混乱，但团队对系统足够了解，可以发现什么是非品牌的。工程师在规范中看到不熟悉的十六进制值，并知道用哪个标记替换它。设计师在评论中发现了错误的按钮，并且确切地知道如何修复它。这些都没有记录在案；该系统之所以有效，是因为使用该系统的人凭直觉知道当下什么是正确的。",
+        "考虑 Figma 中的按钮组件集。看起来不错——每个变体都通过了目视检查。但在此过程中，一些变体失去了变量绑定。边框、背景或标签颜色现在使用令牌引用所属的硬编码值。当你把这套东西交给代理人时，你就会遇到问题。使用 Figma 的 MCP 服务器 MCP 的长话短说：为什么上下文很重要以及如何让它发挥作用 Figma 的 MCP 服务器将您的设计决策带入编写代码的工具中，因此构建的内容实际上与设计的内容相匹配。以下是每个构建产品的人可以解锁的东西。",
+        "主要操作和选定的导航项今天可能使用相同的颜色，稍后会单独更改。匹配该颜色不会告诉代理想要使用哪个令牌。它需要绑定或其他上下文来解释颜色的作用。如果上下文中完全缺少状态或使用规则，代理可能会猜测组件应该如何表现。这个猜测看起来很合理——甚至不错——但仍然与团队已经做出的决定相矛盾。",
+        "从我们从设计到编码的那一刻起，潜在的偏差就开始了，并且使用卫生状况不佳的系统来使用人工智能可能会导致我们尚未发现的问题。也许缺失的绑定一直存在，但当代理参与时，它的传播速度会更快。解决方案就在设计系统清理工作中，许多团队一直都打算这样做。现在是开始的好时机。",
+        "想想当新工程师加入您的团队时会发生什么。在第一周，他们会问十几个问题。我们什么时候使用警告状态？为什么这个对话框只有一个主按钮？有人回复是因为他们立即知道答案，而不是因为他们引用了文档。在许多情况下，该文档并不存在。",
+        "将代理视为新工程师，只不过它不会问这些问题。代理只知道设计系统中的内容。如果没有记录的背景，它就会做出假设——而且在很多情况下，这是错误的。我从五个层面来思考这个背景：",
+        "有些上下文比其他上下文更容易记录。组件包很容易找到，但找到它们背后的决策通常需要一些挖掘。例如，虽然组件可能定义警告状态，但它没有解释何时在产品中使用它。该解释可能隐藏在旧的评论或规范中，团队只是将这条规则牢记在心。",
+        "我的经验法则：如果我在生成的工作中不断纠正相同的行为，我会检查该规则是否已记录，它是否到达代理，以及代理是否遵循它。如果规则缺失，我会记录该指导及其背后的原因，以便代理可以访问它。"
+      ],
+      "highlights": [
+        "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
+        "我职业生涯的大部分时间都在别人的设计系统中度过。十五年多来，我还没有开过一家像其主人想象的那样干净的图书馆。某处总会有一个独立的实例，或者一种本来应该是令牌但现",
+        "在很长一段时间里，这是可以控制的。大多数设计系统都有点混乱，但团队对系统足够了解，可以发现什么是非品牌的。工程师在规范中看到不熟悉的十六进制值，并知道用哪个标记"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How To Prevent Drift in Your Design System | Figma Blog",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "vertical-ui"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Figma",
+        "author": "Figma",
+        "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+        "home": "https://www.figma.com/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How To Prevent Drift in Your Design System | Figma Blog"
+      },
+      "raw": {
+        "title": "How to prevent drift in your design system",
+        "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:08.407Z"
+      }
+    },
+    {
+      "id": "sig-cf4c73d793",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+      "oneLiner": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+      "summary": {
+        "oneSentence": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+        "bullets": [
+          "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+          "NightFalcon 的调查结果证实了已修复的漏洞，其余漏洞被评估为良性。",
+          "追踪复杂工作流程中的漏洞 追踪复杂工作流程中的漏洞 使用 OpenAI 构建 NightFalcon 将 NightFalcon 发现结果转化为安全改进 下一步 追踪复杂工作流程中的漏洞 使用 OpenAI 构建 NightFalcon 将 NightFalcon 结果转化为安全改进 下一步 随着 AI 加速代码生成，",
+          "他们共同构建了 NightFalcon，这是一个由 AI 驱动的安全审查系统，该系统使用 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型组合。它审查了业务规则和权限如何在服务和存储库中保持，将潜在的漏洞与其影响的工作流程联系起来，以便工程师可以验证和修复它们。其结果是进行一次审查，"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/business/customer-stories/intuit"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+        "NightFalcon 的调查结果证实了已修复的漏洞，其余漏洞被评估为良性。",
+        "追踪复杂工作流程中的漏洞 追踪复杂工作流程中的漏洞 使用 OpenAI 构建 NightFalcon 将 NightFalcon 发现结果转化为安全改进 下一步 追踪复杂工作流程中的漏洞 使用 OpenAI 构建 NightFalcon 将 NightFalcon 结果转化为安全改进 下一步 随着 AI 加速代码生成，跨系统和工作流程控制漏洞变得更加困难。 Intuit 和 OpenAI 合作解决了许多公司面临的共同挑战：在跨服务和存储库的复杂业务工作流程中寻找安全缺陷。",
+        "他们共同构建了 NightFalcon，这是一个由 AI 驱动的安全审查系统，该系统使用 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型组合。它审查了业务规则和权限如何在服务和存储库中保持，将潜在的漏洞与其影响的工作流程联系起来，以便工程师可以验证和修复它们。其结果是进行一次审查，将跨服务的问题与其业务影响联系起来，为工程师提供理解问题和解决问题所需的背景、证据和重现步骤。",
+        "Intuit 报告称，在 NightFalcon 的使用过程中，系统发现的 87% 的漏洞已得到确认并已修复，其余的被评估为良性漏洞。",
+        "由于人工智能使团队能够更快地编写和更改代码，安全团队有更多的代码需要跟上。每个更改都会影响谁可以访问数据或业务规则的执行位置。一项功能可以通过其功能测试，但仍然会留下安全漏洞。",
+        "考虑一个报销工作流程，其中一个服务记录请求，另一个服务批准请求，第三个服务发送付款。如果系统不检查谁有权编辑请求，则一个用户可以将另一个人的批准金额从 50 美元更改为 500 美元。如果该更改没有触发新的批准，支付服务可能会将请求视为已批准并支付更高的金额。",
+        "除了像这样的审批失败之外，NightFalcon 还会查找授权差距、过多的权限和缺少身份验证的情况。它检查这些弱点如何影响整个业务工作流程，包括谁可以采取行动以及哪个服务应该执行每条规则。",
+        "跨产品和频繁发布手动调查这些连接需要大量的工程工作。 Intuit 构建 NightFalcon 是为了使这项工作更加常规化，并为工程师提供从查找到修复的更清晰的路径。",
+        "NightFalcon 将 Intuit 的应用知识与通过 Daybreak Blue 和 Daybreak Red 提供的 OpenAI 模型的网络功能相结合。他们共同构建了 Intuit 的初始实施、完善的代理指令、上下文工程和编排，以指导模型如何调查潜在的漏洞。"
+      ],
+      "highlights": [
+        "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
+        "NightFalcon 的调查结果证实了已修复的漏洞，其余漏洞被评估为良性。",
+        "追踪复杂工作流程中的漏洞 追踪复杂工作流程中的漏洞 使用 OpenAI 构建 NightFalcon 将 NightFalcon 发现结果转化为安全改进 下一步"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      },
+      "raw": {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:13.859Z"
+      }
+    },
+    {
+      "id": "sig-7269235ed2",
+      "title": "双子座的 3 个假期趋势 — 以及尝试的提示",
+      "oneLiner": "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+      "summary": {
+        "oneSentence": "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+        "bullets": [
+          "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+          "我们看到人们使用 Gemini 应用程序来管理他们的假期任务。您可以向双子座询问个性化的礼物创意、详细的旅行行程以及烹饪时的快速食材替换。这些工具可帮助您节省购物、计划和准备膳食的时间。您今天可以尝试这些提示，以在繁忙季节保持井井有条并减轻压力。",
+          "假期可能有很多事情需要处理。现在，人们正在向 Gemini 应用程序寻求帮助，以各种方式掌握一切。",
+          "为了了解本季全美最热门的话题是什么，我们查看了过去一个月的去标识化 Gemini 应用程序数据汇总 1 。三个节日主题脱颖而出：人们与双子座聊天，寻求礼品购买、旅行计划和厨房最后一刻食材交换的帮助。以下是数据显示的内容 - 加上一些提示，您可以尝试让自己的假期准备变得更容易一些。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+        "我们看到人们使用 Gemini 应用程序来管理他们的假期任务。您可以向双子座询问个性化的礼物创意、详细的旅行行程以及烹饪时的快速食材替换。这些工具可帮助您节省购物、计划和准备膳食的时间。您今天可以尝试这些提示，以在繁忙季节保持井井有条并减轻压力。",
+        "假期可能有很多事情需要处理。现在，人们正在向 Gemini 应用程序寻求帮助，以各种方式掌握一切。",
+        "为了了解本季全美最热门的话题是什么，我们查看了过去一个月的去标识化 Gemini 应用程序数据汇总 1 。三个节日主题脱颖而出：人们与双子座聊天，寻求礼品购买、旅行计划和厨房最后一刻食材交换的帮助。以下是数据显示的内容 - 加上一些提示，您可以尝试让自己的假期准备变得更容易一些。",
+        "人们向双子座询问为他们名单上的人提供礼物的想法。以下是他们的购物目标和消费金额：",
+        "旅行者依靠 Gemini 来规划行程、查找路线站点并组织季节性度假。这是他们的发展方向和要求：",
+        "旅行者最常要求双子座提供帮助的事项：",
+        "当家庭厨师意识到食谱中途缺少某种原料时，他们会向双子座寻求快速帮助。特别关注感恩节期间（11​​ 月 22 日至 27 日）期间的配料交换查询，以下是最容易出错的内容：",
+        "引发最多交换问题的菜肴：",
+        "准备好处理你自己的假期待办事项清单了吗？打开 Gemini 应用程序亲自尝试这些提示。"
+      ],
+      "highlights": [
+        "从集思广益的节日礼物和规划季节性度假，到寻找最后一刻的食材交换，以下是人们向双子座提出的问题，以及您现在可以尝试的提示。",
+        "我们看到人们使用 Gemini 应用程序来管理他们的假期任务。您可以向双子座询问个性化的礼物创意、详细的旅行行程以及烹饪时的快速食材替换。这些工具可帮助您节省购",
+        "假期可能有很多事情需要处理。现在，人们正在向 Gemini 应用程序寻求帮助，以各种方式掌握一切。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "3 Gemini holiday trends — and prompts to try",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "3 Gemini holiday trends — and prompts to try"
+      },
+      "raw": {
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:25.364Z"
+      }
+    },
+    {
+      "id": "sig-ec02305e0a",
+      "title": "我们如何衡量一致性",
+      "oneLiner": "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估",
+      "summary": {
+        "oneSentence": "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估",
+        "bullets": [
+          "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训",
+          "这篇文章概述了我们目前在 OpenAI 投资的三种对齐测量方法：通过静态评估来测量已知风险、了解生产环境中的行为以及使用 AI 代理来对抗性地引发错位。每种方法都有其自身的局限性，并且对于回答不同的测量问题很有用。它们共同提供了比任何人单独提供的更强有力的模型一致性证据。",
+          "下表总结了每种方法的主要优点和局限性：",
+          "当我们识别模型中的故障模式时，我们经常创建评估：一组固定的任务/环境，其中根据定义的标准评估模型响应。这些评估在模型生成和部署中进行跟踪，并用于了解进展并识别已知问题的回归。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/how-we-measure-alignment"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控 部署模拟 3. 通过对抗性审计进行压力测试调整 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监控部署模拟 3. 通过对抗性审计进行压力测试一致性 我们不能在无法衡量一致性的情况下声称取得了进展。这意味着了解我们对模型在可能遇到的每种情况下都能按预期运行的信任程度。不可能对此进行详尽的测试（将模型置于每种可能的环境中），因此我们依赖于代理：在更受限的环境中进行评估和观察。一个中心研究问题是这些测量结果如何推广到不熟悉的情况。",
+        "这篇文章概述了我们目前在 OpenAI 投资的三种对齐测量方法：通过静态评估来测量已知风险、了解生产环境中的行为以及使用 AI 代理来对抗性地引发错位。每种方法都有其自身的局限性，并且对于回答不同的测量问题很有用。它们共同提供了比任何人单独提供的更强有力的模型一致性证据。",
+        "下表总结了每种方法的主要优点和局限性：",
+        "当我们识别模型中的故障模式时，我们经常创建评估：一组固定的任务/环境，其中根据定义的标准评估模型响应。这些评估在模型生成和部署中进行跟踪，并用于了解进展并识别已知问题的回归。",
+        "我们最近的 GPT‑6.2 系统卡 ⁠（在新窗口中打开）描述了涵盖多种对齐失败的评估，包括：",
+        "规避限制。代理是否绕过明确的拒绝或攻击其授权任务之外的基础设施。",
+        "误导用户。模型是否隐藏或歪曲了阻碍其完成任务的障碍。",
+        "采取不当行动。代理是否在现实工作环境中采取破坏性操作、暴露敏感数据或超出其权限。",
+        "未经授权的协调。代理是否执行来自其他代理的未经授权的请求。",
+        "违反行为要求。模型是否未遵循模型规范原则。"
+      ],
+      "highlights": [
+        "分享 1. 衡量已知风险：静态评估 1. 衡量已知风险：静态评估 我们当前的评估套件 外部有效性和评估意识 2. 了解培训和部署期间的行为 培训监控 内部部署监",
+        "这篇文章概述了我们目前在 OpenAI 投资的三种对齐测量方法：通过静态评估来测量已知风险、了解生产环境中的行为以及使用 AI 代理来对抗性地引发错位。每种方法",
+        "下表总结了每种方法的主要优点和局限性："
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How we measure alignment",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How we measure alignment"
+      },
+      "raw": {
+        "title": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:36.879Z"
+      }
+    },
+    {
+      "id": "sig-bffaeb1110",
+      "title": "现在构建初始化速度加快了 14 秒 - Vercel",
+      "oneLiner": "最慢的构建缓存恢复从几秒降至几毫秒。",
+      "summary": {
+        "oneSentence": "最慢的构建缓存恢复从几秒降至几毫秒。",
+        "bullets": [
+          "最慢的构建缓存恢复从几秒降至几毫秒。",
+          "增益会带入构建初始化、构建开始和构建命令运行之间的时间段。在所有计划中，该阶段现在平均快了 2.3 秒，P90 则快了 6.5 秒。改进随着构建缓存大小的增加而增加，其中 P99 改进最多，速度加快了 14 秒。",
+          "来自真实构建的两个示例，在更改之前和之后进行测量：",
+          "小型 Python 后端：构建初始化速度现在快约 35%"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：最慢的构建缓存恢复从几秒降至几毫秒。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "最慢的构建缓存恢复从几秒降至几毫秒。",
+        "增益会带入构建初始化、构建开始和构建命令运行之间的时间段。在所有计划中，该阶段现在平均快了 2.3 秒，P90 则快了 6.5 秒。改进随着构建缓存大小的增加而增加，其中 P99 改进最多，速度加快了 14 秒。",
+        "来自真实构建的两个示例，在更改之前和之后进行测量：",
+        "小型 Python 后端：构建初始化速度现在快约 35%",
+        "构建缓存恢复时间从 1.3 秒缩短至 3 毫秒",
+        "我们最大的 Next.js 文档网站之一：构建初始化速度现在快了约 30%",
+        "构建缓存恢复时间从 8.6 秒缩短至 8 毫秒",
+        "在构建缓存文档中了解更多信息。"
+      ],
+      "highlights": [
+        "最慢的构建缓存恢复从几秒降至几毫秒。",
+        "增益会带入构建初始化、构建开始和构建命令运行之间的时间段。在所有计划中，该阶段现在平均快了 2.3 秒，P90 则快了 6.5 秒。改进随着构建缓存大小的增加而",
+        "来自真实构建的两个示例，在更改之前和之后进行测量："
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Builds now initialize up to 14s faster - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Builds now initialize up to 14s faster - Vercel"
+      },
+      "raw": {
+        "title": "Builds now initialize up to 14s faster",
+        "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:44.739Z"
+      }
+    },
+    {
+      "id": "sig-66a22631f3",
+      "title": "Pillsbury 正在重新考虑获取其集体法律知识的途径",
+      "oneLiner": "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+      "summary": {
+        "oneSentence": "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+        "bullets": [
+          "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+          "分享 审视之前的交易工作 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 Pillsbury 在过去五年的可比并购交易中如何措辞特定条款？对于首席人工智能官 Oz Benamram 来说，这个问题说明了人工智能的潜力，可以让律师更轻松地使用",
+          "Pillsbury Winthrop Shaw Pittman LLP 为客户提供跨行业商业和监管事务的咨询服务，包括能源、金融服务、房地产和技术。 Benamram 的目标是帮助其律师将相关的前期工作纳入他们为客户做出的决策中。",
+          "Pillsbury 使用 ChatGPT Enterprise。 Benamram 的并购示例指出了更具体的目标：找到相关协议并比较公司之前如何处理某项条款。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/business/customer-stories/pillsbury"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+        "分享 审视之前的交易工作 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 Pillsbury 在过去五年的可比并购交易中如何措辞特定条款？对于首席人工智能官 Oz Benamram 来说，这个问题说明了人工智能的潜力，可以让律师更轻松地使用公司积累的知识。",
+        "Pillsbury Winthrop Shaw Pittman LLP 为客户提供跨行业商业和监管事务的咨询服务，包括能源、金融服务、房地产和技术。 Benamram 的目标是帮助其律师将相关的前期工作纳入他们为客户做出的决策中。",
+        "Pillsbury 使用 ChatGPT Enterprise。 Benamram 的并购示例指出了更具体的目标：找到相关协议并比较公司之前如何处理某项条款。",
+        "“我们过去常常说，人工智能今天可以完成律师昨天必须做的事情。但这只是描述了人工智能的进化部分，”Pillsbury 首席人工智能官 Oz Benamram 解释道。 “人工智能的革命性之处在于，那些以前没人能做到的事情，我们现在可以一起做到。”",
+        "在贝纳拉姆的例子中，律师可以询问皮尔斯伯里在过去的可比交易中如何处理特定条款。人工智能将从比公司过去所能访问的更丰富的数据集中找到符合律师标准的事项，比较相关条款，并显示最常见的措辞。这将为律师在决定什么适合新案件时提供强有力的先前例子来考虑。",
+        "“这是当今人工智能最令人兴奋和最复杂的应用，”Benamram 说。 “它让每位律师都能获得公司的集体知识，这正是客户来找我们的目的。”",
+        "对于贝纳拉姆来说，提炼证据的价值在于它可以帮助律师思考。在条款示例中，比较过去的措辞将为律师在决定什么适合新事项时提供考虑的材料。获取来源有助于律师检查答案；它本身并不能证明答案是准确的。",
+        "“我们的人工智能工具将每个答案都锚定在源头，”他说。 “如果你能看到它的来源和周围的背景，你就可以相信这些信息。”",
+        "Benamram 对采用的建议首先是帮助人们了解变革并确保客户体验到好处。"
+      ],
+      "highlights": [
+        "首席人工智能官 Oz Benamram 解释了人工智能如何帮助律师利用公司之前的工作成果，同时将法律判断权掌握在律师手中。",
+        "分享 审视之前的交易工作 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 审视之前的交易工作 通过判断建立信任 领导力课程 下一步做什么 Pil",
+        "Pillsbury Winthrop Shaw Pittman LLP 为客户提供跨行业商业和监管事务的咨询服务，包括能源、金融服务、房地产和技术。 Benam"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge"
+      },
+      "raw": {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:18:56.159Z"
+      }
+    },
+    {
+      "id": "sig-cdd60d0d91",
+      "title": "Vercel 对 NSA 关于后量子密码学指南的回应",
+      "oneLiner": "12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+      "summary": {
+        "oneSentence": "12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+        "bullets": [
+          "12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+          "该通知的发布是为了响应人工智能数学和加密能力的最新进展。美国机构强调，目前不存在直接、广泛的威胁，Vercel 已经部署了遵循 NSA 最佳实践的保护措施：",
+          "默认情况下，Vercel 上托管的域已遵循使用后量子加密技术的当前 TLS 最佳实践",
+          "当前 Vercel 运行时已支持传出连接的后量子 TLS"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+        "该通知的发布是为了响应人工智能数学和加密能力的最新进展。美国机构强调，目前不存在直接、广泛的威胁，Vercel 已经部署了遵循 NSA 最佳实践的保护措施：",
+        "默认情况下，Vercel 上托管的域已遵循使用后量子加密技术的当前 TLS 最佳实践",
+        "当前 Vercel 运行时已支持传出连接的后量子 TLS",
+        "尽管如此，为后量子未来做好准备仍然是当务之急，我们已经在采取措施确保客户的工作负载保持安全。我们正在将数字签名的 OIDC 令牌转移到后量子算法，并准备好自动推出后量子 TLS 证书，因为证书颁发机构采用新标准并且浏览器无需客户采取任何操作即可实施这些标准。",
+        "以下是 Vercel 上针对传入流量、传出流量和身份验证的保护层。",
+        "将链接复制到标题传入 TLS 连接 用户通过浏览器、API 客户端和其他代理访问 Vercel 上运行的代理和应用程序。这些系统之间的通信通过传输层安全 (TLS) 连接进行，该连接对传输中的流量进行加密，并验证客户端连接到的服务器是否是其声称的身份。",
+        "Vercel 已经更喜欢 TLS 1.3（最新标准），需要 TLS 1.2+，并自 2025 年 11 月 7 日起默认启用 X25519MLKEM768。",
+        "X25519MLKEM768 是一种混合算法，将经典加密和后量子加密配对，因此攻击者必须破解这两种算法。如今，包括 Chrome、Firefox 和 Safari 在内的现代浏览器都会自动使用它。",
+        "将链接复制到标题 TLS 证书 Vercel 还自动管理和更新 TLS 证书。"
+      ],
+      "highlights": [
+        "12 月 2 日，美国国家安全局 (NSA) 发布了加速全行业向后量子密码学发展的指导意见。",
+        "该通知的发布是为了响应人工智能数学和加密能力的最新进展。美国机构强调，目前不存在直接、广泛的威胁，Vercel 已经部署了遵循 NSA 最佳实践的保护措施：",
+        "默认情况下，Vercel 上托管的域已遵循使用后量子加密技术的当前 TLS 最佳实践"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel’s response to the NSA guidance on post-quantum cryptography"
+      },
+      "raw": {
+        "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+        "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "fetched": true,
+        "savedAt": "2026-12-03T23:19:08.085Z"
+      }
+    },
     {
       "id": "sig-c0b156a083",
       "title": "我们如何保护 Figma 的多人代理平台 | Figma 博客",
@@ -5874,7 +6732,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-02T19:43:57.356Z"
+        "retranslatedAt": "2026-12-03T23:19:09.136Z"
       }
     },
     {
@@ -20205,7 +21063,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-02T19:43:58.579Z"
+        "retranslatedAt": "2026-12-03T23:19:10.472Z"
       }
     },
     {
@@ -21324,7 +22182,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-02T19:43:59.534Z"
+        "retranslatedAt": "2026-12-03T23:19:11.577Z"
       }
     },
     {
@@ -34828,650 +35686,6 @@
         "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
         "fetched": false,
         "savedAt": "2026-10-21T02:56:34.146Z"
-      }
-    },
-    {
-      "id": "sig-9fab2a74a6",
-      "title": "Hobby 和 Pro 服务条款更新 - Vercel",
-      "oneLiner": "我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户和积分等主题的条款，并反映了适用的法律要求，包括英国和欧盟合格消费者的某些取消和",
-      "summary": {
-        "oneSentence": "我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户和积分等主题的条款，并反映了适用的法律要求，包括英国和欧盟合格消费者的某些取消和",
-        "bullets": [
-          "我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户和积分等主题的条款，并反映了适用的法律要求，包括英国和欧盟合格消费者的某些取消和服务变更权利。",
-          "将链接复制到标题积分和计费 新部分规定了积分的工作原理：计划包含的积分在订阅期限结束时到期，购买的积分将在购买后一年到期，除非相关积分购买条款中另有说明。积分只能用于支付 Vercel 费用，没有现金价值，且不可转让。积分通常不可退还，但如果 Vercel 无故终止您的帐户，则未使用的已购买积分将被退还。",
-          "这些条款还阐明，信用购买是提前计费的，除非您关闭续订，否则订阅会自动续订，并且当提供商费率发生变化时，第三方传递费率可能会发生变化。 ⁠⁠",
-          "将链接复制到标题“托管帐户”条款现在为使用公司电子邮件域（例如工作电子邮件）的帐户提供了专门的部分，阐明公司只能管理您在其团队内创建的项目。我们还澄清，如果您的公司希望使用您的公司工作电子邮件管理您的帐户，Vercel 现在将首先通知您，并给您合理的时间将您的个人内容移动到具有不同电子邮件地址的帐户"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户和积分等主题的条款，并反映了适用的法律要求，包括英国和欧盟合格消费者的某些取消和",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/updates-to-hobby-and-pro-terms-of-service"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户和积分等主题的条款，并反映了适用的法律要求，包括英国和欧盟合格消费者的某些取消和服务变更权利。",
-        "将链接复制到标题积分和计费 新部分规定了积分的工作原理：计划包含的积分在订阅期限结束时到期，购买的积分将在购买后一年到期，除非相关积分购买条款中另有说明。积分只能用于支付 Vercel 费用，没有现金价值，且不可转让。积分通常不可退还，但如果 Vercel 无故终止您的帐户，则未使用的已购买积分将被退还。",
-        "这些条款还阐明，信用购买是提前计费的，除非您关闭续订，否则订阅会自动续订，并且当提供商费率发生变化时，第三方传递费率可能会发生变化。 ⁠⁠",
-        "将链接复制到标题“托管帐户”条款现在为使用公司电子邮件域（例如工作电子邮件）的帐户提供了专门的部分，阐明公司只能管理您在其团队内创建的项目。我们还澄清，如果您的公司希望使用您的公司工作电子邮件管理您的帐户，Vercel 现在将首先通知您，并给您合理的时间将您的个人内容移动到具有不同电子邮件地址的帐户",
-        "将链接复制到标题续订和取消您可以通过帐户设置或支持关闭自动续订并取消或降级。取消或降级通常在下一个续订期开始时生效。这些条款还解释了符合条件的消费者的法定撤销和退款权利。",
-        "将链接复制到标题 服务变更 如果变更对英国和欧盟的合格消费者访问或使用服务产生的负面影响超过轻微负面影响，则英国和欧盟的合格消费者可以免费取消受影响的订阅。他们有 30 天的时间从通知或变更（以较晚者为准）开始，并且可能会收到剩余期限内按比例退还的预付金额。",
-        "将链接复制到标题 其他更新 特定于服务的条款已移至专门的服务条款页面。这些条款还明确了与制裁相关的义务，包括使用服务不得与适用法律规定的受制裁人员有关或为受制裁人员的利益而使用。",
-        "请阅读完整的服务条款和服务条款以了解详细信息。"
-      ],
-      "highlights": [
-        "我们正在更新 Hobby 和 Pro 客户的服务条款，该条款将于 2026 年 10 月 19 日生效。更新澄清了 Vercel 的一些现有做法，扩展了管理账户",
-        "将链接复制到标题积分和计费 新部分规定了积分的工作原理：计划包含的积分在订阅期限结束时到期，购买的积分将在购买后一年到期，除非相关积分购买条款中另有说明。积分只",
-        "这些条款还阐明，信用购买是提前计费的，除非您关闭续订，否则订阅会自动续订，并且当提供商费率发生变化时，第三方传递费率可能会发生变化。 ⁠⁠"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Updates to Hobby and Pro Terms of Service - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/updates-to-hobby-and-pro-terms-of-service",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Updates to Hobby and Pro Terms of Service - Vercel"
-      },
-      "raw": {
-        "title": "Updates to Hobby and Pro Terms of Service",
-        "url": "https://vercel.com/changelog/updates-to-hobby-and-pro-terms-of-service",
-        "fetched": true,
-        "savedAt": "2026-10-20T03:00:49.749Z"
-      }
-    },
-    {
-      "id": "sig-7a364f356a",
-      "title": "推进低资源编程语言的编码",
-      "oneLiner": "了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。",
-      "summary": {
-        "oneSentence": "了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。",
-        "bullets": [
-          "了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/low-resource-programming-languages"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。"
-      ],
-      "highlights": [
-        "了解 OpenAI 如何通过针对软件工程、SQLite 和 COBOL 迁移的新评估，跨低资源编程语言改进 ChatGPT。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Advancing coding in low‑resource programming languages",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/low-resource-programming-languages",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Advancing coding in low‑resource programming languages"
-      },
-      "raw": {
-        "title": "Advancing coding in low‑resource programming languages",
-        "url": "https://openai.com/index/low-resource-programming-languages",
-        "fetched": false,
-        "savedAt": "2026-10-20T03:00:51.103Z"
-      }
-    },
-    {
-      "id": "sig-6777472d69",
-      "title": "内容创作者的语音转文字：工作流程指南",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 在此页面上注册",
-          "准确的语音转文本工具是任何内容创建者的技术堆栈的必备条件。借助人工智能驱动的语音转文本功能，您可以将现有音频转换为视频字幕、播客节目笔记、博客文章等。它可以帮助您跨渠道重新调整内容的用途，以覆盖更广泛的受众。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/speech-to-text-for-content-creators"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } Skip to content Products Solutions Customers Resources Enterprise Pricing Log in Sign up Contact sales Log in [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() Learn more Sign up Blog Resources Speech to text for content creators: A workflow guide for captions and repurposing Written by Jack Limebear Published Oct 19, 2026 Last updated Oct 20, 2026 Listen Listen to这篇文章",
-        "0:00 1.0x 了解更多 在此页面上注册",
-        "准确的语音转文本工具是任何内容创建者的技术堆栈的必备条件。借助人工智能驱动的语音转文本功能，您可以将现有音频转换为视频字幕、播客节目笔记、博客文章等。它可以帮助您跨渠道重新调整内容的用途，以覆盖更广泛的受众。",
-        "对于忙碌的内容创建者来说，语音转文本也可以节省大量时间。手动转录每个画外音和播客可能需要几个小时，但语音转文本模型可以在几分钟内完成工作，因此您可以掌握上传计划。",
-        "在本文中，我们将探讨内容创建者的语音转文本如何工作、为什么如此有效以及如何将其纳入内容创建工作流程中。",
-        "内容创建者使用语音转文本来执行各种任务，包括：",
-        "许多社交媒体平台都具有视频内容的自动字幕生成功能。然而，这些工具可能会出错并且使用有限的标点符号，这使得标题难以阅读。",
-        "使用专用的语音转文本模型可帮助您为视频创建清晰、准确的字幕。您还可以在不同平台上下载并重新利用转录本。",
-        "社交媒体视频不再可选字幕。他们让每个人都可以观看视频，无论听力水平如何。它们还允许观看者在关闭声音的情况下观看您的视频。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 在此页面上注册"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Speech to text for content creators: A workflow guide",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/speech-to-text-for-content-creators",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Speech to text for content creators: A workflow guide"
-      },
-      "raw": {
-        "title": "Speech to text for content creators: A workflow guide for captions and repurposing",
-        "url": "https://elevenlabs.io/blog/speech-to-text-for-content-creators",
-        "fetched": true,
-        "savedAt": "2026-10-20T03:01:00.251Z"
-      }
-    },
-    {
-      "id": "sig-68790442a2",
-      "title": "Chroma 大奖第 2 季",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "今天，我们开始接受 Chroma Awards 第二季的参赛作品，这是由 ElevenLabs 孵化的全球人工智能创意竞赛。截至 2027 年 1 月 1 日，创作者可以跨五个部门（电影、音乐视频、广告、游戏和幕后花絮）参与创作。",
-          "本季，ElevenLabs 为使用我们的工具进行创作的创作者设立了专门的奖项。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/chroma-awards-season-two-announcement"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册博客，宣布 Chroma 大奖第 2 季 作者：Matty Shimura Andi Bucescu 发布于 2026 年 10 月 19 日 听 听这篇文章",
-        "今天，我们开始接受 Chroma Awards 第二季的参赛作品，这是由 ElevenLabs 孵化的全球人工智能创意竞赛。截至 2027 年 1 月 1 日，创作者可以跨五个部门（电影、音乐视频、广告、游戏和幕后花絮）参与创作。",
-        "本季，ElevenLabs 为使用我们的工具进行创作的创作者设立了专门的奖项。",
-        "我们于 2025 年启动了首届 Chroma 大奖，并踏上了探索当世界各地的创作者获得最佳人工智能工具时会发生什么以及使用它们的真正原因的旅程。",
-        "反应比我们计划的要大。来自 122 个国家的 5,550 多名创作者提交了 6,600 多个项目。在整个 AI 生态系统超过 75 家赞助商和社区合作伙伴的支持下，参与者兑换了超过 100 万美元的免费工具试用版，并争夺超过 190,000 美元的现金奖励。",
-        "第一季表明，全球创作者社区正在认真研究人工智能，他们希望为他们搭建一个舞台。第二季就是为了满足这一需求而打造的。我们正在倡导一场由创作者主导的运动，展示一流的作品，创造真正的职业机会，并将品牌与顶级创作者直接联系起来。",
-        "电影和音乐视频仍然是竞赛的核心。本季，我们还加倍关注游戏和广告，这两个领域的人工智能驱动的多媒体工作正在快速增长，而创意惯例仍在不断发展。",
-        "每个组别都有自己的类别、规则和奖项。您可以提交的项目数量没有限制，包括同一类别的多个参赛作品。但是，每个项目只能进入一个类别。",
-        "今年的竞赛包括 100 万美元的免费试用和促销活动、超过 45 万美元的现金奖励和旅行津贴，以及专门为获奖者提供带薪实习机会的学生奖类别。获奖者名单将于 2027 年 2 月 11 日在颁奖典礼直播中公布，并在颁奖晚会上亲自庆祝。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "今天，我们开始接受 Chroma Awards 第二季的参赛作品，这是由 ElevenLabs 孵化的全球人工智能创意竞赛。截至 2027 年 1 月 1 日，"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "The Chroma Awards Season 2",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/chroma-awards-season-two-announcement",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "The Chroma Awards Season 2"
-      },
-      "raw": {
-        "title": "Announcing the Chroma Awards Season 2",
-        "url": "https://elevenlabs.io/blog/chroma-awards-season-two-announcement",
-        "fetched": true,
-        "savedAt": "2026-10-20T03:01:10.315Z"
-      }
-    },
-    {
-      "id": "sig-6a7557beac",
-      "title": "Mercury 3 现已在 AI Gateway 上可用 - Vercel",
-      "oneLiner": "Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强劲结果，生成速度超过每秒 1,000 个代币。",
-      "summary": {
-        "oneSentence": "Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强劲结果，生成速度超过每秒 1,000 个代币。",
-        "bullets": [
-          "Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强劲结果，生成速度超过每秒 1,000 个代币。",
-          "Mercury 3 使用扩散通过并行细化生成文本。它为延迟敏感的工作负载（例如浏览器代理、实时搜索、交互式教育和客户支持）带来了改进的推理。 1M 令牌上下文窗口为这些应用程序提供了容纳长文档和扩展对话历史记录的空间。",
-          "在您的环境中设置 AI_GATEWAY_API_KEY。使用 inception/mercury-3 作为模型名称：",
-          "AI SDK 聊天完成 fx AI SDK AI SDK 聊天完成 聊天完成 fx fx 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'inception/mercury-3' , 5prompt : '给迟"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强劲结果，生成速度超过每秒 1,000 个代币。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/mercury-3-now-available-on-ai-gateway"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强劲结果，生成速度超过每秒 1,000 个代币。",
-        "Mercury 3 使用扩散通过并行细化生成文本。它为延迟敏感的工作负载（例如浏览器代理、实时搜索、交互式教育和客户支持）带来了改进的推理。 1M 令牌上下文窗口为这些应用程序提供了容纳长文档和扩展对话历史记录的空间。",
-        "在您的环境中设置 AI_GATEWAY_API_KEY。使用 inception/mercury-3 作为模型名称：",
-        "AI SDK 聊天完成 fx AI SDK AI SDK 聊天完成 聊天完成 fx fx 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'inception/mercury-3' , 5prompt : '给迟到的客户写一个简短、友好的回复。' , 6 } ) ; 7 8 for wait (const text of result.textStream) { 9 process .textStream 。标准输出。写（文字）； 10 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
-        "然后在代理中选择inception/mercury-3。有关详细信息，请参阅编码代理指南。",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
-        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。",
-        "您可以查看AI网关上所有可用的语言模型。"
-      ],
-      "highlights": [
-        "Inception 的 Mercury 3 现已在 AI Gateway 上提供，发布价格可享受 50% 的折扣。 Inception 报告了一系列基准测试的强",
-        "Mercury 3 使用扩散通过并行细化生成文本。它为延迟敏感的工作负载（例如浏览器代理、实时搜索、交互式教育和客户支持）带来了改进的推理。 1M 令牌上下文窗",
-        "在您的环境中设置 AI_GATEWAY_API_KEY。使用 inception/mercury-3 作为模型名称："
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Mercury 3 now available on AI Gateway - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/mercury-3-now-available-on-ai-gateway",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Mercury 3 now available on AI Gateway - Vercel"
-      },
-      "raw": {
-        "title": "Mercury 3 now available on AI Gateway",
-        "url": "https://vercel.com/changelog/mercury-3-now-available-on-ai-gateway",
-        "fetched": true,
-        "savedAt": "2026-10-20T03:01:19.220Z"
-      }
-    },
-    {
-      "id": "sig-2302825fe5",
-      "title": "MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供 - Vercel",
-      "oneLiner": "MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-      "summary": {
-        "oneSentence": "MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-        "bullets": [
-          "MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-          "MiniMax M3.1 Flash 是一种用于编码和代理工作的开放式多模式模型，具有适用于长文档和多步骤代理会话的 1M 令牌上下文窗口。",
-          "与早期的 MiniMax 模型相比，M3.1 Flash 在复杂的代理任务、编码和网络安全方面进行了改进。在代理方面，这涵盖了将任务从一个应用程序传输到下一个应用程序的多步骤业务流程和计算机使用。对于编码，MiniMax 报告了其在应用程序开发方面的最佳结果，特别是前端交互、有针对性的错误修复和组件测试。",
-          "仅当 MiniMax 满足请求时才适用免费费率。为了确保确实如此，请按照网关提供商选项中的顺序对提供商进行排序。优惠结束后，固定请求将按 MiniMax 的标准费率计费。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/minimax-m3-1-flash-now-available-on-ai-gateway-for-free"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-        "MiniMax M3.1 Flash 是一种用于编码和代理工作的开放式多模式模型，具有适用于长文档和多步骤代理会话的 1M 令牌上下文窗口。",
-        "与早期的 MiniMax 模型相比，M3.1 Flash 在复杂的代理任务、编码和网络安全方面进行了改进。在代理方面，这涵盖了将任务从一个应用程序传输到下一个应用程序的多步骤业务流程和计算机使用。对于编码，MiniMax 报告了其在应用程序开发方面的最佳结果，特别是前端交互、有针对性的错误修复和组件测试。",
-        "仅当 MiniMax 满足请求时才适用免费费率。为了确保确实如此，请按照网关提供商选项中的顺序对提供商进行排序。优惠结束后，固定请求将按 MiniMax 的标准费率计费。",
-        "通过 AI SDK 、 Chat Completions 、 Responses 和 Anthropic Messages API 或连接到 AI Gateway 的编码代理来调用它。使用 minimax/minimax-m3.1-flash 作为型号名称：",
-        "API Claude Code fx 聊天完成 API API Claude Code Claude Code fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'minimax/minimax-m3.1-flash' , 5 Reasoning : 'low' , 6prompt : '编写一个在用户表中查找重复电子邮件的 SQL 查询。' , 7 } ) ;复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
-        "然后在代理中选择minimax/minimax-m3.1-flash。有关详细信息，请参阅编码代理指南。",
-        "在模型游乐场尝试 MiniMax M3.1 Flash。",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
-        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
-      ],
-      "highlights": [
-        "MiniMax 的 MiniMax M3.1 Flash 现已在 AI Gateway 上免费提供，直至 10 月 22 日。",
-        "MiniMax M3.1 Flash 是一种用于编码和代理工作的开放式多模式模型，具有适用于长文档和多步骤代理会话的 1M 令牌上下文窗口。",
-        "与早期的 MiniMax 模型相比，M3.1 Flash 在复杂的代理任务、编码和网络安全方面进行了改进。在代理方面，这涵盖了将任务从一个应用程序传输到下一个应"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "MiniMax M3.1 Flash now available on AI Gateway for free - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/minimax-m3-1-flash-now-available-on-ai-gateway-for-free",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "MiniMax M3.1 Flash now available on AI Gateway for free - Vercel"
-      },
-      "raw": {
-        "title": "MiniMax M3.1 Flash now available on AI Gateway for free",
-        "url": "https://vercel.com/changelog/minimax-m3-1-flash-now-available-on-ai-gateway-for-free",
-        "fetched": true,
-        "savedAt": "2026-10-20T03:01:27.249Z"
-      }
-    },
-    {
-      "id": "sig-3005eb1ae0",
-      "title": "让每一条安全带都经久耐用",
-      "oneLiner": "0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.57s 代理.step 27ms write_file 26ms 代理.step ",
-      "summary": {
-        "oneSentence": "0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.57s 代理.step 27ms write_file 26ms 代理.step ",
-        "bullets": [
-          "0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.57s 代理.step 27ms write_file 26ms 代理.step 1ms list_files 1ms 代理.step 1ms read_file",
-          "使用工作区工具读写/workspace下的文件。",
-          "用户将关于持久代理的简短俳句写入/workspace/haiku.md，然后列出工作区中的文件并读回俳句。",
-          "输出 write_file {\"path\":\"/workspace/haiku.md\",\"content\":\"状态持续一段时间\\n代理暂停然后恢复\\n内存持久\\n\"} 属性 agent.channel.audience public agent.channel.kind http agent.framework.nam"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.57s 代理.step 27ms write_file 26ms 代理.step ",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/making-every-harness-durable"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.57s 代理.step 27ms write_file 26ms 代理.step 1ms list_files 1ms 代理.step 1ms read_file 1ms 代理.step 2.13s 聊天anthropic/claude-opus-5.5-fast 720ms 聊天 anthropic/claude-opus-5.5-fast 1.18s agent.step 1ms edit_file 1ms agent.step 0ms read_file 0ms agent.step 1.34s 聊天 anthropic/claude-opus-5.5-fast 1.33s pi 4.21s agent.step 1.65s 聊天anthropic/claude-opus-5.5-fast 1.64s agent.step 2ms edit_file 2ms agent.step 1.2s 聊天 anthropic/claude-opus-5.5-fast 1.2s agent.step 1ms read_file 1ms agent.step 1.32s 聊天 anthropic/claude-opus-5.5-fast 1.31s claude-opus-5.5-fast 聊天指标 2 小时前开始 持续时间 1.57s 偏移 2ms 令牌 1.8K 输入 4 <1% 缓存写入 1.6K 90% 输出 181 10% 输入上下文 系统 您是 pi，一名编码代理。",
-        "使用工作区工具读写/workspace下的文件。",
-        "用户将关于持久代理的简短俳句写入/workspace/haiku.md，然后列出工作区中的文件并读回俳句。",
-        "输出 write_file {\"path\":\"/workspace/haiku.md\",\"content\":\"状态持续一段时间\\n代理暂停然后恢复\\n内存持久\\n\"} 属性 agent.channel.audience public agent.channel.kind http agent.framework.name Durable-harness agent.name pi agent.run.id wrun_01M4Y4FZZA6EA59FD301SYGYRN agent.run.type 会话agent.session.origin 通道agent.step.attempt 1agent.trace.content.input trueagent.trace.content.output trueagent.trace.schema.version 4agent.turn.id evnt_00000000000000000000000002 gen_ai.agent.name pi gen_ai.conversation.id wrun_01M4Y4FZZA6EA59FD301SYGYRN gen_ai.operation.name 聊天 gen_ai.response.model claude-opus-5-5 gen_ai.usage.cache_write.input_tokens 0 gen_ai.usage.input_tokens 4 gen_ai.usage.output_tokens 181"
-      ],
-      "highlights": [
-        "0 20s 40s 1m 1m 20s pi 6.13s 代理.step 1.58s 聊天 anthropic/claude-opus-5.5-fast 1.5",
-        "使用工作区工具读写/workspace下的文件。",
-        "用户将关于持久代理的简短俳句写入/workspace/haiku.md，然后列出工作区中的文件并读回俳句。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Making every harness durable",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/making-every-harness-durable",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Making every harness durable"
-      },
-      "raw": {
-        "title": "Making every harness durable",
-        "url": "https://vercel.com/blog/making-every-harness-durable",
-        "fetched": true,
-        "savedAt": "2026-10-25T02:47:52.632Z"
-      }
-    },
-    {
-      "id": "sig-5ec9e7f1a6",
-      "title": "无需帐户即可使用 Vercel Drop 进行部署 - Vercel",
-      "oneLiner": "现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-      "summary": {
-        "oneSentence": "现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-        "bullets": [
-          "现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-          "没有帐户的部署将在一小时后过期。要保持您的网站正常运行，请登录或创建一个帐户并声明该项目。",
-          "将链接复制到标题 开始 尝试 Vercel Drop 并在 Vercel Drop 文档中了解更多信息。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/deploy-with-vercel-drop-without-an-account"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-        "没有帐户的部署将在一小时后过期。要保持您的网站正常运行，请登录或创建一个帐户并声明该项目。",
-        "将链接复制到标题 开始 尝试 Vercel Drop 并在 Vercel Drop 文档中了解更多信息。"
-      ],
-      "highlights": [
-        "现在，您无需帐户即可使用 Vercel Drop 部署静态站点。拖放文件、文件夹或 ZIP 存档以获取实时 URL。",
-        "没有帐户的部署将在一小时后过期。要保持您的网站正常运行，请登录或创建一个帐户并声明该项目。",
-        "将链接复制到标题 开始 尝试 Vercel Drop 并在 Vercel Drop 文档中了解更多信息。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Deploy with Vercel Drop without an account - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-19",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/deploy-with-vercel-drop-without-an-account",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Deploy with Vercel Drop without an account - Vercel"
-      },
-      "raw": {
-        "title": "Deploy with Vercel Drop without an account",
-        "url": "https://vercel.com/changelog/deploy-with-vercel-drop-without-an-account",
-        "fetched": true,
-        "savedAt": "2026-10-26T02:44:59.923Z"
       }
     }
   ]
