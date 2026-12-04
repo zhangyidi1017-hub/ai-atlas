@@ -1,16 +1,23 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T23:19:12.383Z",
+  "updatedAt": "2026-12-04T12:32:36.981Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
   "itemCount": 437,
   "brief": {
-    "date": "2026-12-03",
-    "generatedAt": "2026-12-03T23:19:12.381Z",
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-04T12:32:36.979Z",
     "totalCount": 437,
-    "todayCount": 10,
-    "headline": "今日 AI 信号 10 条 · 档案共 437 条",
+    "todayCount": 1,
+    "headline": "今日 AI 信号 1 条 · 档案共 437 条",
     "topUpdates": [
+      {
+        "id": "sig-6f26e13812",
+        "title": "MatrixCloud使用ElevenAgents构建实时AI代理",
+        "stars": 4,
+        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "readMinutes": 5
+      },
       {
         "id": "sig-92b4b5db79",
         "title": "Vercel CDN 为框架添加缓存绕过规则",
@@ -38,37 +45,30 @@
         "stars": 4,
         "oneLiner": "生成的代码看起来不错，但失去了使设计系统可维护的连接。以下是如何确保您的代理按照应有的方式使用您的组件。",
         "readMinutes": 5
-      },
-      {
-        "id": "sig-cf4c73d793",
-        "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
-        "stars": 4,
-        "oneLiner": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
-        "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-6f26e13812",
         "sig-92b4b5db79",
         "sig-cc1f9018dd",
         "sig-37e2b0d2c2",
         "sig-4794c667a7",
-        "sig-cf4c73d793",
-        "sig-7269235ed2"
+        "sig-cf4c73d793"
       ],
       "newReleases": [
         "sig-fd1a4c4700",
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-6f26e13812",
         "sig-92b4b5db79",
         "sig-cc1f9018dd",
         "sig-37e2b0d2c2",
         "sig-4794c667a7",
         "sig-cf4c73d793",
         "sig-7269235ed2",
-        "sig-ec02305e0a",
-        "sig-bffaeb1110"
+        "sig-ec02305e0a"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -89,8 +89,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-03T23:19:12.382Z",
-    "summary": "近 30 天共 282 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-04T12:32:36.981Z",
+    "summary": "近 30 天共 278 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -181,6 +181,30 @@
       "id": "sig-472e764eb8",
       "title": "在 ChatGPT 中为更多人带来点",
       "oneLiner": "现在有了 ChatGPT Plus，您将获得一位非常有能力、积极主动的助手。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-f2921a4160",
+      "title": "对前沿情报的需求",
+      "oneLiner": "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-94e1925493",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+      "oneLiner": "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
       "date": "2026-12-02",
       "productIds": [
         "chatgpt"
@@ -368,33 +392,93 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-1d0c151fef",
-      "title": "OpenAI 和 Cisco 推出 Shirudo",
-      "oneLiner": "开源运行时，可帮助操作员保护正在运行的 Linux 系统，无需等待补丁或重新启动",
-      "date": "2026-11-23",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-c5903c8754",
-      "title": "更适合您的 Google 搜索",
-      "oneLiner": "通过安全地选择将 Google 钱包、云端硬盘和 Gemini 应用连接到 AI 模式下的个人智能，获得更有用的搜索响应。",
-      "date": "2026-11-23",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google AI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-6f26e13812",
+      "title": "MatrixCloud使用ElevenAgents构建实时AI代理",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "MatrixCloud 是一家韩国云联络中心 (CCaaS) 提供商。其平台将语音、短信、聊天、CRM 和人工智能整合到一处。当它添加对话式人工智能代理时，目标是让客户感觉自然的对话，并实时回复。 MatrixCloud 希望在一个平台上实现这一目标，而无需集成和操作单独的语音转文本、推理 (LLM) 和文本转语音模型"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/matrixcloud-ai-contact-center"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 客户案例 MatrixCloud 通过 ElevenAgents 为联络中心构建自然、实时的 AI 代理 作者：Jack Teramura 发布于 2026 年 12 月 4 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "MatrixCloud 是一家韩国云联络中心 (CCaaS) 提供商。其平台将语音、短信、聊天、CRM 和人工智能整合到一处。当它添加对话式人工智能代理时，目标是让客户感觉自然的对话，并实时回复。 MatrixCloud 希望在一个平台上实现这一目标，而无需集成和操作单独的语音转文本、推理 (LLM) 和文本转语音模型。",
+        "在MatrixCloud之前的设置中，客户在发言结束后需要等待三秒或更长时间才能得到回复。每个模型都必须单独集成，这增加了开发和维护工作。保持不同语言的语音质量一致也很困难。",
+        "MatrixCloud 根据真实支持呼叫建模的场景测试了云和开源选项。它选择 ElevenAgents 的原因有四个：自然轮流、快速响应、跨语言一致的质量以及一个设计、部署和操作代理的平台。",
+        "MatrixCloud 自动化预订工作流程并为全球客户构建多语言指导。它设计了与每个品牌相匹配的定制声音。它还构建了一个集成框架，将代理连接到 Salesforce 和 Zendesk。",
+        "由于需要集成和管理的组件更少，MatrixCloud 可以更快地构建定制代理，并花费更少的精力来运行基础设施。更快、更自然的对话和多语言支持有助于改善客户体验。",
+        ":focus-visible]:tw-outline-focus tw-rounded-sm\"> Autotorino 通过 ElevenAgents 自动化经销商呼叫 类别 客户案例 日期 2026 年 11 月 16 日 KPN 如何通过 Mobiel AI 为荷兰企业家带来语音 AI 类别 客户案例 日期 2026 年 11 月 2 日 Immobiliare.it 如何从一个会话代理转变为代理网络 类别 客户案例 日期 2026 年 10 月 23 日 雅虎Scout 是雅虎推出的一款新的人工智能答题工具，获得了语音 类别 客户故事 日期 2026 年 11 月 24 日 大规模内容的一体化人工智能创意平台",
+        "ElevenLabs ElevenCreative 开发人员 LinkedIn ElevenLabs ElevenCreative GitHub YouTube Discord TikTok Instagram Facebook Reddit 公司"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "MatrixCloud Builds Real-time AI Agents With ElevenAgents",
+      "originalLang": "en",
+      "date": "2026-12-04",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "MatrixCloud Builds Real-time AI Agents With ElevenAgents"
+      },
+      "raw": {
+        "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+        "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:31:15.278Z"
+      }
+    },
     {
       "id": "sig-92b4b5db79",
       "title": "Vercel CDN 为框架添加缓存绕过规则",
@@ -1254,6 +1338,424 @@
       }
     },
     {
+      "id": "sig-32e2c009af",
+      "title": "什么是人工智能情感分析？它的工作原理和类型",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "AI 情感分析使用自然语言处理 (NLP) 和机器学习来识别文本是否表达积极、消极或中立的意见，以及其背后的情感。情绪分析是一种支撑一切的技术，从审查客户服务呼叫满意度到大规模分析公司的积极或消极社交媒体看法。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/ai-sentiment-analysis"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 博客资源 什么是 AI 情感分析？它的工作原理、类型和用例 作者：Jack Limebear 发布时间：2026 年 12 月 3 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "AI 情感分析使用自然语言处理 (NLP) 和机器学习来识别文本是否表达积极、消极或中立的意见，以及其背后的情感。情绪分析是一种支撑一切的技术，从审查客户服务呼叫满意度到大规模分析公司的积极或消极社交媒体看法。",
+        "通过情绪分析，您的企业可以大规模分析客户互动，以了解他们的感受和想法。情绪分析可识别客户行为的总体模式，以便您可以更快地响应问题或发现增长机会。",
+        "以下是情绪分析的工作原理以及如何将其纳入您的业务。",
+        "情绪分析使用人工智能技术来识别对话或书面文本中存在的情绪和观点。有时也称为“意见挖掘”。",
+        "许多公司使用情绪分析来评估客户反馈，尽管它有多种可能的用例。情绪分析工具通常将每次交互标记为积极、消极或中性。当应用于数百次互动时，这可以帮助客户服务团队发现受众意见的广泛变化。",
+        "情绪分析对于成长中的企业有许多可能的好处，特别是在用于分析与潜在客户、顾客和客户的互动时。这些好处包括：",
+        "情感分析使用自然语言处理 (NLP) 来分析文本并识别文本中的潜在语气或情感。 NLP 是一种人工智能技术，可以让计算机理解并生成人类语言。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "What Is AI Sentiment Analysis? How It Works & Types",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "What Is AI Sentiment Analysis? How It Works & Types"
+      },
+      "raw": {
+        "title": "What is AI sentiment analysis? How it works, types, and use cases",
+        "url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:31:24.981Z"
+      }
+    },
+    {
+      "id": "sig-87f55716a1",
+      "title": "AI SDK 7.1现已推出",
+      "oneLiner": "今天我们宣布发布 AI SDK 7.1。",
+      "summary": {
+        "oneSentence": "今天我们宣布发布 AI SDK 7.1。",
+        "bullets": [
+          "今天我们宣布发布 AI SDK 7.1。",
+          "AI SDK 7 为您提供了构建端到端生产代理和框架的基元，7.1 添加了管理大规模运行的长时间运行任务和循环所需的控件。这包括控制飞行中的转弯、扩展到大型工具集、从中流错误中恢复以及将多进程工作流作为单次运行进行跟踪。",
+          "AI SDK 7.1 在 9 个类别中增加了控制力和耐用性：",
+          "带有五个新线束适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）的线束和工具、Codex 的中转转向以及独立于提供商的 bash 和 Web 获取工具。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：今天我们宣布发布 AI SDK 7.1。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/ai-sdk-7-1"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "今天我们宣布发布 AI SDK 7.1。",
+        "AI SDK 7 为您提供了构建端到端生产代理和框架的基元，7.1 添加了管理大规模运行的长时间运行任务和循环所需的控件。这包括控制飞行中的转弯、扩展到大型工具集、从中流错误中恢复以及将多进程工作流作为单次运行进行跟踪。",
+        "AI SDK 7.1 在 9 个类别中增加了控制力和耐用性：",
+        "带有五个新线束适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）的线束和工具、Codex 的中转转向以及独立于提供商的 bash 和 Web 获取工具。",
+        "使用experimental_decide 输入决策，用于选择、评分、布尔和边界框问题。",
+        "具有背景文本和图像生成的批处理。",
+        "对正在运行的代理进行纠正和排队跟进。",
+        "实时和流音频，具有流语音、转录和翻译、连续实时会话以及用于 useChat 的 WebSocket 传输。",
+        "代码模式和工具搜索，具有沙盒工具编排和按需工具发现。",
+        "具有启动和状态功能、帧图像和参考输入的异步视频生成。"
+      ],
+      "highlights": [
+        "今天我们宣布发布 AI SDK 7.1。",
+        "AI SDK 7 为您提供了构建端到端生产代理和框架的基元，7.1 添加了管理大规模运行的长时间运行任务和循环所需的控件。这包括控制飞行中的转弯、扩展到大型工具",
+        "AI SDK 7.1 在 9 个类别中增加了控制力和耐用性："
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "AI SDK 7.1 is now available",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/ai-sdk-7-1",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "AI SDK 7.1 is now available"
+      },
+      "raw": {
+        "title": "AI SDK 7.1",
+        "url": "https://vercel.com/blog/ai-sdk-7-1",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:31:34.498Z"
+      }
+    },
+    {
+      "id": "sig-d2b0b02785",
+      "title": "Qwen4-35B-A3B 现已在 AI 网关上可用 - Vercel",
+      "oneLiner": "阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数为 35B，每个令牌约 3B 个活跃值，建立在与 Qwen4-Max 相同的架构",
+      "summary": {
+        "oneSentence": "阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数为 35B，每个令牌约 3B 个活跃值，建立在与 Qwen4-Max 相同的架构",
+        "bullets": [
+          "阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数为 35B，每个令牌约 3B 个活跃值，建立在与 Qwen4-Max 相同的架构和训练技术上。",
+          "该模型通过 1M 令牌上下文窗口获取文本、图像和视频输入。其线性和稀疏注意力的混合使长输入能够快速处理，并且缓存很小，适合长文档、大型代码库和长时间运行的代理会话。与之前的 Qwen 开放模型相比，它在长时间、多步骤的代理任务和专业知识工作以及前端开发、3D 建模和游戏等视觉输出编码方面更强。与早期的 Qwen 模型相",
+          "使用alibaba/qwen4-35b-a3b作为型号名称：",
+          "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText({ 4 model: 'alibaba/qwen4-35b-a3b', 5prompt: '编写一个"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数为 35B，每个令牌约 3B 个活跃值，建立在与 Qwen4-Max 相同的架构",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数为 35B，每个令牌约 3B 个活跃值，建立在与 Qwen4-Max 相同的架构和训练技术上。",
+        "该模型通过 1M 令牌上下文窗口获取文本、图像和视频输入。其线性和稀疏注意力的混合使长输入能够快速处理，并且缓存很小，适合长文档、大型代码库和长时间运行的代理会话。与之前的 Qwen 开放模型相比，它在长时间、多步骤的代理任务和专业知识工作以及前端开发、3D 建模和游戏等视觉输出编码方面更强。与早期的 Qwen 模型相比，思维更加简洁，因此任务完成所需的标记更少。",
+        "使用alibaba/qwen4-35b-a3b作为型号名称：",
+        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText({ 4 model: 'alibaba/qwen4-35b-a3b', 5prompt: '编写一个Python函数合并两个排序链表。', 6}) ; 7 8 for wait (const text of result.textStream) { 9 process .textStream 。标准输出。写（文字）； 10 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择alibaba/qwen4-35b-a3b。有关详细信息，请参阅编码代理指南。",
+        "在模型游乐场尝试Qwen4-35B-A3B。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。",
+        "您可以查看AI网关上所有可用的语言模型。"
+      ],
+      "highlights": [
+        "阿里巴巴的Qwen4-35B-A3B现已在AI网关上架。它是 Qwen4 系列中的第一个开放权重模型，在 Apache 2.0 下发布：一个专家混合模型，总参数",
+        "该模型通过 1M 令牌上下文窗口获取文本、图像和视频输入。其线性和稀疏注意力的混合使长输入能够快速处理，并且缓存很小，适合长文档、大型代码库和长时间运行的代理会",
+        "使用alibaba/qwen4-35b-a3b作为型号名称："
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Qwen4-35B-A3B now available on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Qwen4-35B-A3B now available on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "Qwen4-35B-A3B now available on AI Gateway",
+        "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:31:44.187Z"
+      }
+    },
+    {
+      "id": "sig-0d78270a32",
+      "title": "MAI-Transcribe-2.5 现已在 AI Gateway - Vercel 上提供",
+      "oneLiner": "Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+      "summary": {
+        "oneSentence": "Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+        "bullets": [
+          "Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+          "它可在 6 秒内处理 65 种语言的一小时音频，并可对会议、采访和支持电话等多发言者录音进行发言者分类，并支持针对特定领域术语（如产品、医疗、法律或客户名称）的每个请求最多 10,000 个自定义关键字。",
+          "在独立基准测试中，MAI-Transcribe-2.5 在 64 种语言的 FLEURS 上排名第一，在 David AI 的多语言排行榜（21 种语言）和说话者归因转录基准上排名第一，并在 WildASR 上针对噪声、口音和远场音频实现最低错误率。",
+          "对于通过 WebSocket 进行实时转录，AI Gateway 还支持 MAI-Transcribe-2 Streaming ( microsoft/mai-transcribe-2-streaming )，当语音到达 60 种语言时，它会返回部分转录本。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+        "它可在 6 秒内处理 65 种语言的一小时音频，并可对会议、采访和支持电话等多发言者录音进行发言者分类，并支持针对特定领域术语（如产品、医疗、法律或客户名称）的每个请求最多 10,000 个自定义关键字。",
+        "在独立基准测试中，MAI-Transcribe-2.5 在 64 种语言的 FLEURS 上排名第一，在 David AI 的多语言排行榜（21 种语言）和说话者归因转录基准上排名第一，并在 WildASR 上针对噪声、口音和远场音频实现最低错误率。",
+        "对于通过 WebSocket 进行实时转录，AI Gateway 还支持 MAI-Transcribe-2 Streaming ( microsoft/mai-transcribe-2-streaming )，当语音到达 60 种语言时，它会返回部分转录本。",
+        "通过 AI SDK 调用 MAI-Transcribe-2.5，并使用 microsoft/mai-transcribe-2.5 作为模型名称进行转录：",
+        "1 从'ai'导入{experimental_transcribe as transcribe}； 2 从 'node:fs/promises' 导入 { readFile } ； 3 const { 文本 , 分段 }=await transcribe ({ 4 模型 : 'microsoft/mai-transcribe-2.5' , 5 音频 :await readFile ( 'meeting.mp3' ) , 6 } ) ; 7 控制台。日志（文本）；在模型游乐场中尝试 MAI-Transcribe-2.5 。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。",
+        "您可以查看 AI Gateway 上可用的所有转录模型，或从语音快速入门开始。"
+      ],
+      "highlights": [
+        "Microsoft AI 的 MAI-Transcribe-2.5 现已在 AI Gateway 上提供，用于转录录制的音频。",
+        "它可在 6 秒内处理 65 种语言的一小时音频，并可对会议、采访和支持电话等多发言者录音进行发言者分类，并支持针对特定领域术语（如产品、医疗、法律或客户名称）的",
+        "在独立基准测试中，MAI-Transcribe-2.5 在 64 种语言的 FLEURS 上排名第一，在 David AI 的多语言排行榜（21 种语言）和说话"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "MAI-Transcribe-2.5 now available on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "MAI-Transcribe-2.5 now available on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+        "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:31:52.786Z"
+      }
+    },
+    {
+      "id": "sig-d33e8e160f",
+      "title": "MiniMax M4 现已在 AI Gateway 上提供 - Vercel",
+      "oneLiner": "MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+      "summary": {
+        "oneSentence": "MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+        "bullets": [
+          "MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+          "与早期的 MiniMax 模型相比，M4 的 3T 参数更大，并且改进了长视野编码。 M4还带来了效率的提升。它只为每个标记激活其总参数的一小部分，因此对于其规模的模型来说，推理仍然有效。新的图像编码将每个图像转换为更少的视觉标记，从而降低了图像请求的输入标记计数，并且新的注意力设计在其 1M 标记上下文窗口中每个标记",
+          "推理永远在进行。更少的工作量可以减少延迟和推理令牌。该模型支持工具调用，接受文本和图像输入，并具有 1M-token 上下文窗口。",
+          "使用 minimax/minimax-m4 作为模型名称："
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+        "与早期的 MiniMax 模型相比，M4 的 3T 参数更大，并且改进了长视野编码。 M4还带来了效率的提升。它只为每个标记激活其总参数的一小部分，因此对于其规模的模型来说，推理仍然有效。新的图像编码将每个图像转换为更少的视觉标记，从而降低了图像请求的输入标记计数，并且新的注意力设计在其 1M 标记上下文窗口中每个标记使用更少的内存。",
+        "推理永远在进行。更少的工作量可以减少延迟和推理令牌。该模型支持工具调用，接受文本和图像输入，并具有 1M-token 上下文窗口。",
+        "使用 minimax/minimax-m4 作为模型名称：",
+        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'minimax/minimax-m4' , 5prompt : '编写一个对另一个函数进行反跳的 TypeScript 函数。' , 6 } ) ; 7 8 for wait (const text of result.textStream) { 9 process .textStream 。标准输出。写（文字）； 10 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择 minimax/minimax-m4。有关详细信息，请参阅编码代理指南。",
+        "在模型游乐场尝试 MiniMax M4。",
+        "随着更多提供商添加对该模型的支持，网关上的 M4 零数据保留将变得可用。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
+      ],
+      "highlights": [
+        "MiniMax M4 现已在 AI Gateway 上提供。它是 MiniMax 的新旗舰，一个用于编码和计算机使用代理的开放权重多模态推理模型。",
+        "与早期的 MiniMax 模型相比，M4 的 3T 参数更大，并且改进了长视野编码。 M4还带来了效率的提升。它只为每个标记激活其总参数的一小部分，因此对于其规",
+        "推理永远在进行。更少的工作量可以减少延迟和推理令牌。该模型支持工具调用，接受文本和图像输入，并具有 1M-token 上下文窗口。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "MiniMax M4 now available on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-03",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "MiniMax M4 now available on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "MiniMax M4 now available on AI Gateway",
+        "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:32:03.094Z"
+      }
+    },
+    {
       "id": "sig-c0b156a083",
       "title": "我们如何保护 Figma 的多人代理平台 | Figma 博客",
       "oneLiner": "对不受信任的代码进行沙箱处理很常见，但授予其在共享文件中代表用户执行操作的权限则不然。以下是我们如何在 Figma Make 和 Figma 代理中隔离和限制代理。",
@@ -1675,6 +2177,350 @@
         "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
         "fetched": true,
         "savedAt": "2026-12-02T19:43:20.079Z"
+      }
+    },
+    {
+      "id": "sig-f2921a4160",
+      "title": "对前沿情报的需求",
+      "oneLiner": "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+      "summary": {
+        "oneSentence": "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+        "bullets": [
+          "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+          "商业用户对前沿模型的请求增多 商业用户对前沿模型的请求增多 技术领域用户更频繁地使用前沿模型 GDPval 基准性能提升越大，前沿模型使用率增长越快 商业用户对前沿模型请求增多 技术领域用户更频繁使用前沿模型 GDPval 基准性能提升越大，前沿模型使用率增长越快 推理模型通常用于解决较长时间范围内较难的问题，一直是 ",
+          "在我们的研究中，我们研究了今年发布三个新 AI 模型系列时商业用户 2 行为的变化：4 月的 GPT-5.5、7 月的 GPT-5.6 和 9 月初的 GPT-6。我们的研究结果表明：",
+          "商业用户对前沿模型提出了更多要求。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/the-demand-for-frontier-intelligence"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+        "商业用户对前沿模型的请求增多 商业用户对前沿模型的请求增多 技术领域用户更频繁地使用前沿模型 GDPval 基准性能提升越大，前沿模型使用率增长越快 商业用户对前沿模型请求增多 技术领域用户更频繁使用前沿模型 GDPval 基准性能提升越大，前沿模型使用率增长越快 推理模型通常用于解决较长时间范围内较难的问题，一直是 AI 能力提升的核心过去两年。模型训练经济学的一个核心问题是人们和组织如何选择在他们的工作中使用更强大的模型。在 OpenAI 经济研究的一份新报告中，我们分析了企业如何使用 OpenAI 的前沿推理模型。 1 通过研究人们和组织如何使用前沿模型，我们可以看到对更强大的人工智能的需求正在出现，以及随着能力的提高，这种需求可能会如何变化。",
+        "在我们的研究中，我们研究了今年发布三个新 AI 模型系列时商业用户 2 行为的变化：4 月的 GPT-5.5、7 月的 GPT-5.6 和 9 月初的 GPT-6。我们的研究结果表明：",
+        "商业用户对前沿模型提出了更多要求。",
+        "技术角色和部门更频繁地使用前沿模型。",
+        "基准性能提升较大的部门会发现前沿模型使用量增长较快。",
+        "对大型推理模型的请求数量的增长速度高于我们样本中模型请求总数的增长速度。在 4 月 20 日至 11 月 22 日期间，如下图所示，我们发现每个活跃业务用户的每周前沿模型请求增加了 3.5 倍，而每个活跃用户的总体请求增加了 1.4 倍。",
+        "我们的研究还分析了前沿模型的使用在不同行业和部门之间的差异。工程和 IT 等技术领域的用户比管理和销售等其他领域的用户更频繁地使用大型推理模型。下图比较了我们与行业或部门匹配的公司和用户子集的前沿模型使用情况。横轴显示特定行业或部门中用户向前沿模型发送的消息相对于普通业务用户的比例。例如，研究部门的普通用户发送到前沿模型的消息份额是普通业务用户发送到前沿模型的消息份额的 1.18 倍。",
+        "每周发送给前沿模型的消息份额（按比例缩放）",
+        "最后，我们研究了跨部门基准性能的改进如何与前沿模型使用的变化相关。我们使用 GDPval 基准 3 来分析在 GPT-5.6 上改进最多的任务类别。我们按部门（例如工程或营销）对 GDPval 任务进行分组，并将基准分数的改进与每个部门发送到前沿模型的请求份额的变化进行比较。虽然 GPT-5.6 总体表现优于 GPT-5.5，但不同工作类别的能力提升有所不同。"
+      ],
+      "highlights": [
+        "商业用户现在向大型推理模型发送的请求数量是七个月前的三倍。",
+        "商业用户对前沿模型的请求增多 商业用户对前沿模型的请求增多 技术领域用户更频繁地使用前沿模型 GDPval 基准性能提升越大，前沿模型使用率增长越快 商业用户对",
+        "在我们的研究中，我们研究了今年发布三个新 AI 模型系列时商业用户 2 行为的变化：4 月的 GPT-5.5、7 月的 GPT-5.6 和 9 月初的 GPT-"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "The demand for frontier intelligence",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "The demand for frontier intelligence"
+      },
+      "raw": {
+        "title": "The demand for frontier intelligence",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:32:09.497Z"
+      }
+    },
+    {
+      "id": "sig-94e1925493",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+      "oneLiner": "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+      "summary": {
+        "oneSentence": "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+        "bullets": [
+          "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+          "用于请求、审查和更改员工的 ChatGPT 使用限制的 Slack 线程",
+          "分享 测试新的工作方式，从内部开始 测试新的工作方式，从内部开始 一位经验丰富的 Codex 用户转向点的原因 从一个 Slack 线程中的请求到批准 趁还有时间行动 Morning 带着他的点和 Codex 行走 测试新的工作方式，从内部开始 一位经验丰富的 Codex 用户转向点的原因 从一个 Slack 线程中的",
+          "Leave a Nest 的 CIO Yoshida 确认 Slack 移动应用程序可以打开小于 1 MB 的 HTML 文件。他已与 Slack 中的同事讨论过这个问题，但幻灯片仍然表示文件必须至少为 1 MB。在没有被要求检查牌组的情况下，他的点标记了差异并建议替换文本。 “我没有更改幻灯片，”纸条上写道。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/business/customer-stories/leave-a-nest"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+        "用于请求、审查和更改员工的 ChatGPT 使用限制的 Slack 线程",
+        "分享 测试新的工作方式，从内部开始 测试新的工作方式，从内部开始 一位经验丰富的 Codex 用户转向点的原因 从一个 Slack 线程中的请求到批准 趁还有时间行动 Morning 带着他的点和 Codex 行走 测试新的工作方式，从内部开始 一位经验丰富的 Codex 用户转向点的原因 从一个 Slack 线程中的请求到批准 趁还有时间采取行动 Morning 带着他的点和 Codex 行走 乔治·吉田 (George Yoshida) 计划领导一个项目的前一天2026 年 11 月，在 Salesforce 世界巡演东京研讨会上，他收到了有关幻灯片 37 的注释。他的 Google 幻灯片中的解释已过时。他的点（来自 OpenAI 的人工智能代理）发现了这个问题。",
+        "Leave a Nest 的 CIO Yoshida 确认 Slack 移动应用程序可以打开小于 1 MB 的 HTML 文件。他已与 Slack 中的同事讨论过这个问题，但幻灯片仍然表示文件必须至少为 1 MB。在没有被要求检查牌组的情况下，他的点标记了差异并建议替换文本。 “我没有更改幻灯片，”纸条上写道。",
+        "来自吉田点的信息还建议了一种方法，如果为时已晚，无法更换牌组，可以大声纠正信息。",
+        "Leave a Nest 于 2002 年由理工科研究生在日本创立，将其工作描述为“知识制造”。例如，其 TECH PLANTER 计划将研究人员与商业领袖和当地机械车间联系起来，帮助构建原型。该计划已从日本扩展到东南亚。 2026年，有341支球队参加。",
+        "“我们的生产力取决于人们能花多少时间创造新知识，”该公司创始人之一吉田说。他还担任 Leave a Nest Knowledge 的总裁，该子公司帮助客户将在集团内经过测试的 IT 和人工智能实践应用到他们自己的组织中。",
+        "Yoshida 于 2025 年 5 月开始使用 Codex。他让 Codex 审查内部工具的代码，然后与开发团队一起检查潜在的错误。如今，他的团队在与客户的会议中使用 Codex 来构建他们刚刚达成一致的内容，而每个人都还在房间里。",
+        "“开始是最难的部分，”吉田说。即使他将更多工作交给 Codex，他仍然必须决定需要做什么并给出第一个指示。在 Slack 中与同事的对话和公司外部人员的电子邮件之间，跟踪所有事情变得越来越困难。",
+        "“我想要一个在工作中可以信赖的人工智能代理，”他说。他在发布时尝试了 dot，并将其连接到 Slack、Gmail、Google Calendar 和 Salesforce。根据他的谈话和日历，他的点发现了对他的工作重要的事情，并建议他下一步可能做什么。"
+      ],
+      "highlights": [
+        "他的点标记了一张过时的幻灯片，并按照他的指示更改了员工的使用限制。",
+        "用于请求、审查和更改员工的 ChatGPT 使用限制的 Slack 线程",
+        "分享 测试新的工作方式，从内部开始 测试新的工作方式，从内部开始 一位经验丰富的 Codex 用户转向点的原因 从一个 Slack 线程中的请求到批准 趁还有时"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+      },
+      "raw": {
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:32:14.972Z"
+      }
+    },
+    {
+      "id": "sig-b339c3f769",
+      "title": "什么是字素？定义、示例和音素",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 注册 了解更多 在此页面上",
+          "字素是书面语言系统中的最小单位。它使用一个字母或字母组合来表示单个声音。一个字素可以表示多种声音，并且某些声音具有多种可能的字素表示。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/what-is-a-grapheme"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册 了解更多 博客资源 什么是字素？定义、示例及其工作原理 作者：Jack Limebear 发布时间：2026 年 12 月 2 日 听 听这篇文章",
+        "0:00 1.0x 注册 了解更多 在此页面上",
+        "字素是书面语言系统中的最小单位。它使用一个字母或字母组合来表示单个声音。一个字素可以表示多种声音，并且某些声音具有多种可能的字素表示。",
+        "字素对应于音素，音素是语言中最小的声音单位。音素是您在口语对话中听到的内容，而字素是该声音的书面形式。文本到语音工具将字素转换为相应的音素以创建准确的语音，这一过程称为字素到音素 (G2P) 转换。",
+        "在本文中，我们将探讨字素的工作原理、常见示例以及它们如何为文本转语音技术提供支持。",
+        "使用 ElevenCreative 让您的文字栩栩如生",
+        "字素是代表单个语音单位的书面符号。字素充当书面语言的构建块。",
+        "在英语等表音语言中，字素由单个字母或字母组组成，这些字母配对在一起形成单词。这与日语假名等音节书写系统不同，在日语假名中，一个符号代表整个音节而不是单个声音。像汉语这样的表意语言使用符号来表示整个单词或概念。",
+        "在大多数情况下，字素直接对应于特定的声音。然而，有些字素是无声的，可以作为单词发音的书面指示。例如，当英语单词末尾有一个不发音的“e”时，表明该单词中的另一个元音应该很长。许多语言还在字素中添加变音符号或重音符号，以指示声音应如何发音或重读。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 注册 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "What Is A Grapheme? Definition, Examples & Phonemes",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "What Is A Grapheme? Definition, Examples & Phonemes"
+      },
+      "raw": {
+        "title": "What is a grapheme? Definition, examples, and how they work",
+        "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:32:24.738Z"
+      }
+    },
+    {
+      "id": "sig-a2e39694c1",
+      "title": "NerdWallet 如何在一分钟内实现保险领先",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 11 个金融服务代理 联系销售人员 在此页",
+          "NerdWallet 是一家个人金融公司，其使命是帮助人们做出自信的财务决策。在保险领域，这一决定通常需要进行对话，而做出此决定的最佳时机是购物者询问报价的那一刻。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/nerdwallet"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 金融服务的 11 个代理联系销售客户案例 NerdWallet 现在通过 11 个代理在一分钟内获得新的保险线索 作者：Allison Milton 发布于 2026 年 12 月 2 日 听 听这篇文章",
+        "0:00 1.0x 11 个金融服务代理 联系销售人员 在此页",
+        "NerdWallet 是一家个人金融公司，其使命是帮助人们做出自信的财务决策。在保险领域，这一决定通常需要进行对话，而做出此决定的最佳时机是购物者询问报价的那一刻。",
+        "在人工智能出现之前，NerdWallet 的授权销售代理自己拨打每条新的线索。他们拨打电话的时间本来可以用在准备通话的客户身上。团队致电但未联系到的购物者通常需要等待更长的时间才能接到后续电话。在请求报价后，潜在客户等待了一个多小时才接到第一次电话，而且只有 63% 的人最终接到电话。",
+        "该团队考虑了电源拨号器，但每次通话仍需要客户服务代理。 NerdWallet 想要一种让客户感觉自然的东西，并承担了更多围绕其代理的工作，而不仅仅是一种更快的拨号方式。",
+        "NerdWallet 演示了几种语音 AI 解决方案，发现其中许多解决方案都是基于 ElevenLabs 语音构建的。直接使用 ElevenLabs 平台为该团队提供了其他人无法做到的三件事：访问全部平台功能而不是经销商打包的子集、控制哪个 LLM 为代理提供支持以及灵活的定价。",
+        "合作，而不是从头开始建设，是一个深思熟虑的选择。自然对话、低延迟和大规模可靠性是 ElevenLabs 多年来一直在解决的难题。在内部构建语音和 LLM 编排层需要更长的时间，并且会分散 NerdWallet 团队的注意力，让他们无法完成只有他们才能做的工作：运用他们的保险专业知识、塑造客户体验以及决定人工智能如何适应购买保险。",
+        "我们的目标是在更多人需要的时候将 NerdWallet 的专业知识带给他们。 ElevenLabs Agents 平台让我们能够大规模地做到这一点，同时又不会失去保险业最重要的人工指导。",
+        "NerdWallet 在 ElevenAgents 上构建了人工智能销售开发代表 (SDR)，从语音开始。现在，购物者在请求报价后几秒钟内就会接到电话。它的工作原理如下："
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 11 个金融服务代理 联系销售人员 在此页"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How NerdWallet Reaches Insurance Leads In Under A Minute",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/nerdwallet",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How NerdWallet Reaches Insurance Leads In Under A Minute"
+      },
+      "raw": {
+        "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
+        "url": "https://elevenlabs.io/blog/nerdwallet",
+        "fetched": true,
+        "savedAt": "2026-12-04T12:32:33.019Z"
       }
     },
     {
@@ -6732,7 +7578,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-03T23:19:09.136Z"
+        "retranslatedAt": "2026-12-04T12:32:34.011Z"
       }
     },
     {
@@ -21063,7 +21909,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-03T23:19:10.472Z"
+        "retranslatedAt": "2026-12-04T12:32:35.197Z"
       }
     },
     {
@@ -22182,7 +23028,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-03T23:19:11.577Z"
+        "retranslatedAt": "2026-12-04T12:32:36.176Z"
       }
     },
     {
@@ -34889,803 +35735,6 @@
         "url": "https://vercel.com/changelog/skipped-monorepo-deployments-no-longer-count-against-limits",
         "fetched": true,
         "savedAt": "2026-10-25T02:47:48.661Z"
-      }
-    },
-    {
-      "id": "sig-066e84ea56",
-      "title": "WebSocket 支持现已普遍可用 - Vercel",
-      "oneLiner": "Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-      "summary": {
-        "oneSentence": "Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-        "bullets": [
-          "Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-          "自 6 月底推出公测以来，Vercel CDN 已服务 3 亿个 WebSocket 连接，目前每天服务 1500 万个。",
-          "客户使用 WebSocket 进行 AI 聊天、流媒体和实时多人应用程序。 WebSockets 还为 AI Gateway 的实时模型提供支持。",
-          "WebSocket 连接遵循与其他函数调用相同的限制和定价。通过活动 CPU 定价，CPU 仅根据处理消息所花费的时间进行计费。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/websocket-support-is-now-generally-available"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-        "自 6 月底推出公测以来，Vercel CDN 已服务 3 亿个 WebSocket 连接，目前每天服务 1500 万个。",
-        "客户使用 WebSocket 进行 AI 聊天、流媒体和实时多人应用程序。 WebSockets 还为 AI Gateway 的实时模型提供支持。",
-        "WebSocket 连接遵循与其他函数调用相同的限制和定价。通过活动 CPU 定价，CPU 仅根据处理消息所花费的时间进行计费。",
-        "马克·格拉戈拉、伊桑·尼瑟、凯西·高里"
-      ],
-      "highlights": [
-        "Vercel Functions 中的 WebSocket 支持现已普遍可用。",
-        "自 6 月底推出公测以来，Vercel CDN 已服务 3 亿个 WebSocket 连接，目前每天服务 1500 万个。",
-        "客户使用 WebSocket 进行 AI 聊天、流媒体和实时多人应用程序。 WebSockets 还为 AI Gateway 的实时模型提供支持。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "WebSocket support is now generally available - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/websocket-support-is-now-generally-available",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "WebSocket support is now generally available - Vercel"
-      },
-      "raw": {
-        "title": "WebSocket support is now generally available",
-        "url": "https://vercel.com/changelog/websocket-support-is-now-generally-available",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:55:47.882Z"
-      }
-    },
-    {
-      "id": "sig-a8f9f3d826",
-      "title": "来源资料：设计师 Ben Ganz 谈如何突破我们的极限 | Figma 博客",
-      "oneLiner": "从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-      "summary": {
-        "oneSentence": "从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-        "bullets": [
-          "从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-          "欢迎来到《Source Material》，这是一个每周系列，塑造文化的设计师和创意人员将分享塑造他们的参考资料。我们的下一位嘉宾是 Ben Lanz，他是《PIN-UP》杂志的瑞士设计师兼创意总监。",
-          "拍摄结束后，我们采访了 Ben，了解了他的创作过程：",
-          "当您意识到“这可能是我的工作”时，您正在做什么？"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/source-material-ben-ganz/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-        "欢迎来到《Source Material》，这是一个每周系列，塑造文化的设计师和创意人员将分享塑造他们的参考资料。我们的下一位嘉宾是 Ben Lanz，他是《PIN-UP》杂志的瑞士设计师兼创意总监。",
-        "拍摄结束后，我们采访了 Ben，了解了他的创作过程：",
-        "当您意识到“这可能是我的工作”时，您正在做什么？",
-        "当你坐下来工作时，你做的第一件事是什么？",
-        "你会带进坟墓的设计对象是什么？",
-        "您厌倦了当前的哪些设计趋势？",
-        "你会唱哪首歌来摆脱创作困境？",
-        "Deutsch Amerikanische Freundschaft (DAF) 的“Als wär's das letzte Mal”。",
-        "有哪些反馈是你曾拒绝但后来意识到是正确的？"
-      ],
-      "highlights": [
-        "从实验版式和印刷制品到建筑、家具和时尚，PIN-UP 杂志的创意总监探索材料、系统和意想不到的联系如何塑造新的视觉世界。",
-        "欢迎来到《Source Material》，这是一个每周系列，塑造文化的设计师和创意人员将分享塑造他们的参考资料。我们的下一位嘉宾是 Ben Lanz，他是《P",
-        "拍摄结束后，我们采访了 Ben，了解了他的创作过程："
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Source Material: Designer Ben Ganz on Pushing the Limits of What We Can Do | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/source-material-ben-ganz/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Source Material: Designer Ben Ganz on Pushing the Limits of What We Can Do | Figma Blog"
-      },
-      "raw": {
-        "title": "Source material: Designer Ben Ganz on pushing the limits of what we can do",
-        "url": "https://www.figma.com/blog/source-material-ben-ganz/",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:55:55.033Z"
-      }
-    },
-    {
-      "id": "sig-57328d6f0c",
-      "title": "如何使用人工智能转录播客：分步指南",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 在此页面上注册",
-          "要转录播客，内容创建者首先需要决定是手动写出音频还是求助于人工智能。对于那些想要节省时间并使后期制作过程顺利的人来说，后一个选项通常是更好的选择。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/how-to-transcribe-a-podcast"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 注册博客资源 如何转录播客：分步指南 作者：Jack Limebear 发布于 2026 年 10 月 20 日 听 听这篇文章",
-        "0:00 1.0x 了解更多 在此页面上注册",
-        "要转录播客，内容创建者首先需要决定是手动写出音频还是求助于人工智能。对于那些想要节省时间并使后期制作过程顺利的人来说，后一个选项通常是更好的选择。",
-        "将播客音频转录为文本可以扩大节目的影响范围，改善搜索结果，并提高每个听众的访问率。无论您是创建独立采访系列还是监督企业媒体网络，创建强大且可重复的播客转录工作流程都将帮助您在短时间内将原始媒体转换为自适应内容。",
-        "本指南解释了如何使用人工智能转录播客的基础知识，概述了分步流程、发布标准以及重新利用内容的方法。",
-        "播客转录是将播客剧集的口头音频转换为书面文本的过程。完整的文字记录可以识别谁在说话，并标记每个片段的开始时间。人类和人工智能转录服务都会生成转录本，许多创作者会结合使用两者。",
-        "创作者出于四个实际原因转录他们的剧集：",
-        "平台支持的水平增加了风险。 Apple Podcasts 会自动生成新剧集的转录内容，并让听众点击任意行即可从该点开始播放音频。 Spotify 在其移动应用程序中为符合条件的创作者显示成绩单。您的文字记录现在位于剧集旁边，使其成为聆听体验的一部分。",
-        "您可以通过五个步骤转录播客剧集：导出音频、选择方法、上传和配置、检查输出以及导出最终文件。下面的每一步都是独立的，因此您可以返回到您需要的步骤。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 在此页面上注册"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How to transcribe a podcast with AI: A step-by-step guide",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/how-to-transcribe-a-podcast",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How to transcribe a podcast with AI: A step-by-step guide"
-      },
-      "raw": {
-        "title": "How to transcribe a podcast: A step-by-step guide",
-        "url": "https://elevenlabs.io/blog/how-to-transcribe-a-podcast",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:56:04.115Z"
-      }
-    },
-    {
-      "id": "sig-a59b63a304",
-      "title": "推出十一实时：构建自然语音代理的更简单方法",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "构建当今听起来自然的语音代理需要做出很多决定。您必须对语音识别、语音活动检测、轮流、底层法学硕士和文本转语音等各个组件做出选择。构建这个堆栈本身就是一个项目，让所有组件良好地协同工作需要更多的测试和调整。",
-          "11 Realtime 是一类新型 Speech to Speech 模型，可以消除这些障碍。每个模型都是一个完整的语音代理，针对不同的用例进行了优化。两者都支持 90 多种语言，并且可以使用 ElevenLabs 库中 17,000 多种语音中的任何一种："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/realtime"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册博客产品介绍十一实时：构建自然语音代理的更简单方法 作者：Min Kim 发布于 2026 年 10 月 20 日 听 听这篇文章",
-        "构建当今听起来自然的语音代理需要做出很多决定。您必须对语音识别、语音活动检测、轮流、底层法学硕士和文本转语音等各个组件做出选择。构建这个堆栈本身就是一个项目，让所有组件良好地协同工作需要更多的测试和调整。",
-        "11 Realtime 是一类新型 Speech to Speech 模型，可以消除这些障碍。每个模型都是一个完整的语音代理，针对不同的用例进行了优化。两者都支持 90 多种语言，并且可以使用 ElevenLabs 库中 17,000 多种语音中的任何一种：",
-        "您不必成为配置专家才能构建听起来自然的语音代理。让座席感觉和听起来正确是需要细微差别的小判断，例如在应答之前暂停后等待多长时间，当用户打断座席时如何恢复，以及语音、提示和模型如何协同工作。在 ElevenAgents 中，这些都是您可以调整的设置。",
-        "对于已经使用实时 API 的开发人员来说也是如此。我们的与 OpenAI 的 Realtime API 兼容，因此尝试 11 Realtime 只是意味着更改您可能已有的代码中的端点和模型名称。",
-        "Artificial Analysis 通过三个公共基准独立评估了这两个模型：用于语音推理的 Big Bench Audio、用于会话动态的 Full-Duplex-Bench 以及用于人类偏好和任务成功的 Speech Agent Arena。",
-        "Big Bench Audio 通过语音提出 1,000 个推理问题，并对口头答案进行评分。 Realtime v1 Max 正确回答了 98.8% 的问题，v1 Mini 正确回答了 75.9%。",
-        "Big Bench Audio 通过语音提出 1,000 个推理问题，并对口头答案进行评分。 V1 Max 平均在 0.57 秒内开始说话，v1 Mini 在 0.62 秒内开始说话。",
-        "准确性和速度通常被视为一种权衡。在 Big Bench Audio 上得分最高的模型需要最长的时间来回答，而最快的模型会放弃很多准确性。 v1 Max 在这两个指标上都表现出色。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "构建当今听起来自然的语音代理需要做出很多决定。您必须对语音识别、语音活动检测、轮流、底层法学硕士和文本转语音等各个组件做出选择。构建这个堆栈本身就是一个项目，让"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing Eleven Realtime: a simpler way to build natural voice agents",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/realtime",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing Eleven Realtime: a simpler way to build natural voice agents"
-      },
-      "raw": {
-        "title": "Introducing Eleven Realtime: a simpler way to build natural voice agents",
-        "url": "https://elevenlabs.io/blog/realtime",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:56:11.707Z"
-      }
-    },
-    {
-      "id": "sig-b696063409",
-      "title": "4 830 名欧洲三周候选人资格预审",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "Hippolyte.ai 需要足够自然的声音来让候选人参与对话，同时满足其关键客户的合规要求。我们设法调和了两者，没有妥协。",
-          "4,830 次语音筛选采访 – 272 小时现场对话 – 每季度预计近 20,000 次采访"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/hippolyte"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册 客户案例 三周内完成了 4,830 名候选人资格预审，数据在欧洲处理 作者：Emmanuelle Benoliel Lenaig Guilleux 发布于 2026 年 10 月 20 日 听 听这篇文章",
-        "Hippolyte.ai 需要足够自然的声音来让候选人参与对话，同时满足其关键客户的合规要求。我们设法调和了两者，没有妥协。",
-        "4,830 次语音筛选采访 – 272 小时现场对话 – 每季度预计近 20,000 次采访",
-        "Hippolyte.ai 是一个法国招聘平台。其资格预审解决方案分为四个步骤：衡量简历与职位发布的匹配程度，以书面或语音形式进行筛选面试（Screen.ia 模块），评估候选人的软技能，然后向招聘人员提供按相关性排名的个人资料候选名单，招聘人员据此做出决定。",
-        "其模型基于两个基本条件：为候选人提供足够流畅和自然的体验以完成面试，并保证关键客户达到满足其要求的数据保护水平。",
-        "ElevenLabs 介入了 Screen.ai 的语音频道，而这正是这两个挑战相遇的地方。",
-        "Hippolyte.ai 首先测试了用于采访的通用文本转语音解决方案。但声音不够自然，延迟明显，交流缺乏流畅性。",
-        "在招聘中，这些细节直接影响候选人的体验。虚假或不愉快的谈话，候选人挂断电话：公司失去了花费时间和金钱寻找的资料",
-        "第二个限制在商业上同样重要。 Hippolyte.ai 与关键客户合作，在签名前仔细检查候选人数据的处理条件。因此，任何涉及欧盟以外数据处理的提供商都可能成为阻碍点。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "Hippolyte.ai 需要足够自然的声音来让候选人参与对话，同时满足其关键客户的合规要求。我们设法调和了两者，没有妥协。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "4 830 préqualifications de candidats réalisées en trois semaines, avec des données traitées en Europe",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/hippolyte",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "4 830 préqualifications de candidats réalisées en trois semaines, avec des données traitées en Europe"
-      },
-      "raw": {
-        "title": "4,830 candidate prequalifications completed in three weeks, with data processed in Europe",
-        "url": "https://elevenlabs.io/blog/hippolyte",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:56:19.234Z"
-      }
-    },
-    {
-      "id": "sig-d41c1f002e",
-      "title": "使用 ElevenAgents 后，Trinity Logistics 的利润提高了 25%",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 联系销售人员 Trinity Logistics 是一家建立在强大人际关系基础上的第三方物流提供商 (3PL)。他们的独特之处在于他们致力于以人为本的文化，优先考虑与他们所服务的每个运营商和客户的深厚关系和个人接触。这不是货运和物流公司的典型差异化因素。 Trinity 始终因其“以人为本",
-          "现在，为了支持这个以人为本的团队，Trinity 引入了 11 个代理来自动化其入站销售工作流程。当承运人致电询问行业板上发布的负载时，代理商会根据 Trinity 设置的参数协商费率并预订运费。这使得承运人能够以无缝、零接触的交易方式完成整个预订流程。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/trinity-logistics"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 联系销售人员 客户案例 Trinity Logistics 通过 ElevenAgents 预订的货件利润提高了 25% 撰写者：Jess Day Juan Castellanos Caroline Plonski 发布于 2026 年 10 月 20 日 收听 收听这篇文章",
-        "0:00 1.0x 了解更多 联系销售人员 Trinity Logistics 是一家建立在强大人际关系基础上的第三方物流提供商 (3PL)。他们的独特之处在于他们致力于以人为本的文化，优先考虑与他们所服务的每个运营商和客户的深厚关系和个人接触。这不是货运和物流公司的典型差异化因素。 Trinity 始终因其“以人为本的货运解决方案®”而成为头条新闻，从一家小型区域经纪人成长为一家领先的全国性物流提供商，同时专注于最重要的事情：提供卓越的服务、建立持久的关系以及以正确的方式做事。",
-        "现在，为了支持这个以人为本的团队，Trinity 引入了 11 个代理来自动化其入站销售工作流程。当承运人致电询问行业板上发布的负载时，代理商会根据 Trinity 设置的参数协商费率并预订运费。这使得承运人能够以无缝、零接触的交易方式完成整个预订流程。",
-        "在 Trinity 开始使用 ElevenLabs 之前，他们通过外部提供商自动化了入站呼叫。不断增加的通话量可能会导致服务成本过高而难以维持。作为效率计划的一部分，他们决定将该功能引入内部，并直接向 ElevenLabs 寻求本地解决方案。他们选择 ElevenAgents 是因为它的自助服务性质使 Trinity 可以轻松地与其自定义操作系统集成并快速部署工作流程并有效地响应系统需求和反馈。",
-        "然而，这并不是启动一个全新的流程，团队非常谨慎地对待迁移。他们不想破坏当前的工作流程。成功的标准是运营团队中没有人注意到技术团队已经进行了平台重组。他们设计了一个流程，一次转换一个团队，每周在进入下一个部门之前监控反馈，最后，员工甚至不知道他们已经迁移到新系统。",
-        "这个内部平台立即为他们的团队提供了更大的控制权，使他们能够快速响应内部反馈并完善工作流程，而不会因外部供应商周期而延迟。他们还能够将 Trinity 的运输管理系统 (TMS) 与 ElevenLabs 集成。这种本机连接使他们的工程团队能够更快地部署更新并缩短开发周期。与许多依赖昂贵、严格的第三方供应商的同行不同，Trinity 将此视为一项工程计划。他们将工作流程转移到内部，使他们能够根据实时反馈调整提示和代理行为，从数周的供应商周期转变为快速的内部调整。",
-        "结果以效率和业务影响结果来衡量",
-        "这并不是 Trinity 团队第一次测试人工智能解决方案，但考虑到他们对人和无缝体验的关注，他们仔细而深思熟虑地对待实验，现在正在考虑其他应用。未来的项目包括过滤来电量和构建客户支持代理来解决冗余查询。",
-        "“我们的系统与 ElevenLabs 的本机集成使我们能够顺利地实现费率协商自动化。这使我们的自动发货利润提高了 25%，同时将平台成本降低了 40%。”"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 联系销售人员 Trinity Logistics 是一家建立在强大人际关系基础上的第三方物流提供商 (3PL)。他们的独特之处在于"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Trinity Logistics gets 25% higher margins when using ElevenAgents",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/trinity-logistics",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Trinity Logistics gets 25% higher margins when using ElevenAgents"
-      },
-      "raw": {
-        "title": "Trinity Logistics gets 25% higher margins on shipments booked with ElevenAgents",
-        "url": "https://elevenlabs.io/blog/trinity-logistics",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:56:27.299Z"
-      }
-    },
-    {
-      "id": "sig-b3fcb2e42d",
-      "title": "特许经营商利用 ChatGPT Work 将现金核对时间缩短 94%",
-      "oneLiner": "Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。",
-      "summary": {
-        "oneSentence": "Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。",
-        "bullets": [
-          "Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/ted-taylor-restaurant"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。"
-      ],
-      "highlights": [
-        "Schlotzsky’s 和 Cinnabon 的一家独立特许经营商将菜单重新定价时间缩短了 95%，并建立了一个可以释放 10 万美元现金流的工作流程。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/ted-taylor-restaurant",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Franchisee reconciles cash in 94% less time with ChatGPT Work"
-      },
-      "raw": {
-        "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-        "url": "https://openai.com/index/ted-taylor-restaurant",
-        "fetched": false,
-        "savedAt": "2026-10-21T02:56:28.569Z"
-      }
-    },
-    {
-      "id": "sig-a84b6a7bee",
-      "title": "Terminal X 与 GPT-6.1 的高级投资者判断相符 88.6%",
-      "oneLiner": "Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。",
-      "summary": {
-        "oneSentence": "Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。",
-        "bullets": [
-          "Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/terminal-x"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。"
-      ],
-      "highlights": [
-        "Terminal X 的评估代理根据 54 个标准的标准对输出进行评级，使用 GPT-6.1 Sol 捕获基金授权的 25% 的偏差。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/terminal-x",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Terminal X matches senior investor judgment 88.6% with GPT-6.1"
-      },
-      "raw": {
-        "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-        "url": "https://openai.com/index/terminal-x",
-        "fetched": false,
-        "savedAt": "2026-10-21T02:56:29.795Z"
-      }
-    },
-    {
-      "id": "sig-f471f50db8",
-      "title": "DeepSeek V4.1 Flash 现已在 Token Pass 中提供 - Vercel",
-      "oneLiner": "Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Token Pass Token Pass 钱包。空槽位Kimi K3和GLM 5.3一",
-      "summary": {
-        "oneSentence": "Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Token Pass Token Pass 钱包。空槽位Kimi K3和GLM 5.3一",
-        "bullets": [
-          "Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Token Pass Token Pass 钱包。空槽位Kimi K3和GLM 5.3一起上移，一张标有DeepSeek V4.1 Flash的新卡被推到前面。 Tok",
-          "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、 Pi 、 Cline 、命令代码等）一起使用，或者使用 AI SDK 构建您自己的代理，默认情况下启用零数据保留。",
-          "从团队 AI Gateway 仪表板的 Token Pass 页面添加 DeepSeek V4.1 Flash，或阅读 Token Pass 文档进行设置。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Token Pass Token Pass 钱包。空槽位Kimi K3和GLM 5.3一",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/deepseek-v4-1-flash-is-now-available-in-token-pass"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Token Pass Token Pass 钱包。空槽位Kimi K3和GLM 5.3一起上移，一张标有DeepSeek V4.1 Flash的新卡被推到前面。 Token Pass 现在包括 DeepSeek V4.1 Flash，以及 Kimi K3 和 GLM 5.3，每个都通过其首选提供商访问，并且还会有更多型号。 DeepSeek 模型使用最新的权重 (1017)。",
-        "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、 Pi 、 Cline 、命令代码等）一起使用，或者使用 AI SDK 构建您自己的代理，默认情况下启用零数据保留。",
-        "从团队 AI Gateway 仪表板的 Token Pass 页面添加 DeepSeek V4.1 Flash，或阅读 Token Pass 文档进行设置。"
-      ],
-      "highlights": [
-        "Kimi K3 Moonshot AI GLM 5.3 Z.ai DeepSeek V4.1 Flash DeepSeek.ai Token Pass Toke",
-        "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、",
-        "从团队 AI Gateway 仪表板的 Token Pass 页面添加 DeepSeek V4.1 Flash，或阅读 Token Pass 文档进行设置。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "DeepSeek V4.1 Flash is now available in Token Pass - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/deepseek-v4-1-flash-is-now-available-in-token-pass",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "DeepSeek V4.1 Flash is now available in Token Pass - Vercel"
-      },
-      "raw": {
-        "title": "DeepSeek V4.1 Flash is now available in Token Pass",
-        "url": "https://vercel.com/changelog/deepseek-v4-1-flash-is-now-available-in-token-pass",
-        "fetched": true,
-        "savedAt": "2026-10-21T02:56:32.920Z"
-      }
-    },
-    {
-      "id": "sig-dbaa902542",
-      "title": "OpenAI 收购 Orchestra Bio",
-      "oneLiner": "OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。",
-      "summary": {
-        "oneSentence": "OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。",
-        "bullets": [
-          "OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/openai-to-acquire-orchestra-bio"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。"
-      ],
-      "highlights": [
-        "OpenAI 正在收购 Orchestra Bio，将人工智能驱动的操作引入生命科学研发，帮助生物制药团队加速药物开发并推进新疗法。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "OpenAI acquires Orchestra Bio",
-      "originalLang": "en",
-      "date": "2026-10-20",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "OpenAI acquires Orchestra Bio"
-      },
-      "raw": {
-        "title": "OpenAI acquires Orchestra Bio",
-        "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-        "fetched": false,
-        "savedAt": "2026-10-21T02:56:34.146Z"
       }
     }
   ]
