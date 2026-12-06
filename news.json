@@ -1,16 +1,23 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T05:41:27.912Z",
+  "updatedAt": "2026-12-06T05:24:37.397Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 431,
+  "itemCount": 430,
   "brief": {
-    "date": "2026-12-05",
-    "generatedAt": "2026-12-05T05:41:27.911Z",
-    "totalCount": 431,
+    "date": "2026-12-06",
+    "generatedAt": "2026-12-06T05:24:37.396Z",
+    "totalCount": 430,
     "todayCount": 0,
-    "headline": "今日 AI 信号 — 条 · 档案共 431 条",
+    "headline": "今日 AI 信号 — 条 · 档案共 430 条",
     "topUpdates": [
+      {
+        "id": "sig-819f28e69b",
+        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+        "stars": 4,
+        "oneLiner": "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+        "readMinutes": 5
+      },
       {
         "id": "sig-6f26e13812",
         "title": "MatrixCloud使用ElevenAgents构建实时AI代理",
@@ -38,37 +45,30 @@
         "stars": 4,
         "oneLiner": "弹性构建机器不再局限于固定的标准、增强和涡轮机器类型。",
         "readMinutes": 5
-      },
-      {
-        "id": "sig-9d20888656",
-        "title": "扩大加州公务员的人工智能使用范围",
-        "stars": 4,
-        "oneLiner": "一项新的全州范围协议使州和地方政府雇员可以使用 OpenAI 的技术，以支持他们代表加州人民的工作。",
-        "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-819f28e69b",
         "sig-6f26e13812",
         "sig-4b0195b745",
         "sig-7fc8d8b1e6",
         "sig-abc37e7517",
-        "sig-9d20888656",
-        "sig-1afbe853dc"
+        "sig-9d20888656"
       ],
       "newReleases": [
         "sig-fd1a4c4700",
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-819f28e69b",
         "sig-6f26e13812",
         "sig-4b0195b745",
         "sig-7fc8d8b1e6",
         "sig-abc37e7517",
         "sig-9d20888656",
         "sig-1afbe853dc",
-        "sig-f670e5086c",
-        "sig-98d96d9d65"
+        "sig-f670e5086c"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -89,21 +89,25 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-05T05:41:27.912Z",
-    "summary": "近 30 天共 274 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
-    "trends": [
-      {
-        "name": "Release",
-        "signal": "近 30 天 1 条相关更新",
-        "examples": [
-          "与智能体语音聊天 · Cursor"
-        ]
-      }
-    ],
+    "generatedAt": "2026-12-06T05:24:37.397Z",
+    "summary": "近 30 天共 271 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "trends": [],
     "focusAreas": [],
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-819f28e69b",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "oneLiner": "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "date": "2026-12-05",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
     {
       "id": "sig-9d20888656",
       "title": "扩大加州公务员的人工智能使用范围",
@@ -237,6 +241,54 @@
       "stars": 4
     },
     {
+      "id": "sig-97eeb16efc",
+      "title": "关于向后量子密码学过渡的联合声明",
+      "oneLiner": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-a7ba952ed8",
+      "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots",
+      "oneLiner": "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-257bab04e1",
+      "title": "GoDaddy 如何将 OpenAI Daybreak 引入日常安全工作",
+      "oneLiner": "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-f9f78bf750",
+      "title": "Momentic 构建可适应产品变化的软件测试",
+      "oneLiner": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+      "date": "2026-12-02",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
       "id": "sig-5568840391",
       "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
       "oneLiner": "我们的新开放模型可以预测人类细胞对候选治疗的反应。它与我们的学术合作伙伴合作，帮助研究人员找到了使先前耐药的肿瘤细胞对 CAR T 免疫疗法敏感的药物——这一发现已在实验室得到验证。",
@@ -331,69 +383,92 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-8d6c7c64bc",
-      "title": "双子座如何为金州勇士队的组织和球迷改变比赛。",
-      "oneLiner": "今天，我们正在扩大与金州勇士队的合作伙伴关系，让 Google Gemini 成为勇士队、2026 年 WNBA 冠军 Valkyries 和 Chase Center 的官方人工智能助理合作伙伴和官方生成人工智能和企业法学硕士合作伙伴。",
-      "date": "2026-11-24",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google AI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-3c6728c1bf",
-      "title": "GPT-6 模型展示了内在的蛋白质设计能力",
-      "oneLiner": "（在新窗口中打开）分享 主要发现： 主要发现： 仔细观察我们模型的蛋白质设计 实验室实验 1：设计与目标结合的小蛋白质 实验室实验 2：设计 3D 蛋白质结构的新序列 重新设计与目标结合的抗体部分 我们的模型还能设计和预测什么？局限性 下一",
-      "date": "2026-11-24",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-f3aa9260f1",
-      "title": "与 Astra 一起寻找遥远的行星",
-      "oneLiner": "两名业余天文学家使用 Codex 和 Astra 在公共望远镜数据中寻找行星的迹象。现在，他们为专业天文学家提供了一些可以更仔细观察的地方。",
-      "date": "2026-11-24",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-dd94f7af62",
-      "title": "从光谱到结构：利用 Google Antigravity 的质谱技能识别分子",
-      "oneLiner": "Robert Brunck、Stefan Ganscha、Swaroop Guntupalli、Dariusz Lasecki、Gabriella Marfani、Jack Mason、Hussain Masoom、Rose Mirshaf",
-      "date": "2026-11-24",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google DeepMind",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-ec442b764e",
-      "title": "Intentful 如何利用点来为成长腾出更多时间",
-      "oneLiner": "小企业创始人的点如何帮助她进行研究和提出建议，同时提醒她重要信息并解决问题。",
-      "date": "2026-11-24",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-819f28e69b",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "oneLiner": "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+      "summary": {
+        "oneSentence": "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+        "bullets": [
+          "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+          "我们立即向美国政府报告了这些弱点，并从那时起一直与他们密切合作，包括就披露内容和披露时间进行密切磋商，同时强调需要采取负责任和迅速的行动。政府在 12 月 2 日的公告中提到了这些发现 ⁠（在新窗口中打开）。",
+          "我们强烈支持政府的号召 ⁠（在新窗口中打开）加快向后量子密码学的发展——新标准依赖于不同的数学原理，而这些原理没有相同的弱点。这些弱点也与 Anthropic 最近关于格密码学的论文无关（在新窗口中打开）。",
+          "人工智能正在快速发展，美国实验室并不是唯一的研究实验室。我们和其他人都可以通过采取美国国家安全局制定的步骤来应对这些挑战。 OpenAI 和 Anthropic 正在积极地将我们自己的系统的迁移从几年前推进到 2027 年上半年，其中关键系统将提前完成迁移。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/joint-statement-recent-advances-cryptography"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
+        "我们立即向美国政府报告了这些弱点，并从那时起一直与他们密切合作，包括就披露内容和披露时间进行密切磋商，同时强调需要采取负责任和迅速的行动。政府在 12 月 2 日的公告中提到了这些发现 ⁠（在新窗口中打开）。",
+        "我们强烈支持政府的号召 ⁠（在新窗口中打开）加快向后量子密码学的发展——新标准依赖于不同的数学原理，而这些原理没有相同的弱点。这些弱点也与 Anthropic 最近关于格密码学的论文无关（在新窗口中打开）。",
+        "人工智能正在快速发展，美国实验室并不是唯一的研究实验室。我们和其他人都可以通过采取美国国家安全局制定的步骤来应对这些挑战。 OpenAI 和 Anthropic 正在积极地将我们自己的系统的迁移从几年前推进到 2027 年上半年，其中关键系统将提前完成迁移。",
+        "我们测试模型的加密功能，以在发布模型之前了解它们可以做什么，因为尽早发现弱点可以让防御者有时间采取行动。这是密码学的最佳实践：系统通过多次尝试破解系统来赢得信任。正如图灵奖获得者、密码学家 Shafi Goldwasser 本周所写的那样（在新窗口中打开），减缓合法研究并不能阻止对手做出类似的发现。我们限制了对这些发现的访问，加强了我们最有能力的模型的安全性，并且没有发布我们的方法或确切的发现时间表。两家公司还加强了对我们的商业和内部模型的保护措施，以防止他们帮助对广泛使用的加密技术发起新的攻击。"
+      ],
+      "highlights": [
+        "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现",
+        "我们立即向美国政府报告了这些弱点，并从那时起一直与他们密切合作，包括就披露内容和披露时间进行密切磋商，同时强调需要采取负责任和迅速的行动。政府在 12 月 2 ",
+        "我们强烈支持政府的号召 ⁠（在新窗口中打开）加快向后量子密码学的发展——新标准依赖于不同的数学原理，而这些原理没有相同的弱点。这些弱点也与 Anthropic "
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "originalLang": "en",
+      "date": "2026-12-05",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+      },
+      "raw": {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:04.674Z"
+      }
+    },
     {
       "id": "sig-6f26e13812",
       "title": "MatrixCloud使用ElevenAgents构建实时AI代理",
@@ -1302,6 +1377,252 @@
         "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
         "fetched": true,
         "savedAt": "2026-12-05T05:41:23.975Z"
+      }
+    },
+    {
+      "id": "sig-15154fa185",
+      "title": "Tinsel Alpha 现已在 AI Gateway 上免费秘密提供 - Vercel",
+      "oneLiner": "Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而构建，专注于重复编码子任务和工具调用。",
+      "summary": {
+        "oneSentence": "Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而构建，专注于重复编码子任务和工具调用。",
+        "bullets": [
+          "Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而构建，专注于重复编码子任务和工具调用。",
+          "对于多模型工作流程，使用更大的推理模型来规划和处理复杂的工作，而 Tinsel Alpha 则负责集中编辑、工具调用和检查。除了编码和代理任务之外，它还支持文档摘要和提取。",
+          "Tinsel Alpha 不支持零数据保留。",
+          "通过 AI SDK 、兼容 OpenAI 的聊天完成和响应 API、兼容 Anthropic 的消息 API 或连接到 AI 网关的编码代理来调用它。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而构建，专注于重复编码子任务和工具调用。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而构建，专注于重复编码子任务和工具调用。",
+        "对于多模型工作流程，使用更大的推理模型来规划和处理复杂的工作，而 Tinsel Alpha 则负责集中编辑、工具调用和检查。除了编码和代理任务之外，它还支持文档摘要和提取。",
+        "Tinsel Alpha 不支持零数据保留。",
+        "通过 AI SDK 、兼容 OpenAI 的聊天完成和响应 API、兼容 Anthropic 的消息 API 或连接到 AI 网关的编码代理来调用它。",
+        "使用 Stealth/tinsel-alpha 作为模型名称：",
+        "API Claude Code fx 聊天完成 API API Claude Code Claude Code fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText({ 4 model: 'stealth/tinsel-alpha', 5prompt: '编写一个从源代码中提取 TODO 注释和行号的 TypeScript 函数。', 6 });复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择stealth/tinsel-alpha。有关详细信息，请参阅编码代理指南。",
+        "尝试在模型游乐场中免费预览重复编码或工具使用任务。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
+      ],
+      "highlights": [
+        "Tinsel Alpha 现已在 AI Gateway 上作为隐形预览版提供，在隐形期间免费使用。它是一个小型且功能强大的模型，专为可扩展的编码和代理工作流程而",
+        "对于多模型工作流程，使用更大的推理模型来规划和处理复杂的工作，而 Tinsel Alpha 则负责集中编辑、工具调用和检查。除了编码和代理任务之外，它还支持文档",
+        "Tinsel Alpha 不支持零数据保留。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Tinsel Alpha is now available in stealth for free on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-04",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Tinsel Alpha is now available in stealth for free on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+        "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:15.729Z"
+      }
+    },
+    {
+      "id": "sig-e92a33f055",
+      "title": "Vercel Sandbox 现在支持 Arm®",
+      "oneLiner": "Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交叉构建，或者直接运行基于 Arm 的二进制文件。",
+      "summary": {
+        "oneSentence": "Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交叉构建，或者直接运行基于 Arm 的二进制文件。",
+        "bullets": [
+          "Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交叉构建，或者直接运行基于 Arm 的二进制文件。",
+          "创建沙箱时传递架构：“arm64”。为了兼容性，默认保留 amd64。",
+          "index.js 1 从“@vercel/sandbox”导入{Sandbox}； 2 3 const sandbox =等待Sandbox。创建（{架构：“arm64”}）； 4 控制台。日志（沙箱。架构）； //arm64 创建一个arm64沙箱。",
+          "universal 、 node 、 python 和 ubuntu Vercel 托管映像现在包含 arm64 版本。要使用您自己的映像，请针对 linux/arm64 构建该映像并将其推送到 Vercel Container Registry 。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交叉构建，或者直接运行基于 Arm 的二进制文件。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-sandbox-now-supports-arm"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交叉构建，或者直接运行基于 Arm 的二进制文件。",
+        "创建沙箱时传递架构：“arm64”。为了兼容性，默认保留 amd64。",
+        "index.js 1 从“@vercel/sandbox”导入{Sandbox}； 2 3 const sandbox =等待Sandbox。创建（{架构：“arm64”}）； 4 控制台。日志（沙箱。架构）； //arm64 创建一个arm64沙箱。",
+        "universal 、 node 、 python 和 ubuntu Vercel 托管映像现在包含 arm64 版本。要使用您自己的映像，请针对 linux/arm64 构建该映像并将其推送到 Vercel Container Registry 。",
+        "Terminal.sh 1 vercel vcr 构建 docker 。 my-app:latest --platform linux/arm64 --push 构建 arm64 映像并将其推送到 Vercel 容器注册表。",
+        "将您的 Sandbox SDK 或 CLI 更新到最新版本。",
+        "Terminal.sh 1 pnpm add @vercel/sandbox@5.2.0 升级 JavaScript SDK。",
+        "阅读架构文档来创建您的第一个 arm64 沙箱。",
+        "安迪·沃勒、卢克·菲利普斯-谢尔德、伊丽莎白·吕尔克、威尔逊·王、普拉纳夫·坎奇"
+      ],
+      "highlights": [
+        "Vercel Sandbox 现在在 iad1 区域的公开测试版中支持 arm64。您可以使用 linux/arm64 容器映像，而无需针对 amd64 进行交",
+        "创建沙箱时传递架构：“arm64”。为了兼容性，默认保留 amd64。",
+        "index.js 1 从“@vercel/sandbox”导入{Sandbox}； 2 3 const sandbox =等待Sandbox。创建（{架构：“a"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Sandbox now supports Arm®",
+      "originalLang": "en",
+      "date": "2026-12-04",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Sandbox now supports Arm®"
+      },
+      "raw": {
+        "title": "Vercel Sandbox now supports Arm®",
+        "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:26.272Z"
+      }
+    },
+    {
+      "id": "sig-b4f3a6c185",
+      "title": "Vercel Connect 添加了 Jira Webhook 事件",
+      "oneLiner": "Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并将其转发到您的项目。",
+      "summary": {
+        "oneSentence": "Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并将其转发到您的项目。",
+        "bullets": [
+          "Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并将其转发到您的项目。",
+          "触发器涵盖跨问题、评论、冲刺和项目版本的所有 20 个 Jira 动态 Webhook 事件。通常情况下，Webhook 在 Jira 中仅保持活动状态 30 天，但 Connect 使用您的令牌自动更新它们。",
+          "要从 CLI 启用触发器，请使用 --trigger-input 在文件中传递 Jira 站点 ID、JQL 过滤器和事件，然后附加一个项目来接收它们。运行 vercel connect create jira --help --json 以查看文件所需的字段。",
+          "1 vercel connect create jira --name acme-jira 2 vercel connect update jira/acme-jira --triggers --trigger-input @triggers.json 3 vercel connect Attach jira/acme"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并将其转发到您的项目。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并将其转发到您的项目。",
+        "触发器涵盖跨问题、评论、冲刺和项目版本的所有 20 个 Jira 动态 Webhook 事件。通常情况下，Webhook 在 Jira 中仅保持活动状态 30 天，但 Connect 使用您的令牌自动更新它们。",
+        "要从 CLI 启用触发器，请使用 --trigger-input 在文件中传递 Jira 站点 ID、JQL 过滤器和事件，然后附加一个项目来接收它们。运行 vercel connect create jira --help --json 以查看文件所需的字段。",
+        "1 vercel connect create jira --name acme-jira 2 vercel connect update jira/acme-jira --triggers --trigger-input @triggers.json 3 vercel connect Attach jira/acme-jira --triggers --trigger-path /api/jira-events 创建 Jira 连接器并对其进行授权，然后启用触发器并附加项目。",
+        "请阅读 Connect 触发器文档和 Vercel Connect CLI 参考以开始使用。"
+      ],
+      "highlights": [
+        "Vercel Connect 现在支持 Jira 的 Webhook 触发器。 Connect 向 Jira Cloud 注册 Webhook，验证每个事件，并",
+        "触发器涵盖跨问题、评论、冲刺和项目版本的所有 20 个 Jira 动态 Webhook 事件。通常情况下，Webhook 在 Jira 中仅保持活动状态 30 ",
+        "要从 CLI 启用触发器，请使用 --trigger-input 在文件中传递 Jira 站点 ID、JQL 过滤器和事件，然后附加一个项目来接收它们。运行 v"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Connect adds Jira webhook events",
+      "originalLang": "en",
+      "date": "2026-12-04",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Connect adds Jira webhook events"
+      },
+      "raw": {
+        "title": "Vercel Connect adds Jira webhook events",
+        "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:32.430Z"
       }
     },
     {
@@ -3346,6 +3667,514 @@
         "url": "https://elevenlabs.io/blog/nerdwallet",
         "fetched": true,
         "savedAt": "2026-12-04T12:32:33.019Z"
+      }
+    },
+    {
+      "id": "sig-97eeb16efc",
+      "title": "关于向后量子密码学过渡的联合声明",
+      "oneLiner": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+      "summary": {
+        "oneSentence": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+        "bullets": [
+          "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+          "我们强烈支持美国政府发布的指南 ⁠（在新窗口中打开），敦促各组织转向美国国家标准与技术研究所 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加速迁移。我们正在努力支持组织和政府在互联网上实施这一变革。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/joint-statement-post-quantum-cryptography"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+        "我们强烈支持美国政府发布的指南 ⁠（在新窗口中打开），敦促各组织转向美国国家标准与技术研究所 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加速迁移。我们正在努力支持组织和政府在互联网上实施这一变革。"
+      ],
+      "highlights": [
+        "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 的联合声明。",
+        "我们强烈支持美国政府发布的指南 ⁠（在新窗口中打开），敦促各组织转向美国国家标准与技术研究所 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加速迁"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Joint statement on transition to post-quantum cryptography",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Joint statement on transition to post-quantum cryptography"
+      },
+      "raw": {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:35.570Z"
+      }
+    },
+    {
+      "id": "sig-a7ba952ed8",
+      "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots",
+      "oneLiner": "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+      "summary": {
+        "oneSentence": "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+        "bullets": [
+          "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+          "共享 将正在进行的工作委托给点 将正在进行的工作委托给点 ChatGPT 中的新 Salesforce 工作流程使用 OpenAI 构建 使用现有的 Salesforce 权限和控件 可用性 将正在进行的工作委托给点 ChatGPT 中的新 Salesforce 工作流程使用 OpenAI 构建 使用现有的 Sales",
+          "借助目前处于测试版的增强版 Salesforce 插件，市场推广团队可以在 ChatGPT 中通过语音讨论客户信息，并将正在进行的工作委托给 OpenAI 的主动代理 dot。增强的 Salesforce 插件添加了来自 Marketing Cloud 和 Revenue Cloud 的工作流程以及新的 Sales C",
+          "Dots 是个人人工智能代理，可以承担正在进行的工作并在对话之间不断取得进展。团队可以在 ChatGPT 或 Slack 中为他们分配工作，包括在共享频道中。 Dots 可以使用 Salesforce 客户信息来准备材料、执行任务并跟进工作进展。这为团队提供了一种在保留决策责任的同时委派日常协调的方法。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/expanding-our-salesforce-partnership"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的使用。",
+        "共享 将正在进行的工作委托给点 将正在进行的工作委托给点 ChatGPT 中的新 Salesforce 工作流程使用 OpenAI 构建 使用现有的 Salesforce 权限和控件 可用性 将正在进行的工作委托给点 ChatGPT 中的新 Salesforce 工作流程使用 OpenAI 构建 使用现有的 Salesforce 权限和控件 可用性 我们正在扩大与 Salesforce 的合作伙伴关系，将新的销售、营销和收入运营工作流程引入 ChatGPT，并通过 OpenAI 模型为更多 Salesforce 产品提供支持。此外，Salesforce 还将向其所有开发人员和知识工作者提供 ChatGPT Enterprise 和 Codex。",
+        "借助目前处于测试版的增强版 Salesforce 插件，市场推广团队可以在 ChatGPT 中通过语音讨论客户信息，并将正在进行的工作委托给 OpenAI 的主动代理 dot。增强的 Salesforce 插件添加了来自 Marketing Cloud 和 Revenue Cloud 的工作流程以及新的 Sales Cloud 技能。已经使用 Salesforce 的团队可以花费更少的时间来整理客户信息，并花更多的时间来响应客户需求、改进营销活动并推动交易，而无需移动数据或替换他们已经使用的流程。",
+        "Dots 是个人人工智能代理，可以承担正在进行的工作并在对话之间不断取得进展。团队可以在 ChatGPT 或 Slack 中为他们分配工作，包括在共享频道中。 Dots 可以使用 Salesforce 客户信息来准备材料、执行任务并跟进工作进展。这为团队提供了一种在保留决策责任的同时委派日常协调的方法。",
+        "例如，准备客户会议的卖家可以在 ChatGPT 中通过语音谈论帐户上的更改，询问后续情况，然后要求点保持简报最新。如果支持问题在会议之前升级，该点可以从 Salesforce 获取最新详细信息，更新简报并主动在 Slack 中标记更改，从而让卖家有时间决定如何与客户解决问题。",
+        "在销售、营销和收入运营中，增强的 Salesforce 插件可帮助团队使用 Salesforce 中已有的客户信息和工作流程从分析转向后续步骤：",
+        "销售：使用 Sales Cloud 信息审查管道风险、准备会议、起草后续行动并准备机会更新。",
+        "营销：使用 Marketing Cloud 信息准备有针对性的营销活动以供审核、评估绩效并确定改进措施。",
+        "收入运营：使用 Revenue Cloud 产品和定价数据来构建或修改报价，并通过 Salesforce 的审批流程进行路由。",
+        "在 OpenAI，我们的市场推广团队使用 ChatGPT 和 Salesforce 来准备客户会议、管理机会并跟进客户。"
+      ],
+      "highlights": [
+        "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型构建更多产品，并扩展其对ChatGPT和Codex的",
+        "共享 将正在进行的工作委托给点 将正在进行的工作委托给点 ChatGPT 中的新 Salesforce 工作流程使用 OpenAI 构建 使用现有的 Sales",
+        "借助目前处于测试版的增强版 Salesforce 插件，市场推广团队可以在 ChatGPT 中通过语音讨论客户信息，并将正在进行的工作委托给 OpenAI 的主"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+      },
+      "raw": {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:47.811Z"
+      }
+    },
+    {
+      "id": "sig-257bab04e1",
+      "title": "GoDaddy 如何将 OpenAI Daybreak 引入日常安全工作",
+      "oneLiner": "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+      "summary": {
+        "oneSentence": "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+        "bullets": [
+          "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+          "分享 将产品开发与安全测试相结合 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 GoDaddy 帮助数百万企业家建立和发展他们的业务，从保护域名、建立网络形象到接受付款。为了保护这些企业，GoDaddy 构建了一个由 OpenAI Daybreak 提供支持",
+          "GoDaddy 依靠 Daybreak Blue 和 Red 来实现其安全工作流程的不同部分。 Daybreak Blue 可帮助开发人员进行代码审查和漏洞分类，识别潜在的安全问题并评估需要注意的问题。 Daybreak Red 使安全团队能够从攻击者的角度测试弱点。它们共同让 GoDaddy 能够更全面地了解安全风险",
+          "GoDaddy 工程师正在以安全团队仅通过手动工作无法匹敌的速度生成代码和发布产品。作为回应，该公司正在使用人工智能从产品开发的最早阶段评估安全性。在系统成型时审查设计和潜在威胁使工程团队能够在构建过程中解决风险。对于 GoDaddy 来说，目标是维持交付速度，同时不允许安全风险随之增长。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/business/customer-stories/godaddy"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+        "分享 将产品开发与安全测试相结合 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 GoDaddy 帮助数百万企业家建立和发展他们的业务，从保护域名、建立网络形象到接受付款。为了保护这些企业，GoDaddy 构建了一个由 OpenAI Daybreak 提供支持的人工智能辅助渗透测试平台。该平台可自动对每个新产品或主要增强功能进行安全测试，使测试成为产品交付的一部分。",
+        "GoDaddy 依靠 Daybreak Blue 和 Red 来实现其安全工作流程的不同部分。 Daybreak Blue 可帮助开发人员进行代码审查和漏洞分类，识别潜在的安全问题并评估需要注意的问题。 Daybreak Red 使安全团队能够从攻击者的角度测试弱点。它们共同让 GoDaddy 能够更全面地了解安全风险，从代码中的弱点到攻击者利用它们的方式。",
+        "GoDaddy 工程师正在以安全团队仅通过手动工作无法匹敌的速度生成代码和发布产品。作为回应，该公司正在使用人工智能从产品开发的最早阶段评估安全性。在系统成型时审查设计和潜在威胁使工程团队能够在构建过程中解决风险。对于 GoDaddy 来说，目标是维持交付速度，同时不允许安全风险随之增长。",
+        "GoDaddy 通过其渗透测试平台将这种方法付诸实践，该平台在其团队推出新产品和重大增强功能时自动执行安全检查。它位于更广泛的人工智能辅助安全工作流程中，涵盖系统设计、威胁建模和代码审查。",
+        "GoDaddy 的团队确定自动化可以在哪些方面发挥作用以及哪些决策需要人类判断。 Geethakumar 表示，团队必须权衡行动的后果、是否可以逆转，以及对客户的潜在影响。",
+        "GoDaddy 还致力于将其人工智能辅助安全功能扩展到遗留系统。这些旧系统对业务仍然至关重要，但随着时间的推移，未解决的漏洞可能会不断累积。识别并解决这些弱点对于保护 GoDaddy 及其客户所依赖的基础设施至关重要。",
+        "对于 GoDaddy 来说，这也意味着将工作从代码扩展到构成业务的网络、系统和产品。这些系统相互依赖，因此其中一个系统的妥协可能会影响与其连接的其他系统。了解这些依赖关系可以让 GoDaddy 的安全团队更清楚地了解攻击如何传播以及哪些系统和客户可能受到影响。",
+        "产品更新、实用指南、即将举办的活动等等。",
+        "订阅即表示您同意接收来自 OpenAI 的电子邮件。您可以随时取消订阅。请阅读我们的隐私政策 ⁠。"
+      ],
+      "highlights": [
+        "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
+        "分享 将产品开发与安全测试相结合 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 将产品开发与安全测试相结合 将网络防御扩展到遗留系统 GoDaddy 帮",
+        "GoDaddy 依靠 Daybreak Blue 和 Red 来实现其安全工作流程的不同部分。 Daybreak Blue 可帮助开发人员进行代码审查和漏洞分类"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/godaddy",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work"
+      },
+      "raw": {
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "url": "https://openai.com/business/customer-stories/godaddy",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:23:59.328Z"
+      }
+    },
+    {
+      "id": "sig-f9f78bf750",
+      "title": "Momentic 构建可适应产品变化的软件测试",
+      "oneLiner": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+      "summary": {
+        "oneSentence": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+        "bullets": [
+          "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+          "由 Momentic 测试的提交（2026 年 9 月 - 11 月）",
+          "Momentic 的 AI QA 工程师 Mo 在 2,400 多个组织中举办的会议（2026 年 9 月至 11 月）",
+          "为客户进行测试（2026 年 9 月至 11 月）"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/business/customer-stories/momentic"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+        "由 Momentic 测试的提交（2026 年 9 月 - 11 月）",
+        "Momentic 的 AI QA 工程师 Mo 在 2,400 多个组织中举办的会议（2026 年 9 月至 11 月）",
+        "为客户进行测试（2026 年 9 月至 11 月）",
+        "从生成测试到自我维护套件 从生成测试到自我维护套件 查找没人想到要测试的错误 Momentic 代理如何协同工作 运行测试、诊断故障和进行修复 从错误到回归测试 使测试与 AI 开发保持同步 从生成测试到自我维护套件 查找没人想到要测试的错误 Momentic 代理如何协同工作 运行测试、诊断故障和进行修复 从错误到回归测试使测试与人工智能开发保持同步虽然人工智能编码代理可以帮助团队更快地生成功能、重构代码和打开拉取请求，但每个更改在到达用户之前仍然需要进行验证，而大多数测试工具还没有跟上步伐。",
+        "传统工具依赖于与产品界面相关的脚本，这使得它们很脆弱。当登录流程发生变化、重新设计结帐页面或推出新产品时，测试就会中断。工程师们只能维护本应保护他们时间的测试。",
+        "Momentic ⁠（在新窗口中打开）以不同的前提开始。该公司希望工程师能够描述应该发生什么，并让系统确定如何执行和验证它，从基于选择器的自动化转向基于意图的验证。",
+        "如今，Momentic 使用 GPT‑6.2 Sol ⁠ 和 GPT‑6 Luna 来支持高效的浏览器自动化，以实现自我维护的测试套件，其中代理可以诊断故障、修复工作流程，并在产品更改时保持测试最新。同样的模型还为 Momentic 的 AI QA 工程师 Mo 提供支持，他可以像真实用户一样使用网络、移动和桌面应用程序在发布前查找错误。",
+        "Momentic 的产品首先专注于帮助团队根据自然语言指令创建和运行单独的测试。工程师描述了步骤和预期结果，Momentic 在页面上找到了正确的元素并检查了结果。但是，当登录页面发生更改或启动新的工作流程时，工程师仍然必须手动更新或创建测试。",
+        "现在，借助 Momentic 的自我维护测试套件，工程师可以像往常一样推送代码，同时 Momentic 在后台工作。当现有工作流程发生变化时，其代理会识别新的工作流程并更新测试，同时承担测试维护和发现新流程以进行验证的工作。"
+      ],
+      "highlights": [
+        "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间",
+        "由 Momentic 测试的提交（2026 年 9 月 - 11 月）",
+        "Momentic 的 AI QA 工程师 Mo 在 2,400 多个组织中举办的会议（2026 年 9 月至 11 月）"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Momentic builds software tests that adapt as products change",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/momentic",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Momentic builds software tests that adapt as products change"
+      },
+      "raw": {
+        "title": "Momentic builds software tests that adapt as products change",
+        "url": "https://openai.com/business/customer-stories/momentic",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:24:11.805Z"
+      }
+    },
+    {
+      "id": "sig-b8975e6a8b",
+      "title": "Flint v1.1 现已在 AI Gateway 上免费提供 - Vercel",
+      "oneLiner": "Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+      "summary": {
+        "oneSentence": "Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+        "bullets": [
+          "Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+          "Flint v1.1 是 Recursive 的开放权重专家混合模型的更新版本，用于编码代理（总参数 39.8B，每个令牌 2.5B 活跃），旨在研究代码库、修复错误、实现功能和编写测试。",
+          "与 Flint v1 相比，该更新改进了终端任务、MCP 工具使用和跨线束泛化。它可以跨线束以及自定义工具模式更可靠地调用工具，并且无法执行的工具调用错误要少得多。",
+          "推理始终处于开启状态（低、中或高努力）并与答案一起返回。它接受文本输入，支持工具调用和结构化输出，并具有由提示和输出共享的 262K-token 上下文窗口。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+        "Flint v1.1 是 Recursive 的开放权重专家混合模型的更新版本，用于编码代理（总参数 39.8B，每个令牌 2.5B 活跃），旨在研究代码库、修复错误、实现功能和编写测试。",
+        "与 Flint v1 相比，该更新改进了终端任务、MCP 工具使用和跨线束泛化。它可以跨线束以及自定义工具模式更可靠地调用工具，并且无法执行的工具调用错误要少得多。",
+        "推理始终处于开启状态（低、中或高努力）并与答案一起返回。它接受文本输入，支持工具调用和结构化输出，并具有由提示和输出共享的 262K-token 上下文窗口。",
+        "通过 AI SDK、聊天完成、响应和人类消息 API 或编码代理来调用它。使用 recursive/flint-v1.1 作为模型名称：",
+        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText({ 4 model: 'recursive/flint-v1.1', 5prompt: '编写一个检查字符串是否为有效 IPv4 地址的 Python 函数。', 6 }); 7 8 for wait (const text of result.textStream) { 9 process .textStream 。标准输出。写（文字）； 10 } 复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择recursive/flint-v1.1。有关详细信息，请参阅编码代理指南。",
+        "在模型游乐场中尝试 Flint v1.1。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。"
+      ],
+      "highlights": [
+        "Recursive 的 Flint v1.1 现已在 AI Gateway 上免费提供，取代 recursive/flint-v1 。",
+        "Flint v1.1 是 Recursive 的开放权重专家混合模型的更新版本，用于编码代理（总参数 39.8B，每个令牌 2.5B 活跃），旨在研究代码库、修",
+        "与 Flint v1 相比，该更新改进了终端任务、MCP 工具使用和跨线束泛化。它可以跨线束以及自定义工具模式更可靠地调用工具，并且无法执行的工具调用错误要少得"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Flint v1.1 now available on AI Gateway for free - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Flint v1.1 now available on AI Gateway for free - Vercel"
+      },
+      "raw": {
+        "title": "Flint v1.1 now available on AI Gateway for free",
+        "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:24:21.402Z"
+      }
+    },
+    {
+      "id": "sig-51dde06e22",
+      "title": "Fish Audio S3 Pro 和 Transcribe 2 Pro 现已在 AI Gateway 上免费提供 - Vercel",
+      "oneLiner": "Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+      "summary": {
+        "oneSentence": "Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+        "bullets": [
+          "Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+          "两种型号在 12 月 31 日之前均可免费。",
+          "S3 Pro 是 Fish Audio 用于语音代理的文本转语音模型，与 S2 模型相比，延迟更低，语音更自然、准确。它使用与早期型号相同的 Fish Audio 声音。文本以 UTF-8 字节为单位，因此 ASCII 之外的字符（例如日语或重音字母）算作多个字符。",
+          "Fish-audio/s3-pro-free 与 Fish Audio 的免费端点上的 S3 Pro 型号相同。它速度较慢，并且没有延迟或正常运行时间保证，因此将其用于批量工作而不是实时语音。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+        "两种型号在 12 月 31 日之前均可免费。",
+        "S3 Pro 是 Fish Audio 用于语音代理的文本转语音模型，与 S2 模型相比，延迟更低，语音更自然、准确。它使用与早期型号相同的 Fish Audio 声音。文本以 UTF-8 字节为单位，因此 ASCII 之外的字符（例如日语或重音字母）算作多个字符。",
+        "Fish-audio/s3-pro-free 与 Fish Audio 的免费端点上的 S3 Pro 型号相同。它速度较慢，并且没有延迟或正常运行时间保证，因此将其用于批量工作而不是实时语音。",
+        "Transcribe 2 Pro 能够以更高的准确性和说话者分类来转录录音。文字记录用诸如 <|speaker:0|> 之类的标记来标记每个发言者，并且带有时间戳的片段会细分为各个单词。",
+        "将链接复制到标题文本转语音 使用generateSpeech从文本生成口语音频并写入结果：",
+        "AI SDK AI SDK AI SDK 1 import {generateSpeech} from 'ai' ; 2 从 'node:fs/promises' 导入 { writeFile } ； 3 4 const result =等待generateSpeech({5 model: 'fish-audio/s3-pro', 6 text: '今天过得怎么样？', 7 }); 8await writeFile('speech.mp3', result.audio.uint8Array);为代理复制 查看模型详细信息 ↗ 将链接复制到标题 语音转文本 使用 transcribe 将录音转录为文本。音频可以是缓冲区、base64 字符串或 URL：",
+        "AI SDK AI SDK AI SDK 1 import { transcribe } from 'ai' ; 2 从 'node:fs/promises' 导入 { readFile } ； 3 4 const result =等待转录（{5模型：'fish-audio/transcribe-2-pro'，6音频：await readFile（'speech.mp3'），7}）; 8 控制台。日志（结果。文本）； 9 控制台。日志（结果。段）；复制代理 查看模型详细信息 ↗ 将链接复制到标题 Playground 您还可以尝试 S3 Pro 和 Transcribe 2 Pro，而无需编写任何代码。打开模型页面，单击模型，然后发送文本或音频以在浏览器中收听或阅读结果。",
+        "有关音频模型的完整概述，请参阅语音快速入门。有关提供程序的更多详细信息，请参阅 Fish Audio AI SDK 文档 。您可以查看 AI Gateway 上提供的所有 Fish Audio 型号。"
+      ],
+      "highlights": [
+        "Fish Audio 的 S3 Pro 文本转语音模型和 Transcribe 2 Pro 语音转文本模型现已在 AI Gateway 上提供。",
+        "两种型号在 12 月 31 日之前均可免费。",
+        "S3 Pro 是 Fish Audio 用于语音代理的文本转语音模型，与 S2 模型相比，延迟更低，语音更自然、准确。它使用与早期型号相同的 Fish Audi"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free - Vercel"
+      },
+      "raw": {
+        "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
+        "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+        "fetched": true,
+        "savedAt": "2026-12-06T05:24:32.656Z"
       }
     },
     {
@@ -8403,7 +9232,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-05T05:41:24.930Z"
+        "retranslatedAt": "2026-12-06T05:24:33.660Z"
       }
     },
     {
@@ -22734,7 +23563,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-05T05:41:26.127Z"
+        "retranslatedAt": "2026-12-06T05:24:35.332Z"
       }
     },
     {
@@ -23853,7 +24682,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-05T05:41:27.109Z"
+        "retranslatedAt": "2026-12-06T05:24:36.593Z"
       }
     },
     {
@@ -34457,861 +35286,6 @@
         "url": "https://latent.space/p/ainews-black-october/",
         "fetched": false,
         "savedAt": "2026-10-26T02:45:12.167Z"
-      }
-    },
-    {
-      "id": "sig-693a362689",
-      "title": "现在又有 8 个 TLD 有资格获得 Pro - Vercel 的免费域名",
-      "oneLiner": "每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .digital 和 .agency ，使符合条件的 TLD 达到 16 个。",
-      "summary": {
-        "oneSentence": "每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .digital 和 .agency ，使符合条件的 TLD 达到 16 个。",
-        "bullets": [
-          "每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .digital 和 .agency ，使符合条件的 TLD 达到 16 个。",
-          "该优惠仍然涵盖每个团队一个域名，高级域名不符合条件。第一年后，您的域名将按照您认领域名时结账时显示的正常价格自动续订。",
-          "请在 vercel.com/domains 申领您的域名，并查看免费域名常见问题解答，了解符合条件的 TLD 和条款的完整列表。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .digital 和 .agency ，使符合条件的 TLD 达到 16 个。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/eight-more-tlds-now-eligible-for-a-free-domain-with-pro"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .digital 和 .agency ，使符合条件的 TLD 达到 16 个。",
-        "该优惠仍然涵盖每个团队一个域名，高级域名不符合条件。第一年后，您的域名将按照您认领域名时结账时显示的正常价格自动续订。",
-        "请在 vercel.com/domains 申领您的域名，并查看免费域名常见问题解答，了解符合条件的 TLD 和条款的完整列表。"
-      ],
-      "highlights": [
-        "每个专业团队都可以申请一年的免费域名。该优惠现在包括 .co 、 .studio 、 .company 、 .info 、 .pro 、 .live 、 .di",
-        "该优惠仍然涵盖每个团队一个域名，高级域名不符合条件。第一年后，您的域名将按照您认领域名时结账时显示的正常价格自动续订。",
-        "请在 vercel.com/domains 申领您的域名，并查看免费域名常见问题解答，了解符合条件的 TLD 和条款的完整列表。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Eight more TLDs now eligible for a free domain with Pro - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/eight-more-tlds-now-eligible-for-a-free-domain-with-pro",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Eight more TLDs now eligible for a free domain with Pro - Vercel"
-      },
-      "raw": {
-        "title": "Eight more TLDs now eligible for a free domain with Pro",
-        "url": "https://vercel.com/changelog/eight-more-tlds-now-eligible-for-a-free-domain-with-pro",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:57:58.622Z"
-      }
-    },
-    {
-      "id": "sig-27825e3003",
-      "title": "使用 Decisions API 构建响应速度更快的应用程序",
-      "oneLiner": "为任何应用做出快速、集中、低成本的决策。",
-      "summary": {
-        "oneSentence": "为任何应用做出快速、集中、低成本的决策。",
-        "bullets": [
-          "为任何应用做出快速、集中、低成本的决策。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：为任何应用做出快速、集中、低成本的决策。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/decisions-api"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "为任何应用做出快速、集中、低成本的决策。"
-      ],
-      "highlights": [
-        "为任何应用做出快速、集中、低成本的决策。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Build more responsive apps with the Decisions API",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/decisions-api",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Build more responsive apps with the Decisions API"
-      },
-      "raw": {
-        "title": "Build more responsive apps with the Decisions API",
-        "url": "https://openai.com/index/decisions-api",
-        "fetched": false,
-        "savedAt": "2026-10-23T02:57:59.871Z"
-      }
-    },
-    {
-      "id": "sig-5963bb5b3e",
-      "title": "Lufthansa Systems 如何使用 Figma Make 为驾驶舱制作逼真的地图原型 | Figma 博客",
-      "oneLiner": "飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-      "summary": {
-        "oneSentence": "飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-        "bullets": [
-          "飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-          "Pank Juvekar 汉莎航空首席产品设计师 Kristjan Gomboc 汉莎航空设计主管 当您为飞行员设计飞行导航软件时，风险很高，事实上，他们实际上是在 35,000 英尺的高度飞行。 Lufthansa Systems 的团队设计了 Lido 的飞行员应用程序，可在安装在驾驶舱内的 iPad 上运行，指导",
-          "去年，Lufthansa Systems 开始试验 Figma Make 产品团队通过 Figma Make 更快建立信念的 3 种方式从沟通复杂的行为到突破创意的边缘，ServiceNow、Ticketmaster 和 Affirm 的产品经理正在使用 Figma Make 来原型化他们的前进之路。",
-          "大多数人听到“航空软件”和图片座椅靠背屏幕。您在 Lufthansa Systems 实际构建了什么？"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/lufthansa-figma-make/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-        "Pank Juvekar 汉莎航空首席产品设计师 Kristjan Gomboc 汉莎航空设计主管 当您为飞行员设计飞行导航软件时，风险很高，事实上，他们实际上是在 35,000 英尺的高度飞行。 Lufthansa Systems 的团队设计了 Lido 的飞行员应用程序，可在安装在驾驶舱内的 iPad 上运行，指导飞行员和副驾驶在 250 多个机场从起飞到降落。该应用程序的核心是一个动态地图，需要显示有关飞行路径、各种程序、天气和机场地图的重要信息，而不会显得混乱。然而，构建感觉像真实的原型一直是一个挑战。",
-        "去年，Lufthansa Systems 开始试验 Figma Make 产品团队通过 Figma Make 更快建立信念的 3 种方式从沟通复杂的行为到突破创意的边缘，ServiceNow、Ticketmaster 和 Affirm 的产品经理正在使用 Figma Make 来原型化他们的前进之路。",
-        "大多数人听到“航空软件”和图片座椅靠背屏幕。您在 Lufthansa Systems 实际构建了什么？",
-        "我们开发了飞行员和副驾驶在驾驶舱内使用的软件，主要在安装在左侧和右侧的 iPad 上。我们的 Lido 产品套件涵盖了从飞行计划到滑行、起飞、飞行中操作、着陆和监控的整个飞行生命周期。每天有超过 100,000 名飞行员使用我们的 Lido Pilot 应用程序安全高效地飞行他们的航线。",
-        "地图是我们试点应用程序的关键元素。它充满了航空数据，如航线、航路点、紧急情况下的备用机场和湍流层，因此飞行员可以提高态势感知能力。还有机场移动地图 (AMM)，它可以引导飞行员从停车位到跑道。",
-        "为作为最终用户的飞行员进行构建是什么感觉？",
-        "在我以前的公司，接触最终用户始终是一个挑战。在这里，我们与他们的合作有多紧密，令人难以置信。今年我们进行了 100 多次试点会议，其中大部分是远程会议。我们还举办现场研讨会，每位产品设计师每年至少参加一次观察飞行。这意味着他们可以在常规飞行期间坐在驾驶舱内进行观察研究。",
-        "好处是飞行员对他们的工作非常热情，喜欢解释他们在做什么以及如何做。他们总是为我们提供宝贵的反馈。",
-        "困难的部分是你必须成为专家才能与专家交谈。如果你走进驾驶舱问新手问题，你就会失去它们。您需要能够说他们的语言并充分了解他们在做什么。如果你提出切中要害的问题，这些互动会非常富有成效。"
-      ],
-      "highlights": [
-        "飞行员依靠飞行软件来导航路线、查看空中交通、避免湍流等。为了给用户测试带来更多动态原型，Lufthansa Systems 转向 Figma Make。",
-        "Pank Juvekar 汉莎航空首席产品设计师 Kristjan Gomboc 汉莎航空设计主管 当您为飞行员设计飞行导航软件时，风险很高，事实上，他们实际上",
-        "去年，Lufthansa Systems 开始试验 Figma Make 产品团队通过 Figma Make 更快建立信念的 3 种方式从沟通复杂的行为到突破创"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Lufthansa Systems Prototypes Realistic Maps for the Cockpit With Figma Make  | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/lufthansa-figma-make/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Lufthansa Systems Prototypes Realistic Maps for the Cockpit With Figma Make  | Figma Blog"
-      },
-      "raw": {
-        "title": "How Lufthansa Systems prototypes realistic maps for the cockpit with Figma Make",
-        "url": "https://www.figma.com/blog/lufthansa-figma-make/",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:58:10.766Z"
-      }
-    },
-    {
-      "id": "sig-e66e9796ba",
-      "title": "超越树木覆盖：绘制世界森林类型图",
-      "oneLiner": "一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-      "summary": {
-        "oneSentence": "一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-        "bullets": [
-          "一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-          "保护地球的森林始于一个简单的问题：我们正在寻找什么类型的森林？从太空中看，古老的雨林、桉树种植园和油棕庄园看起来就像是同一片绿色。但它们的碳含量和生物多样性却截然不同。区分它们，并了解每个斑块随时间的变化，可以向我们展示哪些地方的保护工作正在发挥作用，哪些地方的天然林正在转变为种植园和农场。",
-          "今天，Google DeepMind 和 Google Research 与世界资源研究所 (WRI) 和国际应用系统分析研究所 (IIASA) 一起发布了 2020 年森林类型学 (ForTy)，这是一张全球地图，将地球上每 10 x 10 米的土地分为六种不同的森林和土地利用类型，这是欧盟森林砍伐监管的关键基线。除",
-          "所有森林都储存碳，而且森林是世界上大多数陆生植物和动物物种的家园。但森林的生态价值也取决于它的历史：从未被砍伐的原始森林比每十年或两年采伐一次的单一树种木材种植园拥有更多的碳和生物多样性。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google DeepMind 官网发布：一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-        "保护地球的森林始于一个简单的问题：我们正在寻找什么类型的森林？从太空中看，古老的雨林、桉树种植园和油棕庄园看起来就像是同一片绿色。但它们的碳含量和生物多样性却截然不同。区分它们，并了解每个斑块随时间的变化，可以向我们展示哪些地方的保护工作正在发挥作用，哪些地方的天然林正在转变为种植园和农场。",
-        "今天，Google DeepMind 和 Google Research 与世界资源研究所 (WRI) 和国际应用系统分析研究所 (IIASA) 一起发布了 2020 年森林类型学 (ForTy)，这是一张全球地图，将地球上每 10 x 10 米的土地分为六种不同的森林和土地利用类型，这是欧盟森林砍伐监管的关键基线。除此之外，我们还分享了一个早期时间序列，跟踪这些森林从 2017 年到 2025 年每年的变化，包括天然林被种植园或农场取代的情况。用户第一次可以年复一年地在全球范围内看到 10 米的细节，不仅可以看到森林消失的地方，还可以看到取代森林的地方：木材种植园、林木作物农场或其他土地。",
-        "所有森林都储存碳，而且森林是世界上大多数陆生植物和动物物种的家园。但森林的生态价值也取决于它的历史：从未被砍伐的原始森林比每十年或两年采伐一次的单一树种木材种植园拥有更多的碳和生物多样性。",
-        "大多数全球地图仅指示树木是否存在。这对于那些试图保护天然森林的人来说是一个挑战。例如，欧盟关于无森林砍伐产品 (EUDR) 的法规要求咖啡、可可或棕榈油等产品不得产自 2020 年为森林、后来转为农业的土地。同样，家具等木制品也必须没有森林退化：它们不能来自后来转变为人工林或人工林的原始森林，也不能来自后来转变为人工林的自然再生森林。因此，公司和监管机构不仅需要了解树木在哪里，还需要了解它们形成的森林类型（原始森林或再生森林、人工林或种植园、森林或农场）以及收获后什么取代了该森林。",
-        "去年，我们联合发布了《2020年世界天然森林》，这是一张10米分辨率的全球地图，将天然森林与所有其他树木覆盖区分开来。它提供了一个起点，帮助公司和监管机构实施欧盟毁林法规，并支持商品生产商履行不转变天然林的承诺。那张地图为每一块土地回答了一个问题：2020 年是否是天然林？ ForTy 更进一步，展示了那里有什么样的森林，从原始森林到木材种植园再到木本作物，以及通过新的时间序列，每年发生的变化。",
-        "具体来说，ForTy 根据联合国粮食及农业组织 (FAO) 的定义将土地分为六类：",
-        "2020 年森林类型图。每种颜色显示每平方公里最常见的森林或土地类型。在我们的 Earth Engine 应用程序中以 10 米的细节探索它。",
-        "训练我们的 ForTy 模型具有挑战性，因为这些类别部分取决于土地的使用方式，而不仅仅是土地的外观。为了让我们的模型了解差异，我们建立了一个大规模的森林类型示例集合，其中包含约 170 万个标记位置，这些位置取自专家调查、国家和地区数据集以及对模型遇到问题的地方的有针对性的审查。该模型采用专为应对遥感数据挑战而设计的定制架构，并以 AlphaEarth Foundations 嵌入、每 10 米像素的多年卫星观测数据紧凑摘要作为关键输入，因此它可以发现种植模式、生长周期和收获节奏等微妙线索。",
-        "从上面看，五个森林和木本作物类别可能看起来很相似。 ForTy 能够识别使它们与众不同的结构和季节模式的细微差异，并在全球地图数据库中准确地对它们进行分类。图像© Google Earth、Maxar Technologies、Airbus。"
-      ],
-      "highlights": [
-        "一张新的 10 米分辨率地图显示了世界上哪些森林是天然森林、人工森林或人工森林，以及它们如何随时间变化",
-        "保护地球的森林始于一个简单的问题：我们正在寻找什么类型的森林？从太空中看，古老的雨林、桉树种植园和油棕庄园看起来就像是同一片绿色。但它们的碳含量和生物多样性却截",
-        "今天，Google DeepMind 和 Google Research 与世界资源研究所 (WRI) 和国际应用系统分析研究所 (IIASA) 一起发布了 2"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Beyond tree cover: mapping the world’s forest types",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google DeepMind",
-        "author": "DeepMind",
-        "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-        "home": "https://deepmind.google/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Beyond tree cover: mapping the world’s forest types"
-      },
-      "raw": {
-        "title": "Beyond tree cover: mapping the world’s forest types",
-        "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:58:21.299Z"
-      }
-    },
-    {
-      "id": "sig-02ccacdc25",
-      "title": "什么是语音？含义、示例以及如何制作",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 在此页面上注册",
-          "画外音是一种视频制作技术，您可以听到讲话者的声音，但在屏幕上看不到他们。它经常用于电影、电视、广告和社交媒体，为视频中发生的事情提供更多背景信息。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/what-is-voice-over"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 注册博客资源 什么是语音？定义、示例及其工作原理 作者：Jack Limebear 发布时间：2026 年 10 月 22 日 听 听这篇文章",
-        "0:00 1.0x 了解更多 在此页面上注册",
-        "画外音是一种视频制作技术，您可以听到讲话者的声音，但在屏幕上看不到他们。它经常用于电影、电视、广告和社交媒体，为视频中发生的事情提供更多背景信息。",
-        "您不一定需要成为专业配音演员才能为您的视频创建高质量的配音。借助合适的技术，您可以在家中录制自己的声音，或使用人工智能创建适合您需求的自定义声音。",
-        "在本文中，我们将探讨配音的工作原理、如何创建自己的配音，以及现代人工智能模型如何使专业配音比以往任何时候都更容易获得。",
-        "画外音是视频中播放的看不见的人说话的音轨。画外音可以包括预先录制的真人表演或人工智能生成的语音。",
-        "您可能会看到该术语以三种方式书写：画外音、画外音和画外音。这三个词都很常用，“画外音”在制作行业中是典型的，而字典往往更喜欢用连字符连接的“画外音”。",
-        "画外音有多种用途，包括：",
-        "在画外音期间，讲话者声音的语气、节奏和表达方式与屏幕上的视觉内容相匹配，因此整个视频流畅流畅。无论是人类还是人工智能模型创建画外音，这些关键特征都存在。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 在此页面上注册"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "What is voice over? Meaning, examples, and how to make one",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/what-is-voice-over",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "What is voice over? Meaning, examples, and how to make one"
-      },
-      "raw": {
-        "title": "What is voice over? Definition, examples, and how it works",
-        "url": "https://elevenlabs.io/blog/what-is-voice-over",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:58:32.349Z"
-      }
-    },
-    {
-      "id": "sig-63c31ca523",
-      "title": "FDE 在 OpenAI 中意味着什么",
-      "oneLiner": "前向部署工程在 OpenAI 中意味着什么",
-      "summary": {
-        "oneSentence": "前向部署工程在 OpenAI 中意味着什么",
-        "bullets": [
-          "前向部署工程在 OpenAI 中意味着什么"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：前向部署工程在 OpenAI 中意味着什么",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/forward-deployed-engineering-means"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "前向部署工程在 OpenAI 中意味着什么"
-      ],
-      "highlights": [
-        "前向部署工程在 OpenAI 中意味着什么"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "What FDE means at OpenAI",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/forward-deployed-engineering-means",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "What FDE means at OpenAI"
-      },
-      "raw": {
-        "title": "What FDE means at OpenAI",
-        "url": "https://openai.com/index/forward-deployed-engineering-means",
-        "fetched": false,
-        "savedAt": "2026-10-23T02:58:33.563Z"
-      }
-    },
-    {
-      "id": "sig-7f47d88fd3",
-      "title": "长期静态凭证的消亡",
-      "oneLiner": "十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密成为每个请求的默认设置。如果没有它，浏览器和服务器之间的任何人都可以读取和篡改流",
-      "summary": {
-        "oneSentence": "十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密成为每个请求的默认设置。如果没有它，浏览器和服务器之间的任何人都可以读取和篡改流",
-        "bullets": [
-          "十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密成为每个请求的默认设置。如果没有它，浏览器和服务器之间的任何人都可以读取和篡改流量。",
-          "OAuth、OIDC、DBSC 和相关标准已经提供了安全身份验证的构建块，但标准本身并不能使安全方法成为规范。 HTTPS 需要使加密变得简单的工具，并需要持续推动以实现预期目标。 2010 年，机器对机器的身份验证仍然类似于 HTTPS，一些供应商和企业处于领先地位，而长期静态凭证仍然是许多 SaaS 供应商和基础设",
-          "在 Vercel，我们希望在网络上实现快速、安全的默认设置，包括我们自己的服务和 Marketplace 中的集成。我们构建了 OIDC UI，这是一个 shadcn/ui 注册表，为提供商提供信任策略表单和令牌验证代码。我们正在扩大 Vercel 的 OIDC 支持，并为 Marketplace 提供商设置新的身份验",
-          "将链接复制到标题 长期静态凭据是不安全的 长期静态凭据是应用程序不断重复使用的秘密，例如 API 密钥和数据库密码，通常不会过期。当代理承担更多有用的工作时，我们通过凭据授予他们访问我们的系统、工具和数据的权限，这些凭据可以授予远远超出手头任务的权限。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密成为每个请求的默认设置。如果没有它，浏览器和服务器之间的任何人都可以读取和篡改流",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/death-to-long-lived-static-credentials"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密成为每个请求的默认设置。如果没有它，浏览器和服务器之间的任何人都可以读取和篡改流量。",
-        "OAuth、OIDC、DBSC 和相关标准已经提供了安全身份验证的构建块，但标准本身并不能使安全方法成为规范。 HTTPS 需要使加密变得简单的工具，并需要持续推动以实现预期目标。 2010 年，机器对机器的身份验证仍然类似于 HTTPS，一些供应商和企业处于领先地位，而长期静态凭证仍然是许多 SaaS 供应商和基础设施提供商的默认设置。",
-        "在 Vercel，我们希望在网络上实现快速、安全的默认设置，包括我们自己的服务和 Marketplace 中的集成。我们构建了 OIDC UI，这是一个 shadcn/ui 注册表，为提供商提供信任策略表单和令牌验证代码。我们正在扩大 Vercel 的 OIDC 支持，并为 Marketplace 提供商设置新的身份验证要求。",
-        "将链接复制到标题 长期静态凭据是不安全的 长期静态凭据是应用程序不断重复使用的秘密，例如 API 密钥和数据库密码，通常不会过期。当代理承担更多有用的工作时，我们通过凭据授予他们访问我们的系统、工具和数据的权限，这些凭据可以授予远远超出手头任务的权限。",
-        "这些凭据可能会泄漏到代码存储库或聊天中，在服务或依赖项受到损害时被盗，或者在提示注入导致代理泄露它们时被暴露。不管怎样，攻击者都可以使用该凭证及其授予的权限，直到该凭证过期或被撤销。最近整个行业的凭证盗窃和供应链事件表明，当恶意代码可以读取生产中应用程序的凭证时，静态加密是不够的。",
-        "轮换暴露的凭据需要时间并需要在使用它们的系统之间进行协调，并且错误可能会扰乱生产。在 Vercel，出于谨慎考虑，我们之前已经花费了数千个工程时间进行多次非常痛苦的密钥轮换，而且我们再也不想这样做了。",
-        "将链接复制到标题更好的解决方案已经存在使用 OIDC，您的应用程序可以在不存储长期提供者密钥的情况下进行身份验证。受信任的发行者提供一个签名的、短期的令牌来标识应用程序，接收服务会在决定授予哪些访问权限之前验证该令牌。",
-        "被盗的令牌在过期后将停止工作，从而限制了该副本的使用时间，即使泄漏未被注意到。您的应用程序可以通过编程方式获取新的凭据，从而无需在使用它的系统之间分发和手动轮换持久提供程序密钥。",
-        "我们一直在 Vercel 中优先考虑 OIDC，以便应用程序可以访问 Blob、AI Gateway 和 Sandbox，而无需存储这些服务的长期密钥。我们的 OIDC 联盟自 2024 年起普遍可用，允许在 Vercel 上运行的应用程序根据配置的项目和环境信任策略将 Vercel 颁发的身份令牌交换为临时 AWS、Google Cloud 和 Azure 凭证。但对于开发人员来说，要停止管理长期密钥，这种支持必须扩展到他们的应用程序所依赖的所有服务。",
-        "将链接复制到标题 网络的其余部分尚未跟进 我们调查了 1,000 多家 SaaS 供应商，发现只有 8.4% 支持安全身份验证方法。"
-      ],
-      "highlights": [
-        "十五年前，您可以使用 TLS 来保护应用程序中最敏感的区域。然后，Google、Let's Encrypt、EFF 和其他公司在各地带头推动 HTTPS，使加密",
-        "OAuth、OIDC、DBSC 和相关标准已经提供了安全身份验证的构建块，但标准本身并不能使安全方法成为规范。 HTTPS 需要使加密变得简单的工具，并需要持续",
-        "在 Vercel，我们希望在网络上实现快速、安全的默认设置，包括我们自己的服务和 Marketplace 中的集成。我们构建了 OIDC UI，这是一个 sha"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Death to long-lived static credentials",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/death-to-long-lived-static-credentials",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Death to long-lived static credentials"
-      },
-      "raw": {
-        "title": "Death to long-lived static credentials",
-        "url": "https://vercel.com/blog/death-to-long-lived-static-credentials",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:58:44.351Z"
-      }
-    },
-    {
-      "id": "sig-ba6fa07d67",
-      "title": "Uber 通过 OpenAI 为所有员工带来 ChatGPT Work",
-      "oneLiner": "Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。",
-      "summary": {
-        "oneSentence": "Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。",
-        "bullets": [
-          "Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/uber-chatgpt-work-rollout"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。"
-      ],
-      "highlights": [
-        "Uber 正在向 30,000 多名员工推出 ChatGPT Work，帮助团队研究、分析数据、创建演示文稿并完成复杂的工作流程。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Uber brings ChatGPT Work to all employees with OpenAI",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Uber brings ChatGPT Work to all employees with OpenAI"
-      },
-      "raw": {
-        "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-        "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-        "fetched": false,
-        "savedAt": "2026-10-23T02:58:45.564Z"
-      }
-    },
-    {
-      "id": "sig-21efaf8a98",
-      "title": "使用 Vercel CLI 无需帐户即可部署 - Vercel",
-      "oneLiner": "您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-      "summary": {
-        "oneSentence": "您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-        "bullets": [
-          "您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-          "从未链接到 Vercel 的项目目录中，运行：",
-          "# 部署当前项目 vercel deploy --temporary # 部署单个文件 vercel deploy --temporary prototype.html 没有 Vercel 账户的情况下部署项目或单个文件",
-          "CLI 在需要时在本地构建您的项目，并返回您可以共享的部署 URL。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/deploy-without-an-account-using-vercel-cli"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-        "从未链接到 Vercel 的项目目录中，运行：",
-        "# 部署当前项目 vercel deploy --temporary # 部署单个文件 vercel deploy --temporary prototype.html 没有 Vercel 账户的情况下部署项目或单个文件",
-        "CLI 在需要时在本地构建您的项目，并返回您可以共享的部署 URL。",
-        "临时部署使用专用的 tmp.now 域，与 vercel.app 分开，并在一小时后过期，除非声明。",
-        "要保持您的项目正常运行，请打开 CLI 输出中的声明链接并登录或创建帐户。保持此链接的私密性。",
-        "请阅读 Vercel CLI 文档以开始使用。"
-      ],
-      "highlights": [
-        "您现在可以使用 Vercel CLI 将应用程序部署到 Vercel，而无需帐户。在登录并声明您的项目之前，使用实时 URL 可以更快地共享原型。",
-        "从未链接到 Vercel 的项目目录中，运行：",
-        "# 部署当前项目 vercel deploy --temporary # 部署单个文件 vercel deploy --temporary prototype."
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Deploy without an account using Vercel CLI - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/deploy-without-an-account-using-vercel-cli",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Deploy without an account using Vercel CLI - Vercel"
-      },
-      "raw": {
-        "title": "Deploy without an account using Vercel CLI",
-        "url": "https://vercel.com/changelog/deploy-without-an-account-using-vercel-cli",
-        "fetched": true,
-        "savedAt": "2026-10-25T02:47:28.459Z"
-      }
-    },
-    {
-      "id": "sig-474d465516",
-      "title": "DE STAAT - FREEDOM (Official Music Video)",
-      "oneLiner": "DE STAAT - FREEDOM (Official Music Video) OK well this is a first for me... at 00:44 in this new mus",
-      "summary": {
-        "oneSentence": "DE STAAT - FREEDOM (Official Music Video) OK well this is a first for me... at 00:44 in this new music video by Dutch al",
-        "bullets": [
-          "DE STAAT - FREEDOM (Official Music Video) OK well this is a first for me... at 00:44 in this new music video by Dutch alternative rock band De Staat : The visual effects are credited to Matties Groote"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://simonwillison.net/2026/Oct/22/de-staat-freedom/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "DE STAAT - FREEDOM (Official Music Video) OK well this is a first for me... at 00:44 in this new music video by Dutch alternative rock band De Staat : The visual effects are credited to Matties Grooten of Fake it or Leave it . Via flir on Hacker News Tags: music , ai , generative-ai , pelican-riding-a-bicycle"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "DE STAAT - FREEDOM (Official Music Video)",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Simon Willison",
-        "author": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Oct/22/de-staat-freedom/",
-        "home": "https://simonwillison.net/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "DE STAAT - FREEDOM (Official Music Video)"
-      },
-      "raw": {
-        "title": "DE STAAT - FREEDOM (Official Music Video)",
-        "url": "https://simonwillison.net/2026/Oct/22/de-staat-freedom/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:12.967Z"
-      }
-    },
-    {
-      "id": "sig-09776931f4",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "oneLiner": "Donating Agent Skills to the Agentic AI Foundation News today from Anthropic: We’re committed to kee",
-      "summary": {
-        "oneSentence": "Donating Agent Skills to the Agentic AI Foundation News today from Anthropic: We’re committed to keeping Agent Skills op",
-        "bullets": [
-          "Donating Agent Skills to the Agentic AI Foundation News today from Anthropic: We’re committed to keeping Agent Skills open, community-driven, and vendor-neutral. Today, we are donating the standard to"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://simonwillison.net/2026/Oct/22/donating-agent-skills/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Donating Agent Skills to the Agentic AI Foundation News today from Anthropic: We’re committed to keeping Agent Skills open, community-driven, and vendor-neutral. Today, we are donating the standard to the Agentic AI Foundation (AAIF) under the Linux Foundation, which we co-founded with Block and OpenAI last year, and to which we donated the Model Context Protocol (MCP). I'm pleased to note I called this one last December , when Anthropic first declared skills to be an \"open standard\": I wouldn't be surprised to see this end up in the AAIF , recently the new home of the MCP specification. Fun side note: since my blog content is available to Claude via the datasette-mcp plugin I found that post by prompting Claude to \" Use simonwillison.net MCP to find if I ever talked about how I want skills to be donated to a standards body \". Tags: standards , ai , generative-ai , llms , anthropic , model-context-protocol , skills"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "Donating Agent Skills to the Agentic AI Foundation",
-      "originalLang": "en",
-      "date": "2026-10-22",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Simon Willison",
-        "author": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Oct/22/donating-agent-skills/",
-        "home": "https://simonwillison.net/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "Donating Agent Skills to the Agentic AI Foundation"
-      },
-      "raw": {
-        "title": "Donating Agent Skills to the Agentic AI Foundation",
-        "url": "https://simonwillison.net/2026/Oct/22/donating-agent-skills/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:13.769Z"
       }
     }
   ]
