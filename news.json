@@ -1,16 +1,37 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T05:24:37.397Z",
+  "updatedAt": "2026-12-07T05:47:25.957Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 430,
+  "itemCount": 422,
   "brief": {
-    "date": "2026-12-06",
-    "generatedAt": "2026-12-06T05:24:37.396Z",
-    "totalCount": 430,
-    "todayCount": 0,
-    "headline": "今日 AI 信号 — 条 · 档案共 430 条",
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-07T05:47:25.956Z",
+    "totalCount": 422,
+    "todayCount": 3,
+    "headline": "今日 AI 信号 3 条 · 档案共 422 条",
     "topUpdates": [
+      {
+        "id": "sig-941421d0ed",
+        "title": "流程中的新增功能",
+        "stars": 4,
+        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "readMinutes": 5
+      },
+      {
+        "id": "sig-7823658448",
+        "title": "音频效果简介",
+        "stars": 4,
+        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "readMinutes": 5
+      },
+      {
+        "id": "sig-be75c40092",
+        "title": "多人协作智能体：无论你在哪里工作 · Cursor",
+        "stars": 4,
+        "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "readMinutes": 5
+      },
       {
         "id": "sig-819f28e69b",
         "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
@@ -24,51 +45,31 @@
         "stars": 4,
         "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
         "readMinutes": 5
-      },
-      {
-        "id": "sig-4b0195b745",
-        "title": "Amazon Ergo 1.0 现已在 Token Pass 中推出 - Vercel",
-        "stars": 4,
-        "oneLiner": "Amazon Ergo 1.0 是 Vercel Token Pass 中的特色模型。使用 Amazon 的开放权重模型通过 1M 令牌上下文窗口和工具调用进行代理编码，并实现零数据保留。",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-7fc8d8b1e6",
-        "title": "Vercel Drives 现在支持命名快照",
-        "stars": 4,
-        "oneLiner": "您现在可以创建 Vercel Drive 的命名快照。每一个都是您创建驱动器时内容的只读副本。稍后写入驱动器不会改变它。您可以一次将快照装载到多个沙箱中，或者将其分叉到新的可写驱动器中以从该点继续。",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-abc37e7517",
-        "title": "弹性构建机器现在可以选择 14 vCPU 机器 - Vercel",
-        "stars": 4,
-        "oneLiner": "弹性构建机器不再局限于固定的标准、增强和涡轮机器类型。",
-        "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-941421d0ed",
+        "sig-7823658448",
+        "sig-be75c40092",
         "sig-819f28e69b",
         "sig-6f26e13812",
-        "sig-4b0195b745",
-        "sig-7fc8d8b1e6",
-        "sig-abc37e7517",
-        "sig-9d20888656"
+        "sig-4b0195b745"
       ],
       "newReleases": [
+        "sig-be75c40092",
         "sig-fd1a4c4700",
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-941421d0ed",
+        "sig-7823658448",
+        "sig-be75c40092",
         "sig-819f28e69b",
         "sig-6f26e13812",
         "sig-4b0195b745",
         "sig-7fc8d8b1e6",
-        "sig-abc37e7517",
-        "sig-9d20888656",
-        "sig-1afbe853dc",
-        "sig-f670e5086c"
+        "sig-abc37e7517"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -89,13 +90,35 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-06T05:24:37.397Z",
-    "summary": "近 30 天共 271 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
-    "trends": [],
+    "generatedAt": "2026-12-07T05:47:25.957Z",
+    "summary": "近 30 天共 280 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "trends": [
+      {
+        "name": "Release",
+        "signal": "近 30 天 1 条相关更新",
+        "examples": [
+          "多人协作智能体：无论你在哪里工作 · Cursor"
+        ]
+      }
+    ],
     "focusAreas": [],
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-be75c40092",
+      "title": "多人协作智能体：无论你在哪里工作 · Cursor",
+      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+      "date": "2026-12-07",
+      "productIds": [
+        "cursor"
+      ],
+      "source": "Cursor",
+      "tags": [
+        "Release"
+      ],
+      "stars": 4
+    },
     {
       "id": "sig-819f28e69b",
       "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
@@ -371,21 +394,267 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-56ed04547c",
-      "title": "Netomi 为企业解锁代理网络",
-      "oneLiner": "Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。",
-      "date": "2026-11-30",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-941421d0ed",
+      "title": "流程中的新增功能",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "现在，在 Flows 中创建功能更加强大。您可以生成镜头，为角色设计一致的声音，并将视频、音频和文本整合到 Studio 时间轴上，而无需离开画布。",
+          "Flows Agent 可以为您构建编辑，而共享首选项、新模型和更清晰的升级让您可以更好地控制结果。我们还使画布更易于使用，因此您可以花更少的时间进行设置，而将更多的时间用于制作您自豪地分享的内容。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/whats-new-in-flows"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册博客 产品 Flows 的新增功能：视频编辑、语音设计、更智能的设置和更清晰的画布 作者：Renee Zhu 发布于 2026 年 12 月 7 日 收听 收听本文",
+        "现在，在 Flows 中创建功能更加强大。您可以生成镜头，为角色设计一致的声音，并将视频、音频和文本整合到 Studio 时间轴上，而无需离开画布。",
+        "Flows Agent 可以为您构建编辑，而共享首选项、新模型和更清晰的升级让您可以更好地控制结果。我们还使画布更易于使用，因此您可以花更少的时间进行设置，而将更多的时间用于制作您自豪地分享的内容。",
+        "过去，在 Flows 中制作视频需要进入 Studio 才能继续编辑。您可以在画布上生成每个镜头、画外音和配乐，然后将其全部导出以在其他地方完成。现在，Studio 的视频编辑器现在在 ElevenCreative Flows 中运行，同时进行了一系列更新，使 Flows 可以更快地设置、更容易使用并更好地制作完成的作品。一切都是新的。",
+        "将 Studio 节点添加到 Flow 并将视频、图像、音频和文本节点连接到它。他们降落在画布上的完整多轨时间轴上。像在 Studio 中一样修剪、排列和分层剪辑，然后在不离开 Flow 的情况下导出。",
+        "描述您想要的视频，Flows Agent 可以一次性构建和编辑时间线。从一组生成到完成切割，无需手动放置任何剪辑。",
+        "语音现在是 Flows 的核心部分。语音设计节点根据文本提示或角色图像创建新的语音。在 Flow 中的每个脚本中使用该声音，以便角色在每个场景中听起来都相同。改变声音一次，它就会随处更新。",
+        "Studio 节点在模板和应用程序内部工作。将视频从第一次拍摄到最终编辑的流程可以成为整个团队使用新输入再次运行的工具。",
+        "通过首选项，您可以选择图像、视频、LLM 和文本转语音节点的默认模型、宽高比和分辨率。它们与您的协作者和 Flows Agent 同步，因此每个新节点都从相同的设置开始。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "现在，在 Flows 中创建功能更加强大。您可以生成镜头，为角色设计一致的声音，并将视频、音频和文本整合到 Studio 时间轴上，而无需离开画布。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "What's New In Flows",
+      "originalLang": "en",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "What's New In Flows"
+      },
+      "raw": {
+        "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
+        "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:15.787Z"
+      }
+    },
+    {
+      "id": "sig-7823658448",
+      "title": "音频效果简介",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 声音的可信度取决于其周围的世界。驾驶舱收音机的噼啪声、电话线故障的嘶嘶声、工作室的寂静。您的听众在听到单词之前会先听到空格。",
+          "到目前为止，获得这种真实感意味着生成清晰的语音，然后将其放入单独的音频编辑器中，一次添加一个剪辑的混响、EQ、背景噪音和立体声位置。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/introducing-audio-effects"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册 博客产品介绍 ElevenCreative 中的音频效果 作者：Daniel Wei 发布于 2026 年 12 月 7 日 听 听这篇文章",
+        "0:00 1.0x 声音的可信度取决于其周围的世界。驾驶舱收音机的噼啪声、电话线故障的嘶嘶声、工作室的寂静。您的听众在听到单词之前会先听到空格。",
+        "到目前为止，获得这种真实感意味着生成清晰的语音，然后将其放入单独的音频编辑器中，一次添加一个剪辑的混响、EQ、背景噪音和立体声位置。",
+        "Audio Effects 将这整个步骤放在 ElevenCreative 中。选择声音的位置、声音的来源以及周围发生的情况，然后生成。您不需要 DAW、插件或任何混音知识。",
+        "尝试使用五种不同的控件来设计您正在创建的声音：",
+        "您可以将它们分层在一代中。例如，声音可以通过电话过滤器、来自繁忙的街道或远处。",
+        "电影、动画和视频。将角色放置在他们实际所在的房间中，例如有回声的车库、狭窄的汽车或噼啪作响的对讲机。使用距离来处理屏幕外的声音，使用噪音来填充场景。尝试一下：侦探的语音邮件通过电话过滤器，下面是遥远的城市交通。",
+        "游戏和互动媒体。直接生成无线电聊天、通讯频道、扬声器和现实世界中的录音。使用平移将角色放置在玩家周围。尝试一下：在噼啪作响的通讯中进行任务简报，然后在一个大型机库中亲自扮演同一角色。",
+        "广告和预告片。在几秒钟内营造出一种场所感。将您的播音员置于体育场中，提供真实电话的感言，或者制作复古广告而无需寻找时代音频。尝试一下：带有体育场混响和人群噪音的运动风格播音员台词。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 声音的可信度取决于其周围的世界。驾驶舱收音机的噼啪声、电话线故障的嘶嘶声、工作室的寂静。您的听众在听到单词之前会先听到空格。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Introducing Audio Effects",
+      "originalLang": "en",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Introducing Audio Effects"
+      },
+      "raw": {
+        "title": "Introducing Audio Effects in ElevenCreative",
+        "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:23.816Z"
+      }
+    },
+    {
+      "id": "sig-be75c40092",
+      "title": "多人协作智能体：无论你在哪里工作 · Cursor",
+      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+      "summary": {
+        "oneSentence": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "bullets": [
+          "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+          "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验证、署名和计费执行任务。个人凭证和资源不会被暴露，因此默认即可安全地进行多人协作引导。",
+          "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。",
+          "在共享界面中启动的智能体会以团队所属的服务账号运行，而不是使用创建者的账户，因此个人密钥、文件和其他资源永远不会附加到云端智能体虚拟机上。这让多人协作引导在默认情况下即安全、可靠。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Cursor 官网发布：云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：cursor",
+        "actionItems": [
+          "阅读原文（中文）：https://cursor.com/changelog/multiplayer-slack"
+        ]
+      },
+      "tags": [
+        "Release"
+      ],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "cursor"
+      ],
+      "content": [
+        "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验证、署名和计费执行任务。个人凭证和资源不会被暴露，因此默认即可安全地进行多人协作引导。",
+        "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。",
+        "在共享界面中启动的智能体会以团队所属的服务账号运行，而不是使用创建者的账户，因此个人密钥、文件和其他资源永远不会附加到云端智能体虚拟机上。这让多人协作引导在默认情况下即安全、可靠。",
+        "请注意，自动化和 API 服务账号仍会独立运行，并使用为该服务账号配置的团队凭证和 MCP 连接。",
+        "智能体会以当前正在引导其工作的团队成员身份运行，而不是以最初启动该智能体的人的身份运行。智能体会使用进行引导的成员的身份验证，将审批提示单独发送给对方，以对方的名义创建 PR 并将提交署名为对方，同时将用量计入对方的账单。只有属于同一 Cursor 团队、且本人拥有该代码仓库访问权限的团队成员，才能查看或引导该智能体。",
+        "请在 云端智能体设置 中确认 团队后续提问 已开启共享后续提问，或请团队管理员启用该功能。",
+        "多人协作智能体不再加载个人密钥、个人文件或个人技能。请将依赖这些内容的工作流迁移到团队级或环境级配置。",
+        "如果智能体在个人 self-hosted 机器或个人环境中启动，或所在团队仅允许个人用户访问云端智能体，智能体将回退为以个人账户运行。",
+        "在频道或讨论串中提及 @Build 即可试用，也可以在 云端智能体仪表盘 中查看你的设置。如需了解更多，请参阅 云端智能体文档 、 Slack 集成文档 和 团队后续提问设置文档 。"
+      ],
+      "highlights": [
+        "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
+        "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验",
+        "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。"
+      ],
+      "translated": false,
+      "translateMethod": "native",
+      "originalTitle": "多人协作智能体：无论你在哪里工作 · Cursor",
+      "originalLang": "zh",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [
+        "cursor"
+      ],
+      "source": {
+        "type": "release",
+        "group": "company",
+        "name": "Cursor",
+        "author": "Cursor",
+        "url": "https://cursor.com/changelog/multiplayer-slack",
+        "home": "https://cursor.com/changelog",
+        "lang": "zh",
+        "translated": false,
+        "translateMethod": "native",
+        "originalTitle": "多人协作智能体：无论你在哪里工作 · Cursor"
+      },
+      "raw": {
+        "title": "Multiplayer Agents Everywhere you Work",
+        "url": "https://cursor.com/changelog/multiplayer-slack",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:24.844Z"
+      }
+    },
     {
       "id": "sig-819f28e69b",
       "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
@@ -4680,6 +4949,591 @@
         "url": "https://openai.com/index/openai-aws-reinvent-2026",
         "fetched": true,
         "savedAt": "2026-12-02T19:43:43.606Z"
+      }
+    },
+    {
+      "id": "sig-a85df6c0e0",
+      "title": "澳大利亚是 Figma 最具协作性和人工智能前沿的市场之一 | Figma 博客",
+      "oneLiner": "根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+      "summary": {
+        "oneSentence": "根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+        "bullets": [
+          "根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+          "Figma 发布了新的研究，探索澳大利亚组织如何使用生成式人工智能并采用协作工作流程。随着人工智能扩展谁可以构建以及他们可以创造什么，澳大利亚专业人士和高级决策者正在经历生成式人工智能在质量、一致性和判断方面的瓶颈。然而，澳大利亚市场拥有应对这些挑战的独特机会。",
+          "1. Figma 与 YouGov 于 2026 年 10 月委托进行的一项调查，根据 ISO 20252:2019 标准：澳大利亚技术、金融服务、媒体、零售、专业服务和公共部门组织中的 1,012 名知识专业人员和 200 名高级决策者，以及 20 多名积极使用生成式 AI 工具的员工。",
+          "2. Figma 平台数据：截至 2026 年 9 月 30 日的澳大利亚协作、MCP 和 Figma 代理比较。MCP 采用率数据反映了 Figma 上每周活跃用户在所有进行读写 MCP 调用的计划中所占的份额。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Figma 官网发布：根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://www.figma.com/blog/australia-team-collaboration-ai-adoption/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+        "Figma 发布了新的研究，探索澳大利亚组织如何使用生成式人工智能并采用协作工作流程。随着人工智能扩展谁可以构建以及他们可以创造什么，澳大利亚专业人士和高级决策者正在经历生成式人工智能在质量、一致性和判断方面的瓶颈。然而，澳大利亚市场拥有应对这些挑战的独特机会。",
+        "1. Figma 与 YouGov 于 2026 年 10 月委托进行的一项调查，根据 ISO 20252:2019 标准：澳大利亚技术、金融服务、媒体、零售、专业服务和公共部门组织中的 1,012 名知识专业人员和 200 名高级决策者，以及 20 多名积极使用生成式 AI 工具的员工。",
+        "2. Figma 平台数据：截至 2026 年 9 月 30 日的澳大利亚协作、MCP 和 Figma 代理比较。MCP 采用率数据反映了 Figma 上每周活跃用户在所有进行读写 MCP 调用的计划中所占的份额。",
+        "Figma 委托 YouGov 进行的一项研究使用 AI 技术、金融服务、零售等领域对 1,000 多名澳大利亚专业人士和 200 名高级决策者进行了调查。在接受调查的企业领导人中，78% 的人表示，自从采用人工智能以来，产出量有所增加。与此同时，59% 的人表示修复人工智能输出现在是他们工作中最耗时的部分之一。澳大利亚专业人士现在花费三分之一 (33%) 的工作时间来创建或审查人工智能生成的材料。",
+        "该调查还指出了存在风险的疏忽。超过四分之一的受访者（27% 的专业人士、28% 的高级决策者）表示，工作有时会在没有记录的人工签字的情况下发布，尽管大约十分之九的员工 (89%) 和高管 (92%) 认为人工判断仍然是客户信任的重要基础。研究结果强调，当创作速度不再成为限制时，人类品味、策划和批判性判断就成为主要的竞争护城河。",
+        "此外，调查还显示企业领导者和工作人员之间存在认知差距。几乎所有领导者 (94%) 都表示，与 80% 的专业人士相比，他们的团队从概念到最终产品的转变速度更快。领导者也比专业人士更有可能对人工智能给他们的工作带来的变化感到兴奋（78% 和 58%）。",
+        "“没有方向和差异化的速度只是噪音，”Figma 澳大利亚区域经理 Alex Train 说道。 “如果每个企业都依赖相同的通用人工智能输出，数字产品很快就会陷入千篇一律的海洋。澳大利亚数字经济的赢家将是那些密切合作、为人类工艺和交付高质量产品保留空间和责任的团队。”",
+        "立即详细了解如何打造出色的产品。",
+        "没有方向和差异化的速度只是噪音。 “没有方向和差异化的速度只是噪音。” Alex Train，Figma 澳大利亚国家经理 澳大利亚在采用代理工作流程方面处于领先地位 Figma 自己的平台数据显示了与其他市场相比，澳大利亚团队如何应对这一转变。澳大利亚组织每天花更多时间在 Figma 的多人游戏画布上合作，他们的文件更有可能由多人通过编辑、评论或共享进行贡献。"
+      ],
+      "highlights": [
+        "根据 Figma 的新研究，澳大利亚在团队协作和人工智能采用方面领先于全球平均水平。人工智能输出的质量是下一个挑战。",
+        "Figma 发布了新的研究，探索澳大利亚组织如何使用生成式人工智能并采用协作工作流程。随着人工智能扩展谁可以构建以及他们可以创造什么，澳大利亚专业人士和高级决策",
+        "1. Figma 与 YouGov 于 2026 年 10 月委托进行的一项调查，根据 ISO 20252:2019 标准：澳大利亚技术、金融服务、媒体、零售、"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Australia Is One of Figma’s Most Collaborative and AI-Forward Markets | Figma Blog",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "vertical-ui"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Figma",
+        "author": "Figma",
+        "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "home": "https://www.figma.com/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Australia Is One of Figma’s Most Collaborative and AI-Forward Markets | Figma Blog"
+      },
+      "raw": {
+        "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+        "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:33.486Z"
+      }
+    },
+    {
+      "id": "sig-143ed735ba",
+      "title": "Vercel MCP 现在支持 Claude 企业管理的身份验证",
+      "oneLiner": "Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+      "summary": {
+        "oneSentence": "Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+        "bullets": [
+          "Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+          "此前，Claude 用户需要单独登录并验证 Vercel。现在，管理员可以为整个 Claude 组织连接一次 Vercel，从而使符合资格的成员自动访问 Vercel MCP。",
+          "将链接复制到标题 如何工作 添加后，确认的 Vercel 团队成员（其主要或经过验证的辅助电子邮件与其 Claude 帐户匹配）将在 Claude 中自动连接到 Vercel MCP。",
+          "Claude 为每个成员签署身份断言，Vercel 将其交换为短期访问令牌，该令牌的范围仅限于该成员的 Vercel 角色、项目访问权限和已安装应用程序的权限。当令牌过期时，Claude 会自动请求新的令牌，而不会提示用户再次登录。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+        "此前，Claude 用户需要单独登录并验证 Vercel。现在，管理员可以为整个 Claude 组织连接一次 Vercel，从而使符合资格的成员自动访问 Vercel MCP。",
+        "将链接复制到标题 如何工作 添加后，确认的 Vercel 团队成员（其主要或经过验证的辅助电子邮件与其 Claude 帐户匹配）将在 Claude 中自动连接到 Vercel MCP。",
+        "Claude 为每个成员签署身份断言，Vercel 将其交换为短期访问令牌，该令牌的范围仅限于该成员的 Vercel 角色、项目访问权限和已安装应用程序的权限。当令牌过期时，Claude 会自动请求新的令牌，而不会提示用户再次登录。",
+        "由于 Claude 本身签署断言，因此您不需要支持跨应用程序访问的身份提供程序。已经使用 Okta 进行跨应用程序访问的团队可以继续将其与 Claude 自动连接一起使用，因为 Vercel 团队可以信任多个发行者。",
+        "将链接复制到标题 开始 要让您的 Claude 组织访问 Vercel MCP：",
+        "在 Claude 中，转到组织设置 > 连接器，然后单击 Vercel 旁边的设置自动连接。",
+        "在 Identity source 下，选择 Claude-issued ，然后单击 Connect Vercel 。",
+        "登录 Vercel，选择您的 Vercel 团队，然后选择所有项目或特定项目。",
+        "返回 Claude，单击 Run test ，选择 Continue ，选择哪些角色获取连接器，然后单击 Save 。"
+      ],
+      "highlights": [
+        "Vercel MCP 现在通过 Claude 颁发的企业管理身份验证 (EMA) 支持 Claude 自动连接。",
+        "此前，Claude 用户需要单独登录并验证 Vercel。现在，管理员可以为整个 Claude 组织连接一次 Vercel，从而使符合资格的成员自动访问 Ver",
+        "将链接复制到标题 如何工作 添加后，确认的 Vercel 团队成员（其主要或经过验证的辅助电子邮件与其 Claude 帐户匹配）将在 Claude 中自动连接到"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel MCP now supports Claude Enterprise-managed Auth"
+      },
+      "raw": {
+        "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+        "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:41.111Z"
+      }
+    },
+    {
+      "id": "sig-6bc0878f70",
+      "title": "什么是知识库？类型、示例和人工智能使用",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 了解更多 联系销售人员 本页",
+          "知识库是有组织的信息集合，充当组织内所有人员、业务部门和 AI 系统的单一事实来源。人工智能代理使用知识库来捕获响应精确产品或基于公司的查询所需的上下文。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/what-is-a-knowledge-base"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() Learn more Contact sales Blog Resources What is a knowledge base?作者：Jack Limebear 发表于 2026 年 12 月 1 日 听 听这篇文章",
+        "0:00 1.0x 了解更多 联系销售人员 本页",
+        "知识库是有组织的信息集合，充当组织内所有人员、业务部门和 AI 系统的单一事实来源。人工智能代理使用知识库来捕获响应精确产品或基于公司的查询所需的上下文。",
+        "知识库通常专门供员工内部使用，或包含供外部使用的上下文（例如帮助客户支持对话）。人工智能驱动的知识库可以为任一受众提供服务，以结构化文档存储库的形式存在，人工智能代理可以查询这些知识库，为用户合成扎实的事实信息。",
+        "知识库内容的常见类型包括：",
+        "人工智能驱动的知识库通常依赖于一个名为“检索增强生成”的过程，该过程允许人工智能代理按需引用知识，而不是用可能不相关且实际上可能降低合成响应质量的信息来扰乱其短期上下文窗口。",
+        "知识库是为了便于存储、搜索和检索而设计的有组织的信息集合。它可以包括与给定主题或实体相关的任何类型的信息。例如，软件公司的知识库可能包含产品手册、设计文档、技术规范、收集的已知问题和解决方法以及不同升级路径的联系信息。",
+        "您可以通过知识管理中通常描述为 5 C 的五个阶段流程来管理知识库：",
+        "在使用人工智能代理时，知识库尤其重要，因为它们提供了基础的、特定领域的信息，您希望它们在与用户交互或推理如何进行工具调用时参考。将人工智能代理连接到知识库，您可以向他们提供训练数据中没有的相关信息，尤其是最近的、实时的或定期更新的信息。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 了解更多 联系销售人员 本页"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "What Is A Knowledge Base? Types, Examples & AI Use",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "What Is A Knowledge Base? Types, Examples & AI Use"
+      },
+      "raw": {
+        "title": "What is a knowledge base?",
+        "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:49.334Z"
+      }
+    },
+    {
+      "id": "sig-9bf8963164",
+      "title": "Nothing's Ear（注）使用 ElevenLabs Scribe V3 进行转录",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x Explore Scribe v3 我们的大部分工作都是在对话中进行的，其中大部分从未被记录下来。当任何人打开笔记本电脑时，很容易忘记在通话中或在会议室中做出的决定。",
+          "这就是消费电子公司 Nothing 推出其首款人工智能硬件产品 Ear（注）的原因。 Ear (note) 是一款内置于 Nothing 迄今为止最好的入耳式音频中的人工智能记事本，它可与 Nothing's Essential 应用程序配合使用。耳朵（笔记）记录面对面或通话中的对话。然后，移动设备和桌面设备上的 Es"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/nothing-ear-note"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 探索 Scribe v3 博客公司 没什么新鲜事 Ear（注）使用 ElevenLabs Scribe v3 转录录音 发布于 2026 年 12 月 1 日 听 听这篇文章",
+        "0:00 1.0x Explore Scribe v3 我们的大部分工作都是在对话中进行的，其中大部分从未被记录下来。当任何人打开笔记本电脑时，很容易忘记在通话中或在会议室中做出的决定。",
+        "这就是消费电子公司 Nothing 推出其首款人工智能硬件产品 Ear（注）的原因。 Ear (note) 是一款内置于 Nothing 迄今为止最好的入耳式音频中的人工智能记事本，它可与 Nothing's Essential 应用程序配合使用。耳朵（笔记）记录面对面或通话中的对话。然后，移动设备和桌面设备上的 Essential 应用程序会将它们转化为文字记录、摘要和建议的后续步骤。这些录音中的每一个都由 ElevenLabs Scribe v3 转录。",
+        "Ear（注）是为工作日开会和通话的人们而设计的。按一下按钮即可开始录音。然后通过耳塞或外壳上的超级麦克风捕获音频，该麦克风可拾取最远 16 英尺外的声音。",
+        "记事本的用处取决于它的记录。每一个总结、行动项目和简报都取决于所说的内容和所说的人，因此一个听错的名字或两个合并的发言者会影响接下来的一切。",
+        "Ear（注）使用 Scribe v3（ElevenLabs 语音转文本模型）将每个录音转换为文本。转录基于云，录音设备位于外壳内。 Scribe 旨在保持真实世界音频的准确性，包括从房间另一端捕获的录音。它还可以区分说话者，因此记录可以显示谁说了什么。",
+        "“Ear (note) 是为那些在对话中工作的人提供的工具，这样的工具必须赢得您的信任。Essential 应用程序为您提供的所有内容，从摘要到后续步骤，都从对所说内容和说话人的准确记录开始。ElevenLabs Scribe 通过真实世界的音频来提供这些信息，即使是在房间的另一边，这就是为什么每个 Ear (note) 记录都在它上面运行。” Nothing 联合创始人兼首席执行官 Carl Pei 说道。",
+        "ElevenLabs 联合创始人兼首席执行官 Mati Staniszewski 表示：“人工智能正在改变我们与技术交互的方式，看到围绕语音构建的新硬件令人兴奋。” “Ear（注）可以轻松捕捉想法，而借助 Scribe v3，它可以准确地转录对话。”",
+        "Nothing Ear（注）将于 12 月 8 日在 Nothing.tech 推出，您现在可以加入候补名单。将转录构建到自己的产品和设备中的团队可以通过 ElevenAPI 使用 Scribe v3。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x Explore Scribe v3 我们的大部分工作都是在对话中进行的，其中大部分从未被记录下来。当任何人打开笔记本电脑时，很容易忘记在通话"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Nothing's Ear (Note) Transcribes With ElevenLabs Scribe V3",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/nothing-ear-note",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Nothing's Ear (Note) Transcribes With ElevenLabs Scribe V3"
+      },
+      "raw": {
+        "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+        "url": "https://elevenlabs.io/blog/nothing-ear-note",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:46:57.833Z"
+      }
+    },
+    {
+      "id": "sig-3c42095205",
+      "title": "AI Gateway 上的 BYOK 团队现在可以使用自己的密钥进行后备 - Vercel",
+      "oneLiner": "在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+      "summary": {
+        "oneSentence": "在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+        "bullets": [
+          "在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+          "默认情况下，如果对提供商密钥的请求失败，AI Gateway 会在 Vercel 密钥上重试。您现在可以关闭 Vercel 密钥的回退，以便失败的请求仅在您自己的密钥上重试。",
+          "您现在可以选择使用自己的密钥来处理后备请求。",
+          "对于具有严格合规性要求（例如 HIPAA）或将所有使用保留在自己帐户上的提供商协议的团队来说，这使他们可以使用 AI Gateway 作为跨每个提供商的统一 API，而无需通过 Vercel 密钥发送单个请求。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+        "默认情况下，如果对提供商密钥的请求失败，AI Gateway 会在 Vercel 密钥上重试。您现在可以关闭 Vercel 密钥的回退，以便失败的请求仅在您自己的密钥上重试。",
+        "您现在可以选择使用自己的密钥来处理后备请求。",
+        "对于具有严格合规性要求（例如 HIPAA）或将所有使用保留在自己帐户上的提供商协议的团队来说，这使他们可以使用 AI Gateway 作为跨每个提供商的统一 API，而无需通过 Vercel 密钥发送单个请求。",
+        "当您关闭 Vercel 密钥的回退时，AI Gateway 将尝试为该模型的其他提供商提供您的密钥，然后尝试您配置的任何回退模型（也在您自己的密钥上）。如果没有提供者可以提供服务，则请求失败。",
+        "要关闭回退到 Vercel 键，请导航到仪表板中的 AI 网关设置，关闭回退到 Vercel Keys 并选择禁用回退 。",
+        "使用您自己的密钥进行回退请求需要购买积分和正余额，AI Gateway 每 1,000 个由您的密钥或私有模型服务的成功请求（包括成功的回退请求）收费 0.20 美元。网关工具（例如网络搜索）在后备关闭后不可用。",
+        "请参阅 BYOK 文档以了解更多信息。"
+      ],
+      "highlights": [
+        "在 AI Gateway 上携带自己的提供商密钥 (BYOK) 的团队现在可以使用自己的密钥，而不是 Vercel 密钥。",
+        "默认情况下，如果对提供商密钥的请求失败，AI Gateway 会在 Vercel 密钥上重试。您现在可以关闭 Vercel 密钥的回退，以便失败的请求仅在您自己",
+        "您现在可以选择使用自己的密钥来处理后备请求。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "BYOK teams on AI Gateway can now use their own keys for fallback - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "BYOK teams on AI Gateway can now use their own keys for fallback - Vercel"
+      },
+      "raw": {
+        "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+        "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:47:04.451Z"
+      }
+    },
+    {
+      "id": "sig-ee2403b868",
+      "title": "GLM 5.4 现已在 AI Gateway - Vercel 上提供",
+      "oneLiner": "Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transformer 架构构建的 GLM 模型。",
+      "summary": {
+        "oneSentence": "Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transformer 架构构建的 GLM 模型。",
+        "bullets": [
+          "Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transformer 架构构建的 GLM 模型。",
+          "GLM 5.4 可用于零数据保留的 AI 网关。使用团队范围的 ZDR 设置仅将请求路由到 ZDR 提供商。",
+          "循环变压器每次前向传递都会运行共享层块两次，因此模型可以在不添加参数的情况下进行更深入的推理。 Z.ai 报告称，部分推理从可见的思维标记转移到第二遍，从而缩短了思维链。它还指出，在某些困难任务上，模型仍然可以在回答之前进行很长时间的推理。",
+          "与早期的 GLM 旗舰型号不同，GLM 5.4 接受图像输入。 Z.ai 将改进的视觉与其所谓的通用编码相结合：编写代码来制作视频和游戏、构建 3D 场景以及进行 CAD 式机械设计，而不仅仅是传统软件。它保留了 1M 令牌上下文窗口，具有缓存和稀疏注意力，旨在保持长上下文请求高效，并支持工具调用、结构化输出和提示缓存"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transformer 架构构建的 GLM 模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transformer 架构构建的 GLM 模型。",
+        "GLM 5.4 可用于零数据保留的 AI 网关。使用团队范围的 ZDR 设置仅将请求路由到 ZDR 提供商。",
+        "循环变压器每次前向传递都会运行共享层块两次，因此模型可以在不添加参数的情况下进行更深入的推理。 Z.ai 报告称，部分推理从可见的思维标记转移到第二遍，从而缩短了思维链。它还指出，在某些困难任务上，模型仍然可以在回答之前进行很长时间的推理。",
+        "与早期的 GLM 旗舰型号不同，GLM 5.4 接受图像输入。 Z.ai 将改进的视觉与其所谓的通用编码相结合：编写代码来制作视频和游戏、构建 3D 场景以及进行 CAD 式机械设计，而不仅仅是传统软件。它保留了 1M 令牌上下文窗口，具有缓存和稀疏注意力，旨在保持长上下文请求高效，并支持工具调用、结构化输出和提示缓存。",
+        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'zai/glm-5.4' , 5prompt : '用旋转的、发光的立方体编写一个 Three.js 场景。' , 6 } ) ;复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择zai/glm-5.4。有关详细信息，请参阅编码代理指南。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。",
+        "您可以查看AI网关上所有可用的语言模型。"
+      ],
+      "highlights": [
+        "Z.ai 的 GLM 5.4 现已在 AI Gateway 上提供。它是 Z.ai 用于编码和代理工作的新旗舰模型，也是第一个基于 Loop Transform",
+        "GLM 5.4 可用于零数据保留的 AI 网关。使用团队范围的 ZDR 设置仅将请求路由到 ZDR 提供商。",
+        "循环变压器每次前向传递都会运行共享层块两次，因此模型可以在不添加参数的情况下进行更深入的推理。 Z.ai 报告称，部分推理从可见的思维标记转移到第二遍，从而缩短"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "GLM 5.4 now available on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "GLM 5.4 now available on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "GLM 5.4 now available on AI Gateway",
+        "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:47:13.107Z"
+      }
+    },
+    {
+      "id": "sig-04fec24ea5",
+      "title": "安全审查现在支持深度扫描 - Vercel",
+      "oneLiner": "Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+      "summary": {
+        "oneSentence": "Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+        "bullets": [
+          "Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+          "对于项目，深度扫描会检查根目录及其在同一存储库中依赖的本地包。",
+          "对于存储库，深度扫描会检查存储库中的所有代码，包括项目未部署的代码。",
+          "将链接复制到标题深度扫描的工作原理深度扫描会快照您的默认分支，将可以运行的代码拆分为多个分区，并使用其自己的安全审查代理来审查每个分区。代理并行运行并读取每个文件的提交历史记录，因此它们可以捕获更改，例如删除的授权检查。他们只分析源代码，从不运行您的代码。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-security-deep-scans"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+        "对于项目，深度扫描会检查根目录及其在同一存储库中依赖的本地包。",
+        "对于存储库，深度扫描会检查存储库中的所有代码，包括项目未部署的代码。",
+        "将链接复制到标题深度扫描的工作原理深度扫描会快照您的默认分支，将可以运行的代码拆分为多个分区，并使用其自己的安全审查代理来审查每个分区。代理并行运行并读取每个文件的提交历史记录，因此它们可以捕获更改，例如删除的授权检查。他们只分析源代码，从不运行您的代码。",
+        "准备扫描计划分区并估计成本。在您开始之前，不会收取任何费用。审查完成后，漏洞就会出现，随后的扫描会跳过未更改的分区。",
+        "深度扫描不会审查其他分支或以后的提交。差异扫描涵盖了这些。",
+        "将链接复制到标题“开始使用” 深度扫描可由启用安全审查的团队所有者或成员运行。",
+        "在边栏中选择“扫描”，然后单击“新建深度扫描”。",
+        "选择要扫描的项目或存储库以及模型。",
+        "（可选）选择“跳过缓存”以扫描所有代码，包括已涵盖的早期扫描的代码。"
+      ],
+      "highlights": [
+        "Vercel 安全审查现在可以运行深度扫描，检查整个代码库是否存在漏洞。扫描可以在存储库或项目上运行。",
+        "对于项目，深度扫描会检查根目录及其在同一存储库中依赖的本地包。",
+        "对于存储库，深度扫描会检查存储库中的所有代码，包括项目未部署的代码。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Security Review now supports Deep Scans - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Security Review now supports Deep Scans - Vercel"
+      },
+      "raw": {
+        "title": "Security Review now supports Deep Scans",
+        "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+        "fetched": true,
+        "savedAt": "2026-12-07T05:47:21.816Z"
       }
     },
     {
@@ -9232,7 +10086,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-06T05:24:33.660Z"
+        "retranslatedAt": "2026-12-07T05:47:22.863Z"
       }
     },
     {
@@ -23563,7 +24417,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-06T05:24:35.332Z"
+        "retranslatedAt": "2026-12-07T05:47:24.002Z"
       }
     },
     {
@@ -24682,7 +25536,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-06T05:24:36.593Z"
+        "retranslatedAt": "2026-12-07T05:47:25.154Z"
       }
     },
     {
@@ -33889,1403 +34743,6 @@
         "url": "https://simonwillison.net/2026/Oct/24/battledrones/",
         "fetched": false,
         "savedAt": "2026-10-26T02:45:08.961Z"
-      }
-    },
-    {
-      "id": "sig-8f3ff79e84",
-      "title": "如何让您的设计系统与 Figma Agent 配合使用 | Figma 博客",
-      "oneLiner": "您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-      "summary": {
-        "oneSentence": "您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-        "bullets": [
-          "您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-          "Figma 代理 产品设计师使用 Figma 代理实现工艺、速度和创意表达的 3 种方式 以下是 Uber、Granola 和 Atlassian 的团队如何使用现已普遍推出的 Figma 代理支持高质量、快速发展的工作。",
-          "大部分上下文已经存在于您的设计系统中，从代理应使用的组件和令牌到记录的规则和显示它们如何组合在一起的示例。挑战在于确保代理可以在需要时访问所有内容。以下是如何全面了解它。",
-          "您的设计库包含代理所需的最基本的构建块。将已发布的库连接到代理为其奠定了基础。连接后，代理可以识别哪些资产得到了您的团队的批准，并在其输出中使用这些组件和令牌。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-        "Figma 代理 产品设计师使用 Figma 代理实现工艺、速度和创意表达的 3 种方式 以下是 Uber、Granola 和 Atlassian 的团队如何使用现已普遍推出的 Figma 代理支持高质量、快速发展的工作。",
-        "大部分上下文已经存在于您的设计系统中，从代理应使用的组件和令牌到记录的规则和显示它们如何组合在一起的示例。挑战在于确保代理可以在需要时访问所有内容。以下是如何全面了解它。",
-        "您的设计库包含代理所需的最基本的构建块。将已发布的库连接到代理为其奠定了基础。连接后，代理可以识别哪些资产得到了您的团队的批准，并在其输出中使用这些组件和令牌。",
-        "通过打开代理聊天，在提示框中选择“库”，然后选择您想要用于该项目的已发布库，让 Figma 代理访问您的库。",
-        "假设您的团队正在开发新的结账流程。如果您要求代理构建订单摘要卡，它可以从您的库中已定义的组件和变量中提取。它可能会使用您现有的 Card/OrderSummary/Default 组件、批准的按钮变体以及间距和颜色变量来组装设计，而不是从头开始创建具有自己的样式和结构的新卡片。",
-        "当您希望 Figma 代理更改产品特定部分中的特定资产（例如替换屏幕上的一个按钮）时，您可以 @- 提及您希望其使用的组件或令牌。",
-        "您的库定义其组件及其行为方式越清晰，对代理就越有用。这意味着使用有意义的组件名称、定义属性和变体、应用变量以及构建可重用的模式来显示较小的组件如何组合在一起。这些细节为代理提供了关于每项资产的用途及其行为方式的更强有力的信号。",
-        "→ Figma 代理应始终遵循的规则",
-        "→ 应避免的错误以及应采取的措施"
-      ],
-      "highlights": [
-        "您的设计系统可以帮助 Figma 代理了解定义您的产品的原则和指南。以下是如何使该上下文对代理有用。",
-        "Figma 代理 产品设计师使用 Figma 代理实现工艺、速度和创意表达的 3 种方式 以下是 Uber、Granola 和 Atlassian 的团队如何使",
-        "大部分上下文已经存在于您的设计系统中，从代理应使用的组件和令牌到记录的规则和显示它们如何组合在一起的示例。挑战在于确保代理可以在需要时访问所有内容。以下是如何全"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How to Put Your Design System to Work With the Figma Agent | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How to Put Your Design System to Work With the Figma Agent | Figma Blog"
-      },
-      "raw": {
-        "title": "How to put your design system to work with the Figma agent",
-        "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/",
-        "fetched": true,
-        "savedAt": "2026-10-23T02:57:55.865Z"
-      }
-    },
-    {
-      "id": "sig-c9838a91f3",
-      "title": "团队试验代码层的 6 种方式 | Figma 博客",
-      "oneLiner": "现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-      "summary": {
-        "oneSentence": "现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-        "bullets": [
-          "现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-          "今天，当我们将代码与画布上的代码层一起引入画布设计时，代码层进入了公开测试版。现在，团队可以在画布上探索和构建由代码支持的原型。",
-          "Superside 是全球品牌的创意合作伙伴，运动设计主管 Leonardo Rica 希望探索使用代码层的交互式运动的新可能性。作为一个测试项目，莱昂纳多构建了一个交互式信用卡钱包的概念，允许用户滚动浏览一堆卡片，点击其中一张将其向前移动，然后将其翻转以查看其详细信息。 Leonardo 在 Figma 中设计了静态",
-          "现在，运动位于画布上，与您的组件、变量和团队位于同一个文件中，因此您的设计从第一天起就可以变得栩栩如生。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/6-ways-teams-are-experimenting-with-code-layers/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-        "今天，当我们将代码与画布上的代码层一起引入画布设计时，代码层进入了公开测试版。现在，团队可以在画布上探索和构建由代码支持的原型。",
-        "Superside 是全球品牌的创意合作伙伴，运动设计主管 Leonardo Rica 希望探索使用代码层的交互式运动的新可能性。作为一个测试项目，莱昂纳多构建了一个交互式信用卡钱包的概念，允许用户滚动浏览一堆卡片，点击其中一张将其向前移动，然后将其翻转以查看其详细信息。 Leonardo 在 Figma 中设计了静态框架，向 Figma 代理询问产品设计师使用 Figma 代理进行工艺、速度和创意表达的 3 种方式。以下是 Uber、Granola 和 Atlassian 的团队如何使用现已普遍推出的 Figma 代理支持高质量、快速移动的工作。",
-        "现在，运动位于画布上，与您的组件、变量和团队位于同一个文件中，因此您的设计从第一天起就可以变得栩栩如生。",
-        "莱昂纳多没有一次性生成所有内容，而是分阶段构建。 “我首先把滚动功能做好了，然后添加了点击和翻转功能，而没有破坏已经起作用的功能，”他说。有一次，一张卡片滑回到堆叠中，短暂地出现在本应位于其顶部的卡片前面。莱昂纳多以单一、精确的提示描述了原因，Figma 代理“像魔法一样”修复了它。接下来，他看到了为品牌交互式动画系统提供支持的代码层，从滚动和点击行为到产品 UI 时刻，客户可以在开发之前体验到这些内容。",
-        "→ 为代码层提供硬数字：精确位置、尺寸和弹簧值",
-        "→ 分阶段构建。首先向右滚动，然后点击并翻转分层。",
-        "→ 当出现故障时，用一个准确的提示描述原因。",
-        "Miguel Wermuth 是戴尔的产品设计师，致力于为企业客户和 dell.com 购物者提供跨移动设备、平板电脑和台式机的客户帐户体验。由于戴尔的设计系统团队如何使用 Figma 代理减轻设计系统维护工作，Figma 的代理可以在您的设计系统中承担重复性工作，从维护库到自动化设计如何遵循它。在这里，我们分享一些让 Figma 代理发挥作用的方法。",
-        "一旦其他设计师批准了流程，Miguel 就会在代码层中构建它，以获得跨职能合作伙伴的认可，他们发现工作原型比一系列静态屏幕更容易遵循。在编辑时，他复制代码层以并排保留版本，这使得在替代方案之间进行选择比切换版本历史记录更容易。 “这就像你看着一堵墙，你看着 A，又看着 B，”米格尔说。工作原型也在审查周期中留下了深刻的印象：“当我向产品经理和业务利益相关者展示它时，我们得到了令人惊叹的因素。它非常实用。”"
-      ],
-      "highlights": [
-        "现在代码层处于公开测试阶段，您可以将代码带到画布上。以下是六个团队如何使用它进行试验、让利益相关者保持一致并加快行动速度。",
-        "今天，当我们将代码与画布上的代码层一起引入画布设计时，代码层进入了公开测试版。现在，团队可以在画布上探索和构建由代码支持的原型。",
-        "Superside 是全球品牌的创意合作伙伴，运动设计主管 Leonardo Rica 希望探索使用代码层的交互式运动的新可能性。作为一个测试项目，莱昂纳多构建"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "6 Ways Teams Are Experimenting With Code Layers | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/6-ways-teams-are-experimenting-with-code-layers/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "6 Ways Teams Are Experimenting With Code Layers | Figma Blog"
-      },
-      "raw": {
-        "title": "6 ways teams are experimenting with code layers",
-        "url": "https://www.figma.com/blog/6-ways-teams-are-experimenting-with-code-layers/",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:54:34.226Z"
-      }
-    },
-    {
-      "id": "sig-2482b3033a",
-      "title": "Vercel CLI 添加支出管理 - Vercel",
-      "oneLiner": "您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-      "summary": {
-        "oneSentence": "您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-        "bullets": [
-          "您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-          "终端 1 $ vercel 预算 2 > 团队 my-team 未设置预算。当前支出为 63 .33 美元。使用 ` vercel --scope my-team Budgets set --amount <dollars>` 创建一个。 3 4 $ vercel 预算设置 --amount 200 --pause 5",
-          "将链接复制到标题查看、设置和删除预算 这与团队的计费设置中显示的按需预算相同。设定预算并不会自行停止使用。当支出达到 100% 时，--pause 标志会暂停所有项目的生产部署。",
-          "将链接复制到标题列出预算警报历史记录您现在可以查看预算警报历史记录。针对完整日志运行 vercel 预算警报，并使用 --since 、 --until 、 --limit 和 --json 进行过滤。裸露的 vercel 预算打印三个最近的警报。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/vercel-cli-adds-spend-management"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-        "终端 1 $ vercel 预算 2 > 团队 my-team 未设置预算。当前支出为 63 .33 美元。使用 ` vercel --scope my-team Budgets set --amount <dollars>` 创建一个。 3 4 $ vercel 预算设置 --amount 200 --pause 5 > 将 my-team 团队中的所有项目暂停至 100% ($200)。生产部署变得不可用。 6 > 成功！ my-team 团队的预算已更新。 7 使用状态暂停 webhook 花费的范围金额 8 团队 $200 $63 .33 32% 活跃 是 — 9 10 $ vercel 预算 11 使用状态暂停 webhook 花费的范围金额 12 团队 $200 $63 .33 32% 活跃 是 — 13 14 $ vercel 预算删除 --是 15 > 成功！取消了 my-team 团队 200 美元的预算。",
-        "将链接复制到标题查看、设置和删除预算 这与团队的计费设置中显示的按需预算相同。设定预算并不会自行停止使用。当支出达到 100% 时，--pause 标志会暂停所有项目的生产部署。",
-        "将链接复制到标题列出预算警报历史记录您现在可以查看预算警报历史记录。针对完整日志运行 vercel 预算警报，并使用 --since 、 --until 、 --limit 和 --json 进行过滤。裸露的 vercel 预算打印三个最近的警报。",
-        "终端 1 $ vercel 预算警报 2 > 3 个团队预算警报 my-team 3 日期预算阈值 已配置预算金额行动 4 2026 -09-21 14 :33 UTC 团队 50 % $313 .33 $600 通知 5 2026 -09-19 23 :12 UTC 团队 100 % $313 .33 $250 通知，暂停 6 2026-09-19 02:35 UTC 团队 75 % $230 .00 $300 通知",
-        "管理预算需要所有者或计费角色。灵活承诺计划中的专业团队和企业团队可以免费使用支出管理。",
-        "完整参考现已在 vercel Budget CLI 参考中提供。了解有关支出管理的更多信息。"
-      ],
-      "highlights": [
-        "您现在可以从 Vercel CLI 查看和管理团队的支出管理预算。运行 vercel 预算，您或您运行的脚本和代理将取回您当前的支出和活动预算。",
-        "终端 1 $ vercel 预算 2 > 团队 my-team 未设置预算。当前支出为 63 .33 美元。使用 ` vercel --scope my-tea",
-        "将链接复制到标题查看、设置和删除预算 这与团队的计费设置中显示的按需预算相同。设定预算并不会自行停止使用。当支出达到 100% 时，--pause 标志会暂停所"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel CLI adds Spend Management - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/vercel-cli-adds-spend-management",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel CLI adds Spend Management - Vercel"
-      },
-      "raw": {
-        "title": "Vercel CLI adds Spend Management",
-        "url": "https://vercel.com/changelog/vercel-cli-adds-spend-management",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:54:43.552Z"
-      }
-    },
-    {
-      "id": "sig-2663b0fc90",
-      "title": "从 Vercel MCP 发送反馈 - Vercel",
-      "oneLiner": "Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-      "summary": {
-        "oneSentence": "Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-        "bullets": [
-          "Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-          "请您的代理以通俗易懂的语言提供反馈：",
-          "向 Vercel 发送反馈，指出部署错误未解释缺少哪个环境变量。",
-          "您的助手可以附加描述任务、预期行为以及问题所在的结构化上下文："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/send-feedback-from-vercel-mcp"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-        "请您的代理以通俗易懂的语言提供反馈：",
-        "向 Vercel 发送反馈，指出部署错误未解释缺少哪个环境变量。",
-        "您的助手可以附加描述任务、预期行为以及问题所在的结构化上下文：",
-        "1 { 2 \"message\" : \"部署错误未命名缺失的环境变量\" , 3 \"context\" : { 4 \"tool\" : \"deploy_to_vercel\" , 5 \"task\" : \"部署预览\" , 6 \"expected\" : \"识别缺失变量的错误\" , 7 \"actual\" : \"在未命名变量的情况下构建失败\" , 8 \"type\" : \"bug\" 9 } 10 }",
-        "该工具需要登录，并且仅当您要求代理共享时才会发送反馈。",
-        "将您的代理连接到 Vercel MCP 并阅读 Submit_feedback 文档以开始使用。"
-      ],
-      "highlights": [
-        "Vercel MCP 现在包括 Submit_feedback ，这是一个用于从代理或工具直接向 Vercel 团队发送错误报告、摩擦报告和功能请求的工具。",
-        "请您的代理以通俗易懂的语言提供反馈：",
-        "向 Vercel 发送反馈，指出部署错误未解释缺少哪个环境变量。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Send feedback from the Vercel MCP - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/send-feedback-from-vercel-mcp",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Send feedback from the Vercel MCP - Vercel"
-      },
-      "raw": {
-        "title": "Send feedback from the Vercel MCP",
-        "url": "https://vercel.com/changelog/send-feedback-from-vercel-mcp",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:54:52.027Z"
-      }
-    },
-    {
-      "id": "sig-fc24742163",
-      "title": "Vercel Agent 如何安全访问生产环境",
-      "oneLiner": "在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影响不相关的资源。每一步都请求批准，用户必须先批准各个操作，然后才能知道代理打算如",
-      "summary": {
-        "oneSentence": "在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影响不相关的资源。每一步都请求批准，用户必须先批准各个操作，然后才能知道代理打算如",
-        "bullets": [
-          "在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影响不相关的资源。每一步都请求批准，用户必须先批准各个操作，然后才能知道代理打算如何解决问题。重复的提示可以将审核变成点击批准的习惯。",
-          "Vercel Agent 首先调查问题，然后提出一个计划，显示它将做什么以及需要什么访问权限。批准该计划将授予执行该计划的附加权限，因此用户可以在授权任何更改之前查看建议的修复。",
-          "将链接复制到标题 计划确定权限 对于损坏的生产部署，Vercel Agent 可能会检查最近的部署和构建日志，然后将失败的部署与最后一个已知良好的部署进行比较。只读访问权限可以让调查自动运行。如果导致建议的重新部署，Vercel Agent 会请求用户可以在一项决定中审查和批准的计划中的额外访问权限。",
-          "访问权限由范围定义，范围是 Vercel 授权系统识别的命名功能。任何请求超出只读基线的访问权限的计划都会等待整体批准，包括它包含的任何只读任务。在此示例中，在 Vercel Agent 建议重新部署之前，调查在单独的只读计划下运行："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影响不相关的资源。每一步都请求批准，用户必须先批准各个操作，然后才能知道代理打算如",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/how-vercel-agent-accesses-production-safely"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影响不相关的资源。每一步都请求批准，用户必须先批准各个操作，然后才能知道代理打算如何解决问题。重复的提示可以将审核变成点击批准的习惯。",
-        "Vercel Agent 首先调查问题，然后提出一个计划，显示它将做什么以及需要什么访问权限。批准该计划将授予执行该计划的附加权限，因此用户可以在授权任何更改之前查看建议的修复。",
-        "将链接复制到标题 计划确定权限 对于损坏的生产部署，Vercel Agent 可能会检查最近的部署和构建日志，然后将失败的部署与最后一个已知良好的部署进行比较。只读访问权限可以让调查自动运行。如果导致建议的重新部署，Vercel Agent 会请求用户可以在一项决定中审查和批准的计划中的额外访问权限。",
-        "访问权限由范围定义，范围是 Vercel 授权系统识别的命名功能。任何请求超出只读基线的访问权限的计划都会等待整体批准，包括它包含的任何只读任务。在此示例中，在 Vercel Agent 建议重新部署之前，调查在单独的只读计划下运行：",
-        "检查最近的部署和构建日志，然后将失败的部署与上次成功的部署进行比较",
-        "示例计划及其涵盖的工作和要求的范围。",
-        "简短的只读查找可以在没有计划的情况下运行。对于较长时间的调查，Vercel Agent 会创建一个只读计划，以便用户可以在其自动运行时跟踪其任务和进度。",
-        "该计划将用户想要执行的操作与允许 Vercel Agent 执行的操作联系起来：",
-        "工作：Vercel Agent 建议实现的任务。",
-        "访问权限：这些任务所需的范围。"
-      ],
-      "highlights": [
-        "在生产系统上工作的代理需要获得许可才能执行操作。像“修复此部署”这样的请求不会预先告诉您它将采取哪些操作或需要什么访问权限。授予代理广泛的访问权限，错误可能会影",
-        "Vercel Agent 首先调查问题，然后提出一个计划，显示它将做什么以及需要什么访问权限。批准该计划将授予执行该计划的附加权限，因此用户可以在授权任何更改之",
-        "将链接复制到标题 计划确定权限 对于损坏的生产部署，Vercel Agent 可能会检查最近的部署和构建日志，然后将失败的部署与最后一个已知良好的部署进行比较。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Vercel Agent accesses production safely",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/how-vercel-agent-accesses-production-safely",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Vercel Agent accesses production safely"
-      },
-      "raw": {
-        "title": "How Vercel Agent accesses production safely",
-        "url": "https://vercel.com/blog/how-vercel-agent-accesses-production-safely",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:55:04.251Z"
-      }
-    },
-    {
-      "id": "sig-28b762b1c7",
-      "title": "部署现在显示构建缓存大小 - Vercel",
-      "oneLiner": "部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform 的 CLI 中，以及 get-deployment REST API 端点中。",
-      "summary": {
-        "oneSentence": "部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform 的 CLI 中，以及 get-deployment REST API 端点中。",
-        "bullets": [
-          "部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform 的 CLI 中，以及 get-deployment REST API 端点中。",
-          "上传构建缓存是计费构建时间，超过限制的缓存将被丢弃，因此下一次构建将在没有缓存的情况下开始。",
-          "默认情况下，在 10 月 21 日或之后构建的所有部署计划中都会启用此功能。请参阅文档中每个构建计算机的最大构建缓存大小。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform 的 CLI 中，以及 get-deployment REST API 端点中。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/deployments-now-show-build-cache-size"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform 的 CLI 中，以及 get-deployment REST API 端点中。",
-        "上传构建缓存是计费构建时间，超过限制的缓存将被丢弃，因此下一次构建将在没有缓存的情况下开始。",
-        "默认情况下，在 10 月 21 日或之后构建的所有部署计划中都会启用此功能。请参阅文档中每个构建计算机的最大构建缓存大小。"
-      ],
-      "highlights": [
-        "部署摘要现在显示每个部署保存的构建缓存的大小以及它与构建机器的限制的接近程度。相同的信息位于版本 65.1.0 或更高版本上的带有 vercel inform ",
-        "上传构建缓存是计费构建时间，超过限制的缓存将被丢弃，因此下一次构建将在没有缓存的情况下开始。",
-        "默认情况下，在 10 月 21 日或之后构建的所有部署计划中都会启用此功能。请参阅文档中每个构建计算机的最大构建缓存大小。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Deployments now show build cache size - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/deployments-now-show-build-cache-size",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Deployments now show build cache size - Vercel"
-      },
-      "raw": {
-        "title": "Deployments now show build cache size",
-        "url": "https://vercel.com/changelog/deployments-now-show-build-cache-size",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:55:07.491Z"
-      }
-    },
-    {
-      "id": "sig-298c8de07d",
-      "title": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户（第二部分）",
-      "oneLiner": "了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。",
-      "summary": {
-        "oneSentence": "了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。",
-        "bullets": [
-          "了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/scaling-storage-one-billion-users-part-two"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。"
-      ],
-      "highlights": [
-        "了解 OpenAI 如何通过可靠的多租户、全局缓存和 Azure Cosmos DB 扩展 Habitat，为 ChatGPT 提供 12 倍的更快读取速度。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)"
-      },
-      "raw": {
-        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-        "fetched": false,
-        "savedAt": "2026-10-24T02:55:08.737Z"
-      }
-    },
-    {
-      "id": "sig-83d800be9c",
-      "title": "Vercel Connect 添加托管 Stripe API 密钥 - Vercel",
-      "oneLiner": "Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥作为连接方法。",
-      "summary": {
-        "oneSentence": "Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥作为连接方法。",
-        "bullets": [
-          "Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥作为连接方法。",
-          "Vercel 在您的 Stripe 帐户中创建密钥，仅限于您选择的权限。现有的 MCP 和自带 API 密钥方法保持不变。",
-          "大多数应用程序和代理都在 Stripe 的默认密钥上运行，该密钥具有对帐户的完全访问权限。通过每个代理密钥，每个代理只能获得其工作所需的访问权限。例如，每日收入报告代理可以限制为对费用的只读访问，并且入职代理可以限制为对客户的写入访问。",
-          "Vercel 创建并存储密钥，因此无需粘贴密钥。您可以从连接器的设置中轮换它，而无需重新部署，并且在切换时旧密钥的有效期长达 24 小时。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥作为连接方法。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/vercel-connect-adds-managed-stripe-api-keys"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥作为连接方法。",
-        "Vercel 在您的 Stripe 帐户中创建密钥，仅限于您选择的权限。现有的 MCP 和自带 API 密钥方法保持不变。",
-        "大多数应用程序和代理都在 Stripe 的默认密钥上运行，该密钥具有对帐户的完全访问权限。通过每个代理密钥，每个代理只能获得其工作所需的访问权限。例如，每日收入报告代理可以限制为对费用的只读访问，并且入职代理可以限制为对客户的写入访问。",
-        "Vercel 创建并存储密钥，因此无需粘贴密钥。您可以从连接器的设置中轮换它，而无需重新部署，并且在切换时旧密钥的有效期长达 24 小时。",
-        "将链接复制到标题 添加 Stripe 连接器 从连接器目录创建 Stripe 连接器，选择托管 API 密钥，选择其权限，并将其附加到您的项目。您还可以从 CLI 开始，它会打开浏览器来完成设置：",
-        "1 vercel connect create stripe --connection-method Managed-api-key --name acme-stripe 2 vercel connect Attach stripe/acme-stripe --project my-app --environment production 使用 Vercel CLI 添加 Stripe 连接器",
-        "1 从 'stripe' 导入 Stripe ； 2 从 '@vercel/connect' 导入 { getToken } ； 3 const key = wait getToken('stripe/acme-stripe', { 4 subject: { type: 'app'}, 5 }); 6 const stripe = new Stripe(key); 7 个 const 客户 = 等待 stripe 。顾客 。列表（{限制：10}）；使用连接器的 UID 调用 getToken 以在运行时获取受限密钥",
-        "首先，添加 Stripe 连接器或阅读文档。"
-      ],
-      "highlights": [
-        "Vercel Connect 现在可以为每个代理或任务创建单独的受限 Stripe API 密钥。创建 Stripe 连接器时，您现在可以选择托管 API 密钥",
-        "Vercel 在您的 Stripe 帐户中创建密钥，仅限于您选择的权限。现有的 MCP 和自带 API 密钥方法保持不变。",
-        "大多数应用程序和代理都在 Stripe 的默认密钥上运行，该密钥具有对帐户的完全访问权限。通过每个代理密钥，每个代理只能获得其工作所需的访问权限。例如，每日收入"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel Connect adds managed Stripe API keys - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/vercel-connect-adds-managed-stripe-api-keys",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel Connect adds managed Stripe API keys - Vercel"
-      },
-      "raw": {
-        "title": "Vercel Connect adds managed Stripe API keys",
-        "url": "https://vercel.com/changelog/vercel-connect-adds-managed-stripe-api-keys",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:55:17.487Z"
-      }
-    },
-    {
-      "id": "sig-7d37b86a4f",
-      "title": "Immobiliare.it 如何从一个会话代理转变为一个代理网络",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
-          "Immobiliare.it 成立于 2005 年，是意大利最大的房地产平台，隶属于在意大利、西班牙、希腊、斯洛文尼亚、克罗地亚、塞尔维亚、卢森堡和塞浦路斯开展业务的集团。在意大利，该平台目前拥有超过 120 万个房源，其网站和应用程序每月吸引超过 5000 万次访问，并为超过 31,000 名房地产经纪人和开发商提供"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/immobiliare"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多客户案例 Immobiliare.it 如何从一个会话代理转变为一个代理网络 作者：Jacob Simonov Alessandro Conca 发布于 2026 年 10 月 23 日 听 听这篇文章",
-        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
-        "Immobiliare.it 成立于 2005 年，是意大利最大的房地产平台，隶属于在意大利、西班牙、希腊、斯洛文尼亚、克罗地亚、塞尔维亚、卢森堡和塞浦路斯开展业务的集团。在意大利，该平台目前拥有超过 120 万个房源，其网站和应用程序每月吸引超过 5000 万次访问，并为超过 31,000 名房地产经纪人和开发商提供服务。",
-        "Immobiliare.it 看到了使用对话式人工智能来改善整个市场互动的机会。买家需要快速回答他们的问题，卖家需要联系真正感兴趣的各方，房地产经纪人必须同时管理双方。该团队着手构建和编排互连的人工智能代理和子代理，以支持自然对话，同时为他们提供工具来理解代理行为、评估性能并不断改善每次交互的体验。",
-        "Immobiliare.it 首先使用对话式人工智能代理来支持每个房产列表。自然的语音质量至关重要，尤其是在意大利语和南欧市场的其他语言中，本地人的声音通常是呼叫者保持通话和挂断电话之间的区别。该团队还需要塑造代理行为、快速实验并了解真实对话中实际发生的情况。",
-        "十一名特工完成了一切。它在核心市场提供了一系列自然、纯正、带有地道当地口音的声音，以及用于座席开发、对话分析和工作流程编排的工具。",
-        "“构建代理很简单，但持续优化则复杂得多。ElevenLabs 为您提供了这两个阶段所需的所有工具，”Immobiliare.it 首席产品官 Paolo Sabatinelli 说道。 “我们更愿意投资于创造一种在最佳平台上构建代理的文化和专业知识。使用 ElevenAgents，您不需要成为经验丰富的开发人员。”",
-        "第一个经纪人上线了房源信息，日夜以正确的语言进行回复、回答问题、收集潜在客户信息并总结每次互动，以便房地产经纪人一眼就能看出潜在客户的热门程度。",
-        "超过 70% 的卖家选择了加入，早期结果验证了这一赌注。买家也更愿意通过语音分享个人详细信息，而不是通过文本，这会产生更高质量的潜在客户。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Immobiliare.it went from one conversational agent to an agentic network",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/immobiliare",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Immobiliare.it went from one conversational agent to an agentic network"
-      },
-      "raw": {
-        "title": "How Immobiliare.it went from one conversational agent to an agentic network",
-        "url": "https://elevenlabs.io/blog/immobiliare",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:55:26.596Z"
-      }
-    },
-    {
-      "id": "sig-48e2274fdf",
-      "title": "确保我们的前沿模型训练环境的安全",
-      "oneLiner": "OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。",
-      "summary": {
-        "oneSentence": "OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。",
-        "bullets": [
-          "OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/securing-our-frontier-model-training-environment"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。"
-      ],
-      "highlights": [
-        "OpenAI 解释了我们如何加强对前沿模型训练和评估的遏制，包括离线环境和高计算红队。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Securing our frontier model training environment",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Securing our frontier model training environment"
-      },
-      "raw": {
-        "title": "Securing our frontier model training environment",
-        "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-        "fetched": false,
-        "savedAt": "2026-10-24T02:55:27.845Z"
-      }
-    },
-    {
-      "id": "sig-4d5fad5422",
-      "title": "Interfaze 如何在 Vercel 上处理每月 5000 万个请求 |客户 |韦尔塞尔",
-      "oneLiner": "将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-      "summary": {
-        "oneSentence": "将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-        "bullets": [
-          "将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-          "具有 AI Gateway 的一个后备层背后的多个模型提供商",
-          "Interfaze 为通用法学硕士无法处理的确定性工作构建模型：文档处理、OCR、对象检测、网页抓取、语音转文本和分类。",
-          "正如创始人 Yoeven Khemlani 所说，“大多数模型本质上都不是确定性的。当你起草一篇论文时，这很好。但当医院或法律团队需要处理文件时，你就不需要法学硕士了。”向法学硕士询问发票上的总额，你会得到一个数字，但没有简单的方法来检查它的来源。 Interfaze 的模型返回数字以及一个边界框，显示该数字来自页面上"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/how-interfaze-serves-50-million-requests-a-month-on-vercel"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-        "具有 AI Gateway 的一个后备层背后的多个模型提供商",
-        "Interfaze 为通用法学硕士无法处理的确定性工作构建模型：文档处理、OCR、对象检测、网页抓取、语音转文本和分类。",
-        "正如创始人 Yoeven Khemlani 所说，“大多数模型本质上都不是确定性的。当你起草一篇论文时，这很好。但当医院或法律团队需要处理文件时，你就不需要法学硕士了。”向法学硕士询问发票上的总额，你会得到一个数字，但没有简单的方法来检查它的来源。 Interfaze 的模型返回数字以及一个边界框，显示该数字来自页面上的位置，以及表示模型确定性的置信度分数。每个结果都可以被检查，并且模型仍然像法学硕士那样采取​​提示。",
-        "Interfaze 模型的所有内容都在 Vercel 上运行，包括后端。它涵盖每月服务 5000 万个请求的 API、执行模型编写的代码的沙箱，以及在第三方模型提供商出现故障时保持数据预处理运行的路由。",
-        "将链接复制到标题 后端不需要基础设施工作 Interfaze 的前端和后端都在 Vercel 上运行。后端处理对 Interfaze API 的每个请求，无论客户是调用模型还是上传文件。所有这些都作为无服务器函数在与前端相同的代码库中运行。当请求需要计算时，模型会将代码交给 Vercel Sandbox，后者单独运行它。无需建立单独的基础设施。",
-        "将链接复制到标题 流体计算可处理繁重的工作 可扩展性是 Yoeven 的首要要求。目标是为数百万用户提供模型服务，并且流体计算可以根据流量自行扩展。更繁重的工作也在那里进行。 Vercel 的内存和超时限制足够高，因此在 Puppeteer 上运行的 Interfaze 的网页抓取可以开箱即用。",
-        "将链接复制到标题 AI Gateway 使模型路由大规模可靠 Interfaze 通过第三方提供商托管的开源模型推动大量数据清理。单一提供商是一个薄弱环节。提供商达到速率限制或停机，当发生这种情况时，清理工作就会停止，除非流量转移到其他地方。",
-        "提供者也不能互换。其中两个可以声称拥有相同的开源模型，但以截然不同的质量提供服务。",
-        "当某个提供商出现故障或受到限制时，AI Gateway 会自动将请求失败并转移到下一个提供商。它还允许 Interfaze 选择哪个提供商为给定模型提供服务，这样团队就可以通过每个提供商运行相同的工作负载，查看哪个提供商表现良好，然后向那里发送流量。"
-      ],
-      "highlights": [
-        "将链接复制到标题 Interfaze on Vercel 每月 5000 万个请求",
-        "具有 AI Gateway 的一个后备层背后的多个模型提供商",
-        "Interfaze 为通用法学硕士无法处理的确定性工作构建模型：文档处理、OCR、对象检测、网页抓取、语音转文本和分类。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Interfaze serves 50 million requests a month on Vercel | Customers | Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/how-interfaze-serves-50-million-requests-a-month-on-vercel",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Interfaze serves 50 million requests a month on Vercel | Customers | Vercel"
-      },
-      "raw": {
-        "title": "How Interfaze serves 50 million requests a month on Vercel",
-        "url": "https://vercel.com/blog/how-interfaze-serves-50-million-requests-a-month-on-vercel",
-        "fetched": true,
-        "savedAt": "2026-10-24T02:55:41.230Z"
-      }
-    },
-    {
-      "id": "sig-f87cb036a6",
-      "title": "从 Vercel CLI 发送反馈 - Vercel",
-      "oneLiner": "Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-      "summary": {
-        "oneSentence": "Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-        "bullets": [
-          "Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-          "终端 1 vercel 反馈“错误没有解释如何解决问题”",
-          "编码代理还可以在遇到问题时发送反馈。将 vercel 反馈与 -f 或 --field 结合使用以将结构化上下文包含为键=值对。重复该标志来描述任务、预期行为以及出现的问题。",
-          "终端1 vercel反馈“错误没有解释正确的命令”\\ 2 -f产品= cli \\ 3 -f模型= gpt-6-astra \\ 4 -fharness = fx \\ 5 -f任务=“部署预览”\\ 6 -f预期=“创建预览部署”\\ 7 -f实际=“未知选项：--preview”\\ 8 -f type = bug 9 10 "
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/send-feedback-from-vercel-cli"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-        "终端 1 vercel 反馈“错误没有解释如何解决问题”",
-        "编码代理还可以在遇到问题时发送反馈。将 vercel 反馈与 -f 或 --field 结合使用以将结构化上下文包含为键=值对。重复该标志来描述任务、预期行为以及出现的问题。",
-        "终端1 vercel反馈“错误没有解释正确的命令”\\ 2 -f产品= cli \\ 3 -f模型= gpt-6-astra \\ 4 -fharness = fx \\ 5 -f任务=“部署预览”\\ 6 -f预期=“创建预览部署”\\ 7 -f实际=“未知选项：--preview”\\ 8 -f type = bug 9 10 cat Notes.md |韦尔塞尔反馈-",
-        "更新到最新的 Vercel CLI 并阅读 vercel 反馈文档以开始使用。"
-      ],
-      "highlights": [
-        "Vercel CLI 现在包含 vercel Feedback ，它可以从您的终端向 Vercel 团队发送错误、摩擦报告和功能请求。",
-        "终端 1 vercel 反馈“错误没有解释如何解决问题”",
-        "编码代理还可以在遇到问题时发送反馈。将 vercel 反馈与 -f 或 --field 结合使用以将结构化上下文包含为键=值对。重复该标志来描述任务、预期行为以"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Send feedback from the Vercel CLI - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/send-feedback-from-vercel-cli",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Send feedback from the Vercel CLI - Vercel"
-      },
-      "raw": {
-        "title": "Send feedback from the Vercel CLI",
-        "url": "https://vercel.com/changelog/send-feedback-from-vercel-cli",
-        "fetched": true,
-        "savedAt": "2026-10-25T02:47:13.050Z"
-      }
-    },
-    {
-      "id": "sig-15c1f8ef7a",
-      "title": "OpenAI 与波兰 NSK 合作推进人工智能安全",
-      "oneLiner": "OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。",
-      "summary": {
-        "oneSentence": "OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。",
-        "bullets": [
-          "OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/openai-nask-ai-safety-security-partnership"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。"
-      ],
-      "highlights": [
-        "OpenAI 和波兰的 NASK 正在人工智能安全和技术研究方面开展合作，以加强保障措施并支持更具弹性的数字生态系统。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "OpenAI and Poland’s NASK partner to advance AI safety and security"
-      },
-      "raw": {
-        "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-        "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-        "fetched": false,
-        "savedAt": "2026-10-25T02:47:14.263Z"
-      }
-    },
-    {
-      "id": "sig-e707ae4f17",
-      "title": "Kimi K3.1 Pro 和 Kimi K3.1 Pro Highspeed 现已在 AI Gateway 中上市 - Vercel",
-      "oneLiner": "Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互式使用的更快版本）。",
-      "summary": {
-        "oneSentence": "Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互式使用的更快版本）。",
-        "bullets": [
-          "Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互式使用的更快版本）。",
-          "K3.1 Pro是Moonshot K3.1系列的首款型号。它建立在 Kimi K3 的基础上，在编码、3D 建模、财务分析和代理任务方面进行了改进，并保留了 1M 代币上下文窗口和图像输入。",
-          "对于编码，K3.1 Pro 可以处理从现有代码库中的小修复到构建完整项目的工作，包括包含多个步骤的长时间代理运行。它构建的前端页面和交互式场景具有比早期 Kimi 模型更强大的排版和动画。在金融领域，它可以从头到尾执行一项任务，例如构建具有可调整假设和情景的链接财务模型，或撰写基于源文档的研究。与早期的 Kimi 型号",
-          "Moonshot AI 计划在 11 月 4 日之前发布模型权重：随后将支持更多提供商。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互式使用的更快版本）。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/kimi-k3-1-pro-and-kimi-k3-1-pro-highspeed-are-available-now-in-ai-gateway"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互式使用的更快版本）。",
-        "K3.1 Pro是Moonshot K3.1系列的首款型号。它建立在 Kimi K3 的基础上，在编码、3D 建模、财务分析和代理任务方面进行了改进，并保留了 1M 代币上下文窗口和图像输入。",
-        "对于编码，K3.1 Pro 可以处理从现有代码库中的小修复到构建完整项目的工作，包括包含多个步骤的长时间代理运行。它构建的前端页面和交互式场景具有比早期 Kimi 模型更强大的排版和动画。在金融领域，它可以从头到尾执行一项任务，例如构建具有可调整假设和情景的链接财务模型，或撰写基于源文档的研究。与早期的 Kimi 型号相比，K3.1 Pro 在困难提示中出现的事实错误更少。",
-        "Moonshot AI 计划在 11 月 4 日之前发布模型权重：随后将支持更多提供商。",
-        "通过 AI SDK 、 Chat Completions 、 Responses 和 Anthropic Messages API 或连接到 AI Gateway 的编码代理调用任一模型。对于 Highspeed，请使用 Moonshotai/kimi-k3.1-pro-highspeed 代替下面的型号名称。",
-        "使用 Moonshotai/kimi-k3.1-pro 作为型号名称：",
-        "API Claude Code Codex fx 聊天完成 API API Claude Code Claude Code Codex Codex fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model: 'moonshotai/kimi-k3.1-pro', 5 Prompt: '编写一个模拟参数书架的 Blender 脚本。', 6 }) ;复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
-        "然后在代理中选择moonshotai/kimi-k3.1-pro或moonshotai/kimi-k3.1-pro-highspeed。有关详细信息，请参阅编码代理指南。",
-        "在模型游乐场试用 Kimi K3.1 Pro。",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。"
-      ],
-      "highlights": [
-        "Moonshot AI 的 Kimi K3.1 Pro 现已在 AI Gateway 上提供，同时还有 Kimi K3.1 Pro Highspeed（用于交互",
-        "K3.1 Pro是Moonshot K3.1系列的首款型号。它建立在 Kimi K3 的基础上，在编码、3D 建模、财务分析和代理任务方面进行了改进，并保留了 ",
-        "对于编码，K3.1 Pro 可以处理从现有代码库中的小修复到构建完整项目的工作，包括包含多个步骤的长时间代理运行。它构建的前端页面和交互式场景具有比早期 Kim"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Kimi K3.1 Pro and Kimi K3.1 Pro Highspeed are available now in AI Gateway - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/kimi-k3-1-pro-and-kimi-k3-1-pro-highspeed-are-available-now-in-ai-gateway",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Kimi K3.1 Pro and Kimi K3.1 Pro Highspeed are available now in AI Gateway - Vercel"
-      },
-      "raw": {
-        "title": "Kimi K3.1 Pro and Kimi K3.1 Pro Highspeed are available now in AI Gateway",
-        "url": "https://vercel.com/changelog/kimi-k3-1-pro-and-kimi-k3-1-pro-highspeed-are-available-now-in-ai-gateway",
-        "fetched": true,
-        "savedAt": "2026-10-25T02:47:22.412Z"
-      }
-    },
-    {
-      "id": "sig-ece6c921b8",
-      "title": "Quick Study",
-      "oneLiner": "Tool: Quick Study Prompt to Claude Opus 5.5 High : Build an artifact where you open a photo and it r",
-      "summary": {
-        "oneSentence": "Tool: Quick Study Prompt to Claude Opus 5.5 High : Build an artifact where you open a photo and it rapidly (in a few sec",
-        "bullets": [
-          "Tool: Quick Study Prompt to Claude Opus 5.5 High : Build an artifact where you open a photo and it rapidly (in a few seconds) paints a version of that photo using a canvas element and simulated paintb"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://simonwillison.net/2026/Oct/23/quick-study-painter/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Tool: Quick Study Prompt to Claude Opus 5.5 High : Build an artifact where you open a photo and it rapidly (in a few seconds) paints a version of that photo using a canvas element and simulated paintbrush See also my previous experiment getting Claude Fable to simulate a watercolor illustration with P5.js. Quick Study uses Sobel edge detection , with no external libraries beyond Google Fonts. Tags: tools"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "Quick Study",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Simon Willison",
-        "author": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Oct/23/quick-study-painter/",
-        "home": "https://simonwillison.net/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "Quick Study"
-      },
-      "raw": {
-        "title": "Quick Study",
-        "url": "https://simonwillison.net/2026/Oct/23/quick-study-painter/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:09.763Z"
-      }
-    },
-    {
-      "id": "sig-2e71264ea8",
-      "title": "Introducing Kimi K3.1 Pro",
-      "oneLiner": "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, bu",
-      "summary": {
-        "oneSentence": "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot promise \"",
-        "bullets": [
-          "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot promise \"Full model weights will be released by Nov 4, 2026\". They're also offering a \"Hi"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://simonwillison.net/2026/Oct/23/kimi-k31-pro/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot promise \"Full model weights will be released by Nov 4, 2026\". They're also offering a \"Highspeed\" version that's 2-3x faster, at twice the price (except for input token cache hits, which are priced the same). The US dollar pricing is $2.00/million tokens for input and $10/million for output - the same as GPT-6.1 Sol and half the price of Claude Opus 5.5. Moonshot's own benchmarks show Kimi as approximately level with Opus 5.5 and GPT-6 Astra - beating them on a few benchmarks, coming close on others. Artificial Analysis scored Kimi at 55 - ahead of Claude Fable 5.1, GPT-6 Astra, and Gemini 4 Argon (all at 53) and behind only Claude Opus 5.5 (58). This is the first time a (soon-to-be) open weight model has scored this highly against the frontier. I tried it out via the Moonshot API using the llm openai endpoint command I added to LLM 0.32 back in August: llm openai endpoint \\ https://api.moonshot.ai/v1 \\ --key kimi \\ -m kimi-k3.1-pro \\ \"Generate an SVG of a pelican riding a bicycle\" \\ --responses \\ -o reasoning_effort low \\ > kimi-k3.1-pro-pelican-low.stdout.txt \\ 2> kimi-k3.1-pro-pelican-low.stderr.txt llm openai endpoint can run prompts against any OpenAI-compatible endpoint but doesn't log the results, hence the extra options to save stdout and stderr (the reasoning trace). Here are the pelicans I got for Kimi K3.1 Pro on the three reasoning levels it supports - low, medium, and max. This is max: For comparison, I ran fresh pelicans against Kimi K3 on those three reasoning levels. Via Hacker News Tags: ai , generative-ai , llms , llm , llm-pricing , pelican-riding-a-bicycle , llm-release , ai-in-china , moonshot , kimi"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "Introducing Kimi K3.1 Pro",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Simon Willison",
-        "author": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-        "home": "https://simonwillison.net/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "Introducing Kimi K3.1 Pro"
-      },
-      "raw": {
-        "title": "Introducing Kimi K3.1 Pro",
-        "url": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:10.565Z"
-      }
-    },
-    {
-      "id": "sig-6c7366eae8",
-      "title": "AI Is Getting Good at Math. Here’s Why.",
-      "oneLiner": "AI models are solving more mathematical problems. A pattern is emerging in their successes that coul",
-      "summary": {
-        "oneSentence": "AI models are solving more mathematical problems. A pattern is emerging in their successes that could help us predict wh",
-        "bullets": [
-          "AI models are solving more mathematical problems. A pattern is emerging in their successes that could help us predict which problems they’ll solve next."
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://latent.space/p/ai-is-getting-good-at-math/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "AI models are solving more mathematical problems. A pattern is emerging in their successes that could help us predict which problems they’ll solve next."
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "AI Is Getting Good at Math. Here’s Why.",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Latent Space",
-        "author": "swyx",
-        "url": "https://latent.space/p/ai-is-getting-good-at-math/",
-        "home": "https://www.latent.space/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "AI Is Getting Good at Math. Here’s Why."
-      },
-      "raw": {
-        "title": "AI Is Getting Good at Math. Here’s Why.",
-        "url": "https://latent.space/p/ai-is-getting-good-at-math/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:11.365Z"
-      }
-    },
-    {
-      "id": "sig-d118e2133e",
-      "title": "[AINews] Black October",
-      "oneLiner": "the Cyber onslaught continues.",
-      "summary": {
-        "oneSentence": "the Cyber onslaught continues.",
-        "bullets": [
-          "the Cyber onslaught continues."
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://latent.space/p/ainews-black-october/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "the Cyber onslaught continues."
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "[AINews] Black October",
-      "originalLang": "en",
-      "date": "2026-10-23",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Latent Space",
-        "author": "swyx",
-        "url": "https://latent.space/p/ainews-black-october/",
-        "home": "https://www.latent.space/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "[AINews] Black October"
-      },
-      "raw": {
-        "title": "[AINews] Black October",
-        "url": "https://latent.space/p/ainews-black-october/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:12.167Z"
       }
     }
   ]
