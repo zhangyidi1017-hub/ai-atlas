@@ -1,16 +1,23 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T05:47:25.957Z",
+  "updatedAt": "2026-12-08T09:28:23.703Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 422,
+  "itemCount": 430,
   "brief": {
-    "date": "2026-12-07",
-    "generatedAt": "2026-12-07T05:47:25.956Z",
-    "totalCount": 422,
-    "todayCount": 3,
-    "headline": "今日 AI 信号 3 条 · 档案共 422 条",
+    "date": "2026-12-08",
+    "generatedAt": "2026-12-08T09:28:23.702Z",
+    "totalCount": 430,
+    "todayCount": 1,
+    "headline": "今日 AI 信号 1 条 · 档案共 430 条",
     "topUpdates": [
+      {
+        "id": "sig-02e6ff28be",
+        "title": "工作流 SDK 添加了持久的速率限制 - Vercel",
+        "stars": 4,
+        "oneLiner": "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行",
+        "readMinutes": 5
+      },
       {
         "id": "sig-941421d0ed",
         "title": "流程中的新增功能",
@@ -29,32 +36,25 @@
         "id": "sig-be75c40092",
         "title": "多人协作智能体：无论你在哪里工作 · Cursor",
         "stars": 4,
-        "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
         "readMinutes": 5
       },
       {
-        "id": "sig-819f28e69b",
-        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+        "id": "sig-be4a6b22ba",
+        "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程",
         "stars": 4,
-        "oneLiner": "近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-6f26e13812",
-        "title": "MatrixCloud使用ElevenAgents构建实时AI代理",
-        "stars": 4,
-        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "oneLiner": "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
         "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-02e6ff28be",
         "sig-941421d0ed",
         "sig-7823658448",
         "sig-be75c40092",
-        "sig-819f28e69b",
-        "sig-6f26e13812",
-        "sig-4b0195b745"
+        "sig-be4a6b22ba",
+        "sig-9360fd3d86"
       ],
       "newReleases": [
         "sig-be75c40092",
@@ -62,14 +62,14 @@
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-02e6ff28be",
         "sig-941421d0ed",
         "sig-7823658448",
         "sig-be75c40092",
+        "sig-be4a6b22ba",
+        "sig-9360fd3d86",
         "sig-819f28e69b",
-        "sig-6f26e13812",
-        "sig-4b0195b745",
-        "sig-7fc8d8b1e6",
-        "sig-abc37e7517"
+        "sig-6f26e13812"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -90,8 +90,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-07T05:47:25.957Z",
-    "summary": "近 30 天共 280 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-08T09:28:23.703Z",
+    "summary": "近 30 天共 290 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -108,7 +108,7 @@
     {
       "id": "sig-be75c40092",
       "title": "多人协作智能体：无论你在哪里工作 · Cursor",
-      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
       "date": "2026-12-07",
       "productIds": [
         "cursor"
@@ -117,6 +117,18 @@
       "tags": [
         "Release"
       ],
+      "stars": 4
+    },
+    {
+      "id": "sig-be4a6b22ba",
+      "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程",
+      "oneLiner": "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+      "date": "2026-12-07",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
       "stars": 4
     },
     {
@@ -382,21 +394,93 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-e1c113cf7e",
-      "title": "Smart Biz iT 为小企业打造网络教练",
-      "oneLiner": "创始人 Shawn Thornton 的团队协调任务、跟进并发现问题，帮助他的小团队在开发 SecuriNav 的同时为客户提供服务。",
-      "date": "2026-11-30",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-02e6ff28be",
+      "title": "工作流 SDK 添加了持久的速率限制 - Vercel",
+      "oneLiner": "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行",
+      "summary": {
+        "oneSentence": "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行",
+        "bullets": [
+          "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行会保留在该限制下，而不是全部一起触发。",
+          "最常见的用例是将您对 API 的调用保持在该 API 自身的速率限制之下。在工作流中进行调用的步骤之前调用experimental_rateLimit()。槽位空闲的呼叫会立即解决。",
+          "summary.ts 1 从“workflow”导入{experimental_rateLimit}； 2 3 导出异步函数摘要 ( docs : string [ ] ) { 4 \"使用工作流程\" ; 5 for ( const doc of docs ) { 6等待experimental_rateLimit ({",
+          "在限制：60 和周期：“1m” 的情况下，在使用该密钥的每次运行中，对密钥的调用每秒最多进行一次。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行会保留在该限制下，而不是全部一起触发。",
+        "最常见的用例是将您对 API 的调用保持在该 API 自身的速率限制之下。在工作流中进行调用的步骤之前调用experimental_rateLimit()。槽位空闲的呼叫会立即解决。",
+        "summary.ts 1 从“workflow”导入{experimental_rateLimit}； 2 3 导出异步函数摘要 ( docs : string [ ] ) { 4 \"使用工作流程\" ; 5 for ( const doc of docs ) { 6等待experimental_rateLimit ({ key : \"openai\" , limit : 60 , period : \"1m\" } ) ; 7 等待调用模型（doc）； 8 } 9 } 每次运行时将模型调用速率限制为每分钟 60 次",
+        "在限制：60 和周期：“1m” 的情况下，在使用该密钥的每次运行中，对密钥的调用每秒最多进行一次。",
+        "必须等待的调用会暂停运行直到其槽位，与 sleep() 的方式相同，因此长时间等待不会使用任何计算。并行调用各自占用自己的插槽。",
+        "notify-all.ts 1 从“workflow”导入{experimental_rateLimit}； 2 3 导出异步函数notifyAll(recipients: string[]) { 4\"使用工作流程\"; 5 等待诺言。 all(recipients.map(async(to)=>{6awaitexperimental_rateLimit({key:\"email\",limit:10,period:\"1s\"});7awaitsendEmail(to);8})); 9 } 将并行电子邮件发送速率限制为每秒 10 封",
+        "当 limit: 10 和 period: \"1s\" 时，第一个调用立即解析，其余调用间隔 100 毫秒。",
+        "Experimental_rateLimit() 在工作流程 5.8.0 及更高版本中可用。钥匙可以保护您的跑步共享的任何内容，因此相同的原始配速发送、爬行以及您想要保持速率的任何其他工作。",
+        "请参阅 maxWait 、突发和密钥命名的速率限制文档。",
+        "彼得·维兰德、卡蒂克·卡利亚纳拉曼、内特·拉伊利奇"
+      ],
+      "highlights": [
+        "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何",
+        "最常见的用例是将您对 API 的调用保持在该 API 自身的速率限制之下。在工作流中进行调用的步骤之前调用experimental_rateLimit()。槽位",
+        "summary.ts 1 从“workflow”导入{experimental_rateLimit}； 2 3 导出异步函数摘要 ( docs : string"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Workflow SDK adds durable rate limits - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Workflow SDK adds durable rate limits - Vercel"
+      },
+      "raw": {
+        "title": "Workflow SDK adds durable rate limits",
+        "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:26:48.398Z"
+      }
+    },
     {
       "id": "sig-941421d0ed",
       "title": "流程中的新增功能",
@@ -568,11 +652,11 @@
     {
       "id": "sig-be75c40092",
       "title": "多人协作智能体：无论你在哪里工作 · Cursor",
-      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+      "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
       "summary": {
-        "oneSentence": "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "oneSentence": "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
         "bullets": [
-          "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+          "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
           "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验证、署名和计费执行任务。个人凭证和资源不会被暴露，因此默认即可安全地进行多人协作引导。",
           "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。",
           "在共享界面中启动的智能体会以团队所属的服务账号运行，而不是使用创建者的账户，因此个人密钥、文件和其他资源永远不会附加到云端智能体虚拟机上。这让多人协作引导在默认情况下即安全、可靠。"
@@ -582,7 +666,7 @@
         "keywords": []
       },
       "insight": {
-        "mainInsight": "Cursor 官网发布：云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "mainInsight": "Cursor 官网发布：云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
         "whyNow": "",
         "problem": "",
         "trend": "",
@@ -609,7 +693,7 @@
         "cursor"
       ],
       "content": [
-        "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
+        "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其进行引导。",
         "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验证、署名和计费执行任务。个人凭证和资源不会被暴露，因此默认即可安全地进行多人协作引导。",
         "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。",
         "在共享界面中启动的智能体会以团队所属的服务账号运行，而不是使用创建者的账户，因此个人密钥、文件和其他资源永远不会附加到云端智能体虚拟机上。这让多人协作引导在默认情况下即安全、可靠。",
@@ -621,7 +705,7 @@
         "在频道或讨论串中提及 @Build 即可试用，也可以在 云端智能体仪表盘 中查看你的设置。如需了解更多，请参阅 云端智能体文档 、 Slack 集成文档 和 团队后续提问设置文档 。"
       ],
       "highlights": [
-        "云端智能体现已默认支持多人协作与引导。在任意频道、讨论串、epic 或 PR 中提及 @Build ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
+        "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提",
         "在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 等共享界面中，智能体以团队所属的服务账号运行，并使用各用户自己的身份验",
         "现在，在 Slack 和其他共享界面中使用 Grok Build，体验专为多人协作而打造。"
       ],
@@ -652,7 +736,260 @@
         "title": "Multiplayer Agents Everywhere you Work",
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "fetched": true,
-        "savedAt": "2026-12-07T05:46:24.844Z"
+        "savedAt": "2026-12-07T05:46:24.844Z",
+        "retranslatedAt": "2026-12-08T09:28:19.609Z"
+      }
+    },
+    {
+      "id": "sig-be4a6b22ba",
+      "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程",
+      "oneLiner": "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+      "summary": {
+        "oneSentence": "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+        "bullets": [
+          "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+          "集团产品经理、GenAI Intense创始人",
+          "您的浏览器不支持音频元素。",
+          "我们与 Kaggle 合作推出了为期 5 天的人工智能评估强化课程，这是一门于 2027 年 1 月 25 日至 29 日运行的免费课程。它由我们的研究人员和工程师设计，可帮助开发人员构建严格、可重复的测试，以跨任何模型、框架或技术堆栈评估人工智能代理。访问我们的网站注册并开始有效测试您的代理。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+        "集团产品经理、GenAI Intense创始人",
+        "您的浏览器不支持音频元素。",
+        "我们与 Kaggle 合作推出了为期 5 天的人工智能评估强化课程，这是一门于 2027 年 1 月 25 日至 29 日运行的免费课程。它由我们的研究人员和工程师设计，可帮助开发人员构建严格、可重复的测试，以跨任何模型、框架或技术堆栈评估人工智能代理。访问我们的网站注册并开始有效测试您的代理。",
+        "我们正在与 Kaggle 合作推出为期五天的免费课程，教创作者如何测试他们的人工智能工具。每天都有书面指南、播客、实践练习和由我们的工程师主持的实时视频会议。此培训可帮助开发人员衡量真实性能并在其他人看到错误之前发现错误。您今天可以在我们的网站上注册免费课程。",
+        "超过 200 万学习者参加了 Kaggle 为期 5 天的 AI 强化课程。现在，我们针对每个团队在交付人工智能代理后都会提出的问题推出了一门新课程：它真的有效吗？为期 5 天的人工智能强化评估将于 2027 年 1 月 25 日至 29 日免费举办。",
+        "该课程面向已交付代理并希望从氛围检查转向严格、可重复评估的开发人员和人工智能工程师。它由 Google 研究人员和工程师与公共 Kaggle 基准测试背后的团队共同创建，它是平台中立的，因此您学到的内容可以转移到任何模型、框架或堆栈。课程的每一天都会将白皮书、配套播客和代码实验室与真实 Kaggle 基准测试和直播的案例研究配对。最后，您将准备好为您的代理构建一个评估，以衡量重要的事情并在用户之前捕获故障。",
+        "您可以在我们的网站上注册该课程。",
+        "订阅我们的时事通讯，了解产品更新、活动信息、特别优惠等。",
+        "检查您的收件箱以确认您的订阅。"
+      ],
+      "highlights": [
+        "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+        "集团产品经理、GenAI Intense创始人",
+        "您的浏览器不支持音频元素。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "originalLang": "en",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive"
+      },
+      "raw": {
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:26:58.471Z"
+      }
+    },
+    {
+      "id": "sig-9360fd3d86",
+      "title": "支付中的人工智能：为商家提供语音代理和支持",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "Razorpay 与印度各地数百万商家合作。由于活跃合约的规模巨大，停止交易的商家很容易被淘汰。为了阻止这种情况发生，ElevenAgents 用印度英语给商家打电话，询问发生了什么变化。然后，它会在 Razorpay 的仪表板中记录答案，同时确定他们是否有可能回来。该系统总共拨打了 35,000 多次呼叫，使 Raz"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/ai-in-payments"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 博客资源 支付中的人工智能：语音代理如何支持商家生命周期 作者：Jack Limebear 发布于 2026 年 12 月 7 日 最后更新于 2026 年 12 月 8 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "Razorpay 与印度各地数百万商家合作。由于活跃合约的规模巨大，停止交易的商家很容易被淘汰。为了阻止这种情况发生，ElevenAgents 用印度英语给商家打电话，询问发生了什么变化。然后，它会在 Razorpay 的仪表板中记录答案，同时确定他们是否有可能回来。该系统总共拨打了 35,000 多次呼叫，使 Razorpay 能够跟上其自己的扩展系统的步伐。",
+        "这只是企业在支付中使用人工智能的一种方式。特别是当您与大型商户合作时，无论您是先联系还是在有人打电话询问付款、欺诈警报或争议时接听，许多常见情况都可以通过快速电话来处理。",
+        "本指南介绍了 Razorpay 等公司如何在其商家生命周期中将人工智能集成到支付中：从通过电话接受付款到赢回活跃度下降的商家。",
+        "运营团队通过瞄准交易失败、通话量增加、出现瓶颈以及呼叫者挫败感上升等高摩擦失败时刻，在支付领域实现人工智能的最大投资回报。",
+        "支付领域的人工智能在四个主要领域提供了最大的价值，每个领域都围绕着潜在的失败模式：",
+        "这些也是客户最看重速度和精度的领域。",
+        "运营领导者部署语音代理来执行安全的电话交易并减少呼叫中心的长队。将人工智能融入支付中，呼叫者可以在实时对话期间选择自助服务工作流程，例如“支付余额”。人工智能代理不会向客户发送付款链接或将其路由给人工代表，而是在通话期间接受付款。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "AI In Payments: Voice Agents For Merchants And Support",
+      "originalLang": "en",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/ai-in-payments",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "AI In Payments: Voice Agents For Merchants And Support"
+      },
+      "raw": {
+        "title": "AI in payments: How voice agents support the merchant lifecycle",
+        "url": "https://elevenlabs.io/blog/ai-in-payments",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:11.073Z"
+      }
+    },
+    {
+      "id": "sig-124006eff2",
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "oneLiner": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay ",
+      "summary": {
+        "oneSentence": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source too",
+        "bullets": [
+          "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a brows"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文：https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 3,
+        "reason": "待评分",
+        "readMinutes": 3
+      },
+      "affectedProductIds": [],
+      "content": [
+        "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs.",
+        "Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox.",
+        "Copy link to heading Stream a Sandbox desktop to your browser Install the Sandbox CLI 4.12.0 or later and sign in with sandbox login . Then create a sandbox from the prebuilt screen-relay image:",
+        "▲ sandbox create --name desktop --timeout 30m -p 8080 --image vercel-labs/screen-relay/sandbox-desktop:latest ✅ Sandbox desktop created. │ team: acme │ region: iad1 │ project: vercel-sandbox-default-project │ ports: │ • 8080 -> https://sb-a1b2c3d4e5f6.vercel.run ╰ connect with: sandbox ssh desktop Start the sandbox's desktop. The command prints a viewer link with an access token:",
+        "▲ sandbox exec desktop -- screen-relay up -d --public $(sandbox domain desktop 8080) Started default Viewer https://sb-a1b2c3d4e5f6.vercel.run/#token=your_token Display :0 Resolution 1280x720 at 60 fps Logs /vercel/.local/state/screen-relay/default TLS proxy Forward https://sb-a1b2c3d4e5f6.vercel.run to http://127.0.0.1:8080 Stop it: screen-relay down The image includes screen-relay and a desktop, so it starts in seconds. Open the full viewer link in Chrome, Edge, or Safari to control the desktop with your own mouse and keyboard. Anyone with the link can view and control the desktop, so keep it private.",
+        "Vercel Labs rebuilds the latest tag daily from a Vercel Managed Image . For a reproducible environment, pin a version tag or image digest.",
+        "To open an application on the Sandbox desktop, start it with screen-relay run :",
+        "▲ sandbox exec desktop -- screen-relay run -- xfce4-terminal Started xfce4-terminal PID 1222 Display :0 Logs /vercel/.local/state/screen-relay/default/apps.log Read app output: screen-relay logs apps Only one viewer or agent controls input at a time, and the viewer starts with control. To hand the desktop to an agent that can run terminal commands, select Release control in the viewer, then ask the agent to use screen-relay in your sandbox. Select Take control to take it back.",
+        "You can also start the desktop from your own code with the Sandbox SDK for TypeScript or Python, or from any sandbox image by installing screen-relay with npm . Python users can run the same screen-relay CLI through the PyPI launcher with uvx screen-relay , which runs the matching npm CLI version and still needs Node.js 22 or later.",
+        "Copy link to heading Stream a Sandbox desktop to your chat client Vercel MCP can open a live Sandbox desktop inside your chat client, rendered as an MCP App .",
+        "To stream a Sandbox desktop to your chat client:",
+        "Connect your chat client to Vercel MCP and grant it access to the Vercel team the desktop should run in.",
+        "Ask your agent to open a Sandbox desktop. It calls the open_sandbox_desktop tool, and the desktop opens in your chat.",
+        "You can use the desktop with your own mouse and keyboard while the agent takes screenshots, clicks, types, and runs commands on the same screen, with no handoff."
+      ],
+      "highlights": [],
+      "translated": false,
+      "originalTitle": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "originalLang": "en",
+      "date": "2026-12-07",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": false,
+        "translateMethod": null,
+        "originalTitle": "Stream a Vercel Sandbox desktop to your browser or chat client"
+      },
+      "raw": {
+        "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+        "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:19.343Z"
       }
     },
     {
@@ -1892,6 +2229,89 @@
         "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
         "fetched": true,
         "savedAt": "2026-12-06T05:23:32.430Z"
+      }
+    },
+    {
+      "id": "sig-8889fb0db4",
+      "title": "Vercel Drains 现在可以向 Amazon S3 传送日志、跟踪和分析",
+      "oneLiner": "Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+      "summary": {
+        "oneSentence": "Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+        "bullets": [
+          "Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+          "Web Analytics 事件和 Speed Insights 数据点",
+          "该设置是无密钥的：Vercel 通过 AWS STS 承担范围内的 IAM 角色，将数据发送到您的 S3 存储桶，因此您可以保留存储桶的所有权，仅向您配置的路径授予写入访问权限，而无需共享或轮换访问密钥。",
+          "通过 Vercel Marketplace 配置的 S3 存储桶也可以直接用作 Drain 目的地。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+        "Web Analytics 事件和 Speed Insights 数据点",
+        "该设置是无密钥的：Vercel 通过 AWS STS 承担范围内的 IAM 角色，将数据发送到您的 S3 存储桶，因此您可以保留存储桶的所有权，仅向您配置的路径授予写入访问权限，而无需共享或轮换访问密钥。",
+        "通过 Vercel Marketplace 配置的 S3 存储桶也可以直接用作 Drain 目的地。",
+        "Drains 可以在写入对象之前对其进行 gzip，并支持 SSE-S3、SSE-KMS 和 DSSE-KMS 加密，包括客户管理的 KMS 密钥。",
+        "使用 vercel 68.0.0 或更高版本从 CLI 创建 S3 排放：",
+        "Terminal 1 vercel dances create --name app-logs-archive --type logs \\ 2 --url s3://my-bucket/drain-data --region us-east-1 \\ 3 --role-arn arn:aws:iam::123456789012:role/vercel-drains 创建通过 IAM 角色写入 S3 存储桶的日志排出。",
+        "专业团队和企业团队可以按照每 GB 0.50 美元的标准 Drains 费率将数据导出到 Amazon S3。 AI Gateway 跟踪每交付 1,000 条跟踪的成本也为 0.05 美元。",
+        "打开 Drains 设置以配置目标，或阅读 Amazon S3 Drains 文档以了解设置详细信息。"
+      ],
+      "highlights": [
+        "Vercel Drains 现在可以将其所有七种数据类型直接传送到 Amazon S3，无需额外的转发器。以前，只有审核日志支持 S3 作为目标。",
+        "Web Analytics 事件和 Speed Insights 数据点",
+        "该设置是无密钥的：Vercel 通过 AWS STS 承担范围内的 IAM 角色，将数据发送到您的 S3 存储桶，因此您可以保留存储桶的所有权，仅向您配置的路径"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+      "originalLang": "en",
+      "date": "2026-12-04",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3"
+      },
+      "raw": {
+        "title": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+        "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:30.565Z"
       }
     },
     {
@@ -4447,6 +4867,86 @@
       }
     },
     {
+      "id": "sig-3295ccc79c",
+      "title": "在 Vercel Observability 中监控 MCP 服务器",
+      "oneLiner": "您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划的公开测试版中使用。",
+      "summary": {
+        "oneSentence": "您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划的公开测试版中使用。",
+        "bullets": [
+          "您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划的公开测试版中使用。",
+          "以前，流向 MCP 路由（例如 /mcp）的流量仅以标准 HTTP 请求的形式出现，即使工具调用失败，响应也可能返回 HTTP 200。 Observability 项目中的新 MCP 选项卡可跟踪工具调用量、故障原因、P50/P75/P95 延迟和客户端使用情况，并提供从每个图表和表格行到匹配跟踪的链接。我们用它来监",
+          "MCP Observability 读取标准 OpenTelemetry MCP SERVER 跨度，无需 Vercel 特定属性。在 Vercel Functions 上，这适用于 mcp-handler 2.4.0 或更高版本。在instrumentation.ts中注册OpenTelemetry并在Setting",
+          "Instrumentation.ts 1 从 'mcp-handler/otel' 导入 { registerMcpOTel } ； 2 3 导出函数register() { 4 registerMcpOTel(); 5 } 您还可以从 Vercel CLI 过滤和查询 MCP 流量。 Vercel 自动从 Verce"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划的公开测试版中使用。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划的公开测试版中使用。",
+        "以前，流向 MCP 路由（例如 /mcp）的流量仅以标准 HTTP 请求的形式出现，即使工具调用失败，响应也可能返回 HTTP 200。 Observability 项目中的新 MCP 选项卡可跟踪工具调用量、故障原因、P50/P75/P95 延迟和客户端使用情况，并提供从每个图表和表格行到匹配跟踪的链接。我们用它来监控 Vercel MCP，它每天处理数百万个工具调用。",
+        "MCP Observability 读取标准 OpenTelemetry MCP SERVER 跨度，无需 Vercel 特定属性。在 Vercel Functions 上，这适用于 mcp-handler 2.4.0 或更高版本。在instrumentation.ts中注册OpenTelemetry并在Settings > Tracing中为您的MCP路由添加采样规则：",
+        "Instrumentation.ts 1 从 'mcp-handler/otel' 导入 { registerMcpOTel } ； 2 3 导出函数register() { 4 registerMcpOTel(); 5 } 您还可以从 Vercel CLI 过滤和查询 MCP 流量。 Vercel 自动从 Vercel 指标的 MCP 范围中派生 vercel.rpc.duration_ms 指标，并且您可以使用 vercel 跟踪搜索检查各个范围：",
+        "Terminal 1 # 按工具和错误类型划分的失败 MCP 工具调用 2 vercel 指标 vercel.rpc.duration_ms \\ 3 --aggregation count \\ 4 --query 'protocol:\"mcp\" AND method:\"tools/call\" AND errorType:*' \\ 5 --group-by target --group-by errorType \\ 6 --since 1h 7 8 # 检查单个失败的 MCP 工具跨度 9 vercel Traces search \\ 10 --kind server \\ 11 --query 'mcp.method.name:\"tools/call\" AND error.type:\"rate_limited\"' \\ 12 --since 1h MCP 跨度按标准 Vercel 跟踪跨度计费，没有单独的附加组件或 Observability Plus 要求，遵循计划的跟踪保留（Hobby 为 3 天，Pro 和 Enterprise 为 14 天）。",
+        "阅读 MCP 可观测性文档或打开项目仪表板中的 MCP 选项卡以开始使用。"
+      ],
+      "highlights": [
+        "您现在可以在 Vercel Observability 中监控模型上下文协议 (MCP) 服务器。此功能可在 Hobby、Pro 和 Enterprise 计划",
+        "以前，流向 MCP 路由（例如 /mcp）的流量仅以标准 HTTP 请求的形式出现，即使工具调用失败，响应也可能返回 HTTP 200。 Observabili",
+        "MCP Observability 读取标准 OpenTelemetry MCP SERVER 跨度，无需 Vercel 特定属性。在 Vercel Funct"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Monitor MCP servers in Vercel Observability",
+      "originalLang": "en",
+      "date": "2026-12-02",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Monitor MCP servers in Vercel Observability"
+      },
+      "raw": {
+        "title": "Monitor MCP servers in Vercel Observability",
+        "url": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:37.973Z"
+      }
+    },
+    {
       "id": "sig-9085d1bb13",
       "title": "Cyber​​Agent Legit 如何与 ElevenMusic 制作舞曲",
       "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
@@ -5537,6 +6037,168 @@
       }
     },
     {
+      "id": "sig-55efa4c980",
+      "title": "Ergo 1.0 现已在 AI Gateway 上推出 - Vercel",
+      "oneLiner": "Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+      "summary": {
+        "oneSentence": "Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+        "bullets": [
+          "Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+          "Ergo 1.0 是一种开放权重专家混合推理模型，总参数为 1.1T，每个令牌有 55B 活跃量，专为代理编码和长期运行的专业工作而构建，其中代理计划步骤、调用工具并验证自己的结果。它处理多步骤软件工程任务，例如实现设计文档中的功能，以及发票核对和支持分类等结构化文档工作流程。",
+          "模型总是在给出答案之前进行推理，并且您可以将推理工作量从低设置为最大。它有一个 1M 令牌上下文窗口，支持工具调用、结构化输出、提示缓存和文本输入。它通过 Amazon Bedrock 提供服务。",
+          "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'amazon/ergo-1.0' , 5prompt : '编写一个检查"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+        "Ergo 1.0 是一种开放权重专家混合推理模型，总参数为 1.1T，每个令牌有 55B 活跃量，专为代理编码和长期运行的专业工作而构建，其中代理计划步骤、调用工具并验证自己的结果。它处理多步骤软件工程任务，例如实现设计文档中的功能，以及发票核对和支持分类等结构化文档工作流程。",
+        "模型总是在给出答案之前进行推理，并且您可以将推理工作量从低设置为最大。它有一个 1M 令牌上下文窗口，支持工具调用、结构化输出、提示缓存和文本输入。它通过 Amazon Bedrock 提供服务。",
+        "AI SDK fx 聊天完成 AI SDK AI SDK fx fx 聊天完成 聊天完成 1 import {streamText } from 'ai' ; 2 3 const result = streamText ({ 4 model : 'amazon/ergo-1.0' , 5prompt : '编写一个检查字符串是否为回文的 Python 函数。' , 6 } ) ;复制代理查看模型详细信息 ↗ 要在 Claude Code、Codex、Cursor 等中使用它，请安装最新的 Vercel CLI 并运行安装程序：",
+        "npx vercel ai-gateway setup 然后在代理中选择 amazon/ergo-1.0。有关详细信息，请参阅编码代理指南。",
+        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本，以及配置重试、故障转移和性能优化，以实现高于提供商的正常运行时间。它包括内置的自定义报告、零数据保留支持、API 密钥预算、路由规则等。",
+        "AI Gateway 反映了提供商的定价，没有加价，并且不会就推理（包括自带密钥 (BYOK) 请求）收取平台费用。",
+        "您可以查看AI网关上所有可用的语言模型。"
+      ],
+      "highlights": [
+        "Amazon 的 Ergo 1.0 现已在 AI Gateway 上提供。",
+        "Ergo 1.0 是一种开放权重专家混合推理模型，总参数为 1.1T，每个令牌有 55B 活跃量，专为代理编码和长期运行的专业工作而构建，其中代理计划步骤、调用",
+        "模型总是在给出答案之前进行推理，并且您可以将推理工作量从低设置为最大。它有一个 1M 令牌上下文窗口，支持工具调用、结构化输出、提示缓存和文本输入。它通过 Am"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Ergo 1.0 now available on AI Gateway - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Ergo 1.0 now available on AI Gateway - Vercel"
+      },
+      "raw": {
+        "title": "Ergo 1.0 now available on AI Gateway",
+        "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:48.536Z"
+      }
+    },
+    {
+      "id": "sig-8f97d386bd",
+      "title": "Vercel Egress 防火墙已推出内测版",
+      "oneLiner": "Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在 Vercel 函数和沙箱中一致地执行这些策略。",
+      "summary": {
+        "oneSentence": "Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在 Vercel 函数和沙箱中一致地执行这些策略。",
+        "bullets": [
+          "Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在 Vercel 函数和沙箱中一致地执行这些策略。",
+          "控制出站流量：允许或阻止与特定域和 IP 地址的连接，以防止数据到达意外目的地。",
+          "集中安全策略：定义一次出口策略并将其应用于多个项目和工作负载，无需为每个应用程序配置网络基础设施。",
+          "获得可见性和可审核性：监控出站连接、调查阻塞的流量并跟踪策略更改。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在 Vercel 函数和沙箱中一致地执行这些策略。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在 Vercel 函数和沙箱中一致地执行这些策略。",
+        "控制出站流量：允许或阻止与特定域和 IP 地址的连接，以防止数据到达意外目的地。",
+        "集中安全策略：定义一次出口策略并将其应用于多个项目和工作负载，无需为每个应用程序配置网络基础设施。",
+        "获得可见性和可审核性：监控出站连接、调查阻塞的流量并跟踪策略更改。",
+        "出口防火墙还与安全计算集成，允许您有选择地通过专用网络路由出站流量。",
+        "加入候补名单以尽早访问，或在文档中了解更多信息。"
+      ],
+      "highlights": [
+        "Vercel Egress Firewall 现已推出内测版，让团队能够集中控制其应用程序和 AI 代理可以发送数据的位置。它允许团队定义可重用的安全策略，并在",
+        "控制出站流量：允许或阻止与特定域和 IP 地址的连接，以防止数据到达意外目的地。",
+        "集中安全策略：定义一次出口策略并将其应用于多个项目和工作负载，无需为每个应用程序配置网络基础设施。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Egress Firewall is available in private beta",
+      "originalLang": "en",
+      "date": "2026-12-01",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Egress Firewall is available in private beta"
+      },
+      "raw": {
+        "title": "Vercel Egress Firewall is available in private beta",
+        "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:27:55.937Z"
+      }
+    },
+    {
       "id": "sig-188223b233",
       "title": "为 Vercel Board 带来您自己的后端",
       "oneLiner": "Vercel Board SDK 和 vercel board 命令现在可以插入您带来的后端。您自己后端的看板与 Vercel API 中您团队的看板提供相同的 API。 Postgres 是第一个随 SDK 一起提供的后端。",
@@ -6297,6 +6959,170 @@
         "retranslatedAt": "2026-12-02T19:43:56.407Z"
       },
       "translateMethod": "google"
+    },
+    {
+      "id": "sig-d103f00c5a",
+      "title": "Vercel Connect 添加了托管 AWS 连接器",
+      "oneLiner": "Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、DynamoDB 和 Aurora 等 AWS 服务，而无需存储 AWS 访问密钥。",
+      "summary": {
+        "oneSentence": "Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、DynamoDB 和 Aurora 等 AWS 服务，而无需存储 AWS 访问密钥。",
+        "bullets": [
+          "Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、DynamoDB 和 Aurora 等 AWS 服务，而无需存储 AWS 访问密钥。",
+          "在运行时，应用程序和代理将其 OIDC 身份交换为临时 AWS STS 凭证，无需轮换密钥。凭证的范围仅限于 IAM 角色，每个连接器最多有 100 个角色，因此您可以为每个应用程序或代理设置权限。",
+          "AWS 连接器还可以接收事件。将 SNS 主题添加到连接器的允许列表中，Vercel Connect 会使用 SNS 确认一次订阅，然后在将每条消息转发到您的项目之前验证每条消息的签名。",
+          "将链接复制到标题开始从仪表板或 Vercel CLI 创建 AWS 连接器并将其附加到您的项目："
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、DynamoDB 和 Aurora 等 AWS 服务，而无需存储 AWS 访问密钥。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、DynamoDB 和 Aurora 等 AWS 服务，而无需存储 AWS 访问密钥。",
+        "在运行时，应用程序和代理将其 OIDC 身份交换为临时 AWS STS 凭证，无需轮换密钥。凭证的范围仅限于 IAM 角色，每个连接器最多有 100 个角色，因此您可以为每个应用程序或代理设置权限。",
+        "AWS 连接器还可以接收事件。将 SNS 主题添加到连接器的允许列表中，Vercel Connect 会使用 SNS 确认一次订阅，然后在将每条消息转发到您的项目之前验证每条消息的签名。",
+        "将链接复制到标题开始从仪表板或 Vercel CLI 创建 AWS 连接器并将其附加到您的项目：",
+        "1 vercel connect create aws --name my-aws 2 vercel connect Attach aws/my-aws --project my-app --environment production 将连接器的凭证提供程序传递给任何 AWS 客户端。此示例使用 Amazon Bedrock 和 Vercel AI SDK。",
+        "1 从 '@ai-sdk/amazon-bedrock' 导入 { createAmazonBedrock } ； 2 从 '@vercel/connect/aws' 导入 { connectAwsCredentialsProvider } ； 3 const bedrock = createAmazonBedrock({4region:'us-east-1',5credentialProvider:connectAwsCredentialsProvider('aws/my-aws'),6});在运行时从连接器获取短期 AWS 凭证",
+        "阅读 Vercel Connect 文档以设置您的第一个 AWS 连接器。"
+      ],
+      "highlights": [
+        "Vercel Connect 现在拥有托管 AWS 连接器。 Vercel 上的应用程序和代理可以使用短期凭证调用 Amazon Bedrock、S3、Dyna",
+        "在运行时，应用程序和代理将其 OIDC 身份交换为临时 AWS STS 凭证，无需轮换密钥。凭证的范围仅限于 IAM 角色，每个连接器最多有 100 个角色，因",
+        "AWS 连接器还可以接收事件。将 SNS 主题添加到连接器的允许列表中，Vercel Connect 会使用 SNS 确认一次订阅，然后在将每条消息转发到您的项"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Connect adds a managed AWS connector",
+      "originalLang": "en",
+      "date": "2026-11-30",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Connect adds a managed AWS connector"
+      },
+      "raw": {
+        "title": "Vercel Connect adds a managed AWS connector",
+        "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:28:06.414Z"
+      }
+    },
+    {
+      "id": "sig-9cca5721f0",
+      "title": "Vercel Sandbox 添加了会话生命周期 Webhook",
+      "oneLiner": "Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+      "summary": {
+        "oneSentence": "Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+        "bullets": [
+          "Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+          "在团队的 webhook 设置 中订阅 sandbox.session.started 、 sandbox.session.expiring 和 sandbox.session.stopped 。每个事件都包含沙箱和会话详细信息，因此您的后端可以识别受影响的会话。停止事件包括停止原因（请求、快照、超时、退出或错误）以及",
+          "Vercel 在会话超时前 1 分钟或 expiryNotificationLeadTime 配置的时间发送 sandbox.session.expiring 。每次延长会话时，您都会在新超时前 1 分钟收到新警告。",
+          "在经过验证的 Webhook 处理程序内，检查已停止的会话："
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+        "在团队的 webhook 设置 中订阅 sandbox.session.started 、 sandbox.session.expiring 和 sandbox.session.stopped 。每个事件都包含沙箱和会话详细信息，因此您的后端可以识别受影响的会话。停止事件包括停止原因（请求、快照、超时、退出或错误）以及会话的持续时间、活动 CPU 时间和网络传输。",
+        "Vercel 在会话超时前 1 分钟或 expiryNotificationLeadTime 配置的时间发送 sandbox.session.expiring 。每次延长会话时，您都会在新超时前 1 分钟收到新警告。",
+        "在经过验证的 Webhook 处理程序内，检查已停止的会话：",
+        "webhook.ts 1 if ( event . type === 'sandbox.session.stopped' ) { 2 const { id , stopReason , activeCpuDurationMs , networkTransfer } = 3 event .有效负载。会议 ; 4 控制台。 log({id,stopReason,activeCpuDurationMs,networkTransfer}); 5 } 一个事件可以多次传递，因此请在会话 ID 上键入处理程序，并在 sandbox.expiresAt 上键入过期事件。",
+        "代理可以通过 Vercel MCP 订阅相同的事件。创建沙箱的代理可以侦听 sandbox.session.expiring 并调用extend_session_timeout 以保持会话运行。",
+        "将链接复制到标题 通过沙箱生命周期事件和工作流 SDK 保持代理会话运行 工作流可以等待生命周期事件并在代理仍在工作时扩展其沙箱会话，而无需轮询。",
+        "agent-task.ts 1 导出 const sandboxEvents = DefineHook <SandboxSessionEvent> ( ) ; 2 3 导出异步函数 agentTask (taskId: string, sandboxName: string) { 4 '使用工作流' ; 5 const sandboxHook = sandboxEvents .创建（{令牌：沙箱名称}）； 6 for wait ( const { type } of sandboxHook ) { 7 if ( type === 'sandbox.session.expiring' && (await isAgentWorking ( taskId ) ) ) { 8 wait ExtendSession ( sandboxName , ms ( '10m' ) ) ; 9 } 10 if ( type === 'sandbox.session.stopped' ) break ; 11 } 12 } 将生命周期挂钩与 Vercel 工作流程结合使用",
+        "请参阅 Sandbox 生命周期 Webhooks 文档了解更多信息。"
+      ],
+      "highlights": [
+        "Vercel Sandbox 现在会在沙箱会话准备就绪、接近超时或停止时发送 Webhook。使用这些通知来更新应用程序状态，决定是否延长代理会话或触发清理。",
+        "在团队的 webhook 设置 中订阅 sandbox.session.started 、 sandbox.session.expiring 和 sandbox",
+        "Vercel 在会话超时前 1 分钟或 expiryNotificationLeadTime 配置的时间发送 sandbox.session.expiring "
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Sandbox adds session lifecycle webhooks",
+      "originalLang": "en",
+      "date": "2026-11-30",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Sandbox adds session lifecycle webhooks"
+      },
+      "raw": {
+        "title": "Vercel Sandbox adds session lifecycle webhooks",
+        "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "fetched": true,
+        "savedAt": "2026-12-08T09:28:18.219Z"
+      }
     },
     {
       "id": "sig-c14e84e29b",
@@ -10086,7 +10912,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-07T05:47:22.863Z"
+        "retranslatedAt": "2026-12-08T09:28:20.589Z"
       }
     },
     {
@@ -24417,7 +25243,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-07T05:47:24.002Z"
+        "retranslatedAt": "2026-12-08T09:28:21.754Z"
       }
     },
     {
@@ -25536,7 +26362,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-07T05:47:25.154Z"
+        "retranslatedAt": "2026-12-08T09:28:22.899Z"
       }
     },
     {
@@ -34607,142 +35433,6 @@
         "url": "https://openai.com/index/openai-cut-incident-investigation",
         "fetched": false,
         "savedAt": "2026-10-27T03:20:29.980Z"
-      }
-    },
-    {
-      "id": "sig-4fe4a52829",
-      "title": "[AINews] Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed",
-      "oneLiner": "We have Fable at home... or so we are being told by paid shills",
-      "summary": {
-        "oneSentence": "We have Fable at home... or so we are being told by paid shills",
-        "bullets": [
-          "We have Fable at home... or so we are being told by paid shills"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://latent.space/p/ainews-kimi-31/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "We have Fable at home... or so we are being told by paid shills"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "[AINews] Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed",
-      "originalLang": "en",
-      "date": "2026-10-24",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Latent Space",
-        "author": "swyx",
-        "url": "https://latent.space/p/ainews-kimi-31/",
-        "home": "https://www.latent.space/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "[AINews] Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed"
-      },
-      "raw": {
-        "title": "[AINews] Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed",
-        "url": "https://latent.space/p/ainews-kimi-31/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:08.161Z"
-      }
-    },
-    {
-      "id": "sig-3812b4d599",
-      "title": "battledrones v14: Compass Rose, a four player map",
-      "oneLiner": "Release: battledrones v14: Compass Rose, a four player map I added four player online mode to Battle",
-      "summary": {
-        "oneSentence": "Release: battledrones v14: Compass Rose, a four player map I added four player online mode to Battledrones - previous ma",
-        "bullets": [
-          "Release: battledrones v14: Compass Rose, a four player map I added four player online mode to Battledrones - previous maps were limited to two. Here's the initial prompt I used: Add a new map for a fo"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文：https://simonwillison.net/2026/Oct/24/battledrones/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Release: battledrones v14: Compass Rose, a four player map I added four player online mode to Battledrones - previous maps were limited to two. Here's the initial prompt I used: Add a new map for a four player battle - four way rotational symmetry, up to four AI players, works with the WebSocket non-audio based multiplayer mode so up to four human players can join (any spare slots use AI) Claude Opus 5.5 added a new map called \"Compass Rose\" and modified the WebSockets multiplayer network code to support up to four players for that map, joining via share links or QR codes. The new teams use robots themed in purple and green, joining the existing blue and red designs. You can preview those colors in the updated model browser . Here's a replay link to watch a four way AI battle with the \"Goliath Armada\" mutator turned on, where each side starts with four giant Goliath mech units. Tags: game-design , projects , claude"
-      ],
-      "highlights": [],
-      "translated": false,
-      "originalTitle": "battledrones v14: Compass Rose, a four player map",
-      "originalLang": "en",
-      "date": "2026-10-24",
-      "categoryIds": [
-        "llm",
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "community",
-        "name": "Simon Willison",
-        "author": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Oct/24/battledrones/",
-        "home": "https://simonwillison.net/",
-        "lang": "en",
-        "translated": false,
-        "translateMethod": null,
-        "originalTitle": "battledrones v14: Compass Rose, a four player map"
-      },
-      "raw": {
-        "title": "battledrones v14: Compass Rose, a four player map",
-        "url": "https://simonwillison.net/2026/Oct/24/battledrones/",
-        "fetched": false,
-        "savedAt": "2026-10-26T02:45:08.961Z"
       }
     }
   ]
