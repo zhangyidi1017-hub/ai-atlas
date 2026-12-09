@@ -1,16 +1,23 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T09:28:23.703Z",
+  "updatedAt": "2026-12-09T09:05:27.039Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 430,
+  "itemCount": 440,
   "brief": {
-    "date": "2026-12-08",
-    "generatedAt": "2026-12-08T09:28:23.702Z",
-    "totalCount": 430,
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-09T09:05:27.038Z",
+    "totalCount": 440,
     "todayCount": 1,
-    "headline": "今日 AI 信号 1 条 · 档案共 430 条",
+    "headline": "今日 AI 信号 1 条 · 档案共 440 条",
     "topUpdates": [
+      {
+        "id": "sig-c1e3b45641",
+        "title": "Figma PM 的人工智能工具包内部 | Figma 博客",
+        "stars": 4,
+        "oneLiner": "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+        "readMinutes": 5
+      },
       {
         "id": "sig-02e6ff28be",
         "title": "工作流 SDK 添加了持久的速率限制 - Vercel",
@@ -19,42 +26,35 @@
         "readMinutes": 5
       },
       {
-        "id": "sig-941421d0ed",
-        "title": "流程中的新增功能",
+        "id": "sig-e76b854499",
+        "title": "给予新毕业生代币以建设未来",
         "stars": 4,
-        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "oneLiner": "用人工智能构建未来的人们仍然在课堂上。",
         "readMinutes": 5
       },
       {
-        "id": "sig-7823658448",
-        "title": "音频效果简介",
+        "id": "sig-32a73805d6",
+        "title": "扩大对关键漏洞的协调响应",
         "stars": 4,
-        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "oneLiner": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
         "readMinutes": 5
       },
       {
-        "id": "sig-be75c40092",
-        "title": "多人协作智能体：无论你在哪里工作 · Cursor",
+        "id": "sig-6beea87121",
+        "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。",
         "stars": 4,
-        "oneLiner": "云端智能体现已默认支持多人协作与引导。在任意 Slack 或 Microsoft Teams 频道或讨论串中提及 @Build ，或在 GitHub PR 中提及 @cursor ，团队成员即可随时加入、补充上下文，或在智能体工作过程中对其",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-be4a6b22ba",
-        "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程",
-        "stars": 4,
-        "oneLiner": "Google 新推出的为期 5 天的 Kaggle 人工智能评估强化课程将于 2027 年 1 月 25 日至 29 日举行，报名现已开放。",
+        "oneLiner": "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
         "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-c1e3b45641",
         "sig-02e6ff28be",
-        "sig-941421d0ed",
-        "sig-7823658448",
-        "sig-be75c40092",
-        "sig-be4a6b22ba",
-        "sig-9360fd3d86"
+        "sig-e76b854499",
+        "sig-32a73805d6",
+        "sig-6beea87121",
+        "sig-2539737451"
       ],
       "newReleases": [
         "sig-be75c40092",
@@ -62,14 +62,14 @@
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-c1e3b45641",
         "sig-02e6ff28be",
-        "sig-941421d0ed",
-        "sig-7823658448",
-        "sig-be75c40092",
-        "sig-be4a6b22ba",
-        "sig-9360fd3d86",
-        "sig-819f28e69b",
-        "sig-6f26e13812"
+        "sig-e76b854499",
+        "sig-32a73805d6",
+        "sig-6beea87121",
+        "sig-2539737451",
+        "sig-669a4c7529",
+        "sig-00e8920eed"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -90,7 +90,7 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-08T09:28:23.703Z",
+    "generatedAt": "2026-12-09T09:05:27.039Z",
     "summary": "近 30 天共 290 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
@@ -105,6 +105,54 @@
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-32a73805d6",
+      "title": "扩大对关键漏洞的协调响应",
+      "oneLiner": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
+      "date": "2026-12-08",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-6beea87121",
+      "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。",
+      "oneLiner": "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+      "date": "2026-12-08",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-2539737451",
+      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。",
+      "oneLiner": "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容",
+      "date": "2026-12-08",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-00e8920eed",
+      "title": "Nano Banana 3 为您的图像带来精确的创意控制",
+      "oneLiner": "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+      "date": "2026-12-08",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google DeepMind",
+      "tags": [],
+      "stars": 4
+    },
     {
       "id": "sig-be75c40092",
       "title": "多人协作智能体：无论你在哪里工作 · Cursor",
@@ -346,57 +394,93 @@
       "source": "Google DeepMind",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-574d73863e",
-      "title": "OpenAI 和 AWS 在 re:Invent 上扩大合作伙伴关系",
-      "oneLiner": "今天，我们正在扩大与 AWS 的合作，帮助企业加强网络防御，并通过 Amazon Bedrock 上的网络模型、合格客户的积分以及联合工程支持将 AI 投入生产。在 Bedrock 上运行不到 6 个月的时间里，OpenAI 模型的增长速度",
-      "date": "2026-12-01",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-8aca65860e",
-      "title": "代理如何重塑软件工程",
-      "oneLiner": "Google 反重力负责人 Varun Mohan 分享了他如何使用反重力、他的团队如何在单个任务中协调多个前沿模型、软件开发的下一步发展方向等等。",
-      "date": "2026-11-30",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google AI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-35b6939132",
-      "title": "我们正在推出针对搜索服务历史记录的新模型培训控制。",
-      "oneLiner": "我们推出了一项新设置，让您可以更精细地控制数据。通过此更新，您可以保留搜索服务历史记录，并选择不再将搜索服务（包括 Google 搜索、地图和购物）中的活动用于训练生成式 AI 模型。这一新设置将在未来几个月内在全球推出。",
-      "date": "2026-11-30",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google AI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-42e75c4eea",
-      "title": "人们必须保持对未来的控制",
-      "oneLiner": "作者：Sam Altman、Greg Brockman 和 OpenAI",
-      "date": "2026-11-30",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-c1e3b45641",
+      "title": "Figma PM 的人工智能工具包内部 | Figma 博客",
+      "oneLiner": "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+      "summary": {
+        "oneSentence": "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+        "bullets": [
+          "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+          "对话 Claire Vo 主持人，《我如何人工智能》播客 Ezra Mechaber 产品经理，Figma 人工智能如何帮助产品经理满足工作要求的一切？对于 Ezra Mechaber 来说，这要从日常需求开始，例如在 Slack 中跟踪未完成的决策。在播客“How I AI”中，Ezra 向主持人 Claire Vo",
+          "您认为产品经理用人工智能解决的最重要的问题是什么？",
+          "成为产品经理的问题在于你要做太多的工作。哪些是你做得不好或根本没有做的？这就是我开始的地方。例如，我经常忘记在发布前的正确时间加入我们令人难以置信的支持团队。人工智能可以帮助我记忆吗？我也不擅长做会议记录，但我们有转录工具。我怎样才能在这些方面做得足够好，以免妨碍其他人？许多技能都源于这些日常需求。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Figma 官网发布：Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+        "对话 Claire Vo 主持人，《我如何人工智能》播客 Ezra Mechaber 产品经理，Figma 人工智能如何帮助产品经理满足工作要求的一切？对于 Ezra Mechaber 来说，这要从日常需求开始，例如在 Slack 中跟踪未完成的决策。在播客“How I AI”中，Ezra 向主持人 Claire Vo 介绍了他团队的产品经理操作系统 (PM OS)，这是一个包含 31 项技能的共享 AI 工具包，由 Ezra 帮助为 Figma 的 PM 构建。在这段对话摘录中，Ezra 解释了 Figma 的产品经理如何使用该工具包，并分享了他在人工智能辅助测试和写作方面的实验。",
+        "您认为产品经理用人工智能解决的最重要的问题是什么？",
+        "成为产品经理的问题在于你要做太多的工作。哪些是你做得不好或根本没有做的？这就是我开始的地方。例如，我经常忘记在发布前的正确时间加入我们令人难以置信的支持团队。人工智能可以帮助我记忆吗？我也不擅长做会议记录，但我们有转录工具。我怎样才能在这些方面做得足够好，以免妨碍其他人？许多技能都源于这些日常需求。",
+        "我喜欢这个想法，即你从需要更一致地完成的任务开始。我谈了很多关于人工智能如何帮助提高水平的话题；帮助我们在基线上做得更好一点。您构建了 PM OS 来帮助解决这个问题。您每天如何依赖它？",
+        "PM OS 最初是一个非常简单的存储库或文件集合。这是一个共享的人工智能工具包。我们首先向它提供如何行为的指示：“你是总理的幕僚长。你了解他们的工作。” Figma 的每个 PM 都可以下载相同的基本设置，并拥有一个用于自己工作的私人工作空间。",
+        "您是如何让 Figma 的其他 PM 参与构建和使用 PM OS 的？",
+        "我们有一个非常小的 Slack 频道，只有我们几个人在进行黑客活动。我们经历了寒武纪爆发式的一千种技能，然后开始削减一些东西。然后我们与 Figma 的每位 PM 进行了一次异地活动，让每个人都安装它、使用它、破解它，提出什么是好的、什么是坏的，然后进行烘烤。一些技能就是由此产生的。有些被削减或削减。随着模型变得越来越好，我一直在尝试去掉不再有用的东西。我们还有一个公共 Slack 频道，工程经理开始使用它，并询问我们是否可以帮助他们思考如何进行工程知识工作。我们的数据科学家有一个本质上是这个的分支。",
+        "您能否向我们介绍一下您在 PM OS 中最喜欢的一些技能，也许是团队没有想到的或者您认为特别有用的技能？",
+        "在对话开始时，它会读取一些有关 PM 是谁以及他们与谁一起工作的信息。我们有几种不同的组织结构图工具，但它们都没有以有用的方式缝合在一起。因此，其中一项技能就是：谁在这个团队中工作？谁拥有 x？它在编写文档时使用它。如果您需要审查文档，您不需要记得说：“我的工程经理是阿明。”它只是添加所有相关人员。"
+      ],
+      "highlights": [
+        "Figma 产品经理 Ezra Mechaber 分享了他如何使用人工智能来跟上日常工作，以及他的实验如何成为其他产品经理的共享工具包。",
+        "对话 Claire Vo 主持人，《我如何人工智能》播客 Ezra Mechaber 产品经理，Figma 人工智能如何帮助产品经理满足工作要求的一切？对于 E",
+        "您认为产品经理用人工智能解决的最重要的问题是什么？"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Inside a Figma PM’s AI Toolkit | Figma Blog",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "vertical-ui"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Figma",
+        "author": "Figma",
+        "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+        "home": "https://www.figma.com/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Inside a Figma PM’s AI Toolkit | Figma Blog"
+      },
+      "raw": {
+        "title": "Inside a Figma PM’s AI toolkit",
+        "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:19.941Z"
+      }
+    },
     {
       "id": "sig-02e6ff28be",
       "title": "工作流 SDK 添加了持久的速率限制 - Vercel",
@@ -479,6 +563,763 @@
         "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
         "fetched": true,
         "savedAt": "2026-12-08T09:26:48.398Z"
+      }
+    },
+    {
+      "id": "sig-e76b854499",
+      "title": "给予新毕业生代币以建设未来",
+      "oneLiner": "用人工智能构建未来的人们仍然在课堂上。",
+      "summary": {
+        "oneSentence": "用人工智能构建未来的人们仍然在课堂上。",
+        "bullets": [
+          "用人工智能构建未来的人们仍然在课堂上。",
+          "新闻头条告诉他们对未来持悲观态度，因为就业市场正在快速变化，人工智能正在使各种工作实现自动化。但我对每位应届毕业生产生持久影响的机会从未如此乐观。",
+          "人工智能是历史上最具变革性的技术之一，他们将成为第一批在触手可及的代理的全部力量开始职业生涯的人。我们这些在法学硕士之前的世界长大的人倾向于通过我们已经知道的世界的视角来看待变化，但最令人兴奋的事情是我们还没有想象到的新产品、体验和工作。",
+          "因此，Vercel 与 New Work Foundation 合作，帮助应届毕业生塑造他们想要生活和工作的世界。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：用人工智能构建未来的人们仍然在课堂上。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "用人工智能构建未来的人们仍然在课堂上。",
+        "新闻头条告诉他们对未来持悲观态度，因为就业市场正在快速变化，人工智能正在使各种工作实现自动化。但我对每位应届毕业生产生持久影响的机会从未如此乐观。",
+        "人工智能是历史上最具变革性的技术之一，他们将成为第一批在触手可及的代理的全部力量开始职业生涯的人。我们这些在法学硕士之前的世界长大的人倾向于通过我们已经知道的世界的视角来看待变化，但最令人兴奋的事情是我们还没有想象到的新产品、体验和工作。",
+        "因此，Vercel 与 New Work Foundation 合作，帮助应届毕业生塑造他们想要生活和工作的世界。",
+        "我们将向该基金会为应届毕业生提供的免费平台 DearCC 的成员捐赠 20 万美元的 AI Gateway 代币、10 万美元的 v0 积分以及一份现金礼物。参与者将获得来自 Google、Anthropic 和 OpenAI 的模型积分。",
+        "将链接复制到标题 我们通过运输塑造未来 我十岁时就开始使用 Windows 95 PC 构建网络，但没有人告诉我什么是可能的。我通过运输发现了界限，然后通过运输打破了它们。这仍然是创造未来的最佳方式，也是我运营 Vercel 的方式。",
+        "我们不会将实习生视为临时客人。我们 2026 年冬季团队中的每个人都已投入生产。其中一项将 CDN 功能推向大众，数百个团队在发布后立即采用了它。另一个在四个月内提出了 250 多个拉取请求，并构建了我们的一些最知名客户现在使用的计费工具。第三名学生领导了 AI Gateway 内部的迁移，没有对客户工作负载造成任何干扰。",
+        "当你向有才华、有求知欲的学生提供真正的问题和好的工具时，他们会以你意想不到的方式解决问题，让你大吃一惊。",
+        "复制链接到标题 新经济的新基础 Clara Shih 和 Nick Mehta 创立了 New Work Foundation，以帮助大学毕业生在快速变化的就业市场中找到第一份工作。 DearCC 为每位成员提供了一份求职游戏计划、招聘数据以及各自领域的导师。",
+        "现在，借助代币积分，会员可以将真正的想法和产品投入生产、创办自己的企业，并与未来的雇主分享他们的工作，所有这一切都通过一个 Vercel 账户进行。"
+      ],
+      "highlights": [
+        "用人工智能构建未来的人们仍然在课堂上。",
+        "新闻头条告诉他们对未来持悲观态度，因为就业市场正在快速变化，人工智能正在使各种工作实现自动化。但我对每位应届毕业生产生持久影响的机会从未如此乐观。",
+        "人工智能是历史上最具变革性的技术之一，他们将成为第一批在触手可及的代理的全部力量开始职业生涯的人。我们这些在法学硕士之前的世界长大的人倾向于通过我们已经知道的世"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Giving new grads tokens to build the future",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Giving new grads tokens to build the future"
+      },
+      "raw": {
+        "title": "Giving new grads tokens to build the future",
+        "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:26.991Z"
+      }
+    },
+    {
+      "id": "sig-32a73805d6",
+      "title": "扩大对关键漏洞的协调响应",
+      "oneLiner": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
+      "summary": {
+        "oneSentence": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
+        "bullets": [
+          "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责保护客户的人员面临的压力也随之增加。",
+          "我们希望 Codex 对接收漏洞报告的工程师和提交漏洞报告的研究人员一样有用。",
+          "当报告到达时，网络安全领域一些最耗时的工作就开始了。广泛使用的软件中的一个缺陷可能会影响许多不同的产品，甚至这些产品的构建或配置方式上的微小差异也可能会改变谁面临风险以及如何保护他们。",
+          "我们正在继续协调对互联网大部分依赖的软件中一些最严重漏洞的响应。我们将安全研究人员、软件开发人员和安全提供商聚集在一起，分享调查结果并在公开披露之前准备修复措施。我们一起使用 Codex 和前沿模型来跟踪产品中的漏洞，确定客户暴露的位置，并在补丁准备好之前测试保护他们的方法。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/vulnerability-response-with-ai"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责保护客户的人员面临的压力也随之增加。",
+        "我们希望 Codex 对接收漏洞报告的工程师和提交漏洞报告的研究人员一样有用。",
+        "当报告到达时，网络安全领域一些最耗时的工作就开始了。广泛使用的软件中的一个缺陷可能会影响许多不同的产品，甚至这些产品的构建或配置方式上的微小差异也可能会改变谁面临风险以及如何保护他们。",
+        "我们正在继续协调对互联网大部分依赖的软件中一些最严重漏洞的响应。我们将安全研究人员、软件开发人员和安全提供商聚集在一起，分享调查结果并在公开披露之前准备修复措施。我们一起使用 Codex 和前沿模型来跟踪产品中的漏洞，确定客户暴露的位置，并在补丁准备好之前测试保护他们的方法。",
+        "最近，Searchlight Cyber​​ 研究团队的 Adam Kues（在新窗口中打开）使用 Codex 和 OpenAI 的 Daybreak 模型发现了 Windows 上 .NET 中的一个严重漏洞。当 Searchlight Cyber​​ 与我们分享其发现时，我们开始共同努力了解该漏洞的影响范围以及我们可以采取哪些措施来保护客户。",
+        "该漏洞被称为 NemesIIS，涉及 Microsoft Exchange Server 和 SharePoint Server 共享的软件中的一系列逻辑缺陷。由于这两种产品使用该软件的方式不同，因此确认其中一种产品易受攻击，我们对另一种产品面临的风险知之甚少。",
+        "这就是人工智能可以承担安全调查中一些最劳动密集型工作的地方。研究人员经常需要安装和配置同一软件的多个版本，比较它们的行为并验证哪些版本和配置受到影响。",
+        "我们使用 Codex 分析了这两种产品的二进制文件，并在我们拥有的系统的受控研究环境中独立验证了我们的发现。",
+        "在我们测试的 Exchange 服务器上，攻击者无需登录即可运行代码（未经身份验证的远程代码执行，或 RCE）。在我们测试的 SharePoint 服务器上，这样做需要具有添加或编辑网站内容权限的帐户。",
+        "对于负责这两个系统的安全团队来说，这种区别可能会改变他们优先考虑的服务器以及保护它们的方式。"
+      ],
+      "highlights": [
+        "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工",
+        "我们希望 Codex 对接收漏洞报告的工程师和提交漏洞报告的研究人员一样有用。",
+        "当报告到达时，网络安全领域一些最耗时的工作就开始了。广泛使用的软件中的一个缺陷可能会影响许多不同的产品，甚至这些产品的构建或配置方式上的微小差异也可能会改变谁面"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Scaling a coordinated response to critical vulnerabilities"
+      },
+      "raw": {
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:33.389Z"
+      }
+    },
+    {
+      "id": "sig-6beea87121",
+      "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。",
+      "oneLiner": "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+      "summary": {
+        "oneSentence": "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+        "bullets": [
+          "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+          "Nano Banana 3 旨在为人们提供更高的精确度和控制力，因此您可以编辑和优化图像，直到它们看起来恰到好处。它还在指令遵循、字符一致性和现实世界知识方面带来了重大改进，以及对透明背景的支持 - 使您比以往更容易在搜索中获得所需的准确图像。",
+          "首先，只需要求搜索创建图像即可。您还可以点击搜索框（或 AI 模式）中的加号 (+) 菜单来上传图像并进行编辑，或在 Google Lens 中选择“创建”选项。",
+          "从模拟房间刷新到可视化一个棘手的概念，搜索可以帮助您将想法变为现实。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+        "Nano Banana 3 旨在为人们提供更高的精确度和控制力，因此您可以编辑和优化图像，直到它们看起来恰到好处。它还在指令遵循、字符一致性和现实世界知识方面带来了重大改进，以及对透明背景的支持 - 使您比以往更容易在搜索中获得所需的准确图像。",
+        "首先，只需要求搜索创建图像即可。您还可以点击搜索框（或 AI 模式）中的加号 (+) 菜单来上传图像并进行编辑，或在 Google Lens 中选择“创建”选项。",
+        "从模拟房间刷新到可视化一个棘手的概念，搜索可以帮助您将想法变为现实。",
+        "年满 18 岁的登录用户可以使用所有支持的 AI 模式位置和语言在搜索中创建和编辑图像。"
+      ],
+      "highlights": [
+        "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+        "Nano Banana 3 旨在为人们提供更高的精确度和控制力，因此您可以编辑和优化图像，直到它们看起来恰到好处。它还在指令遵循、字符一致性和现实世界知识方面带",
+        "首先，只需要求搜索创建图像即可。您还可以点击搜索框（或 AI 模式）中的加号 (+) 菜单来上传图像并进行编辑，或在 Google Lens 中选择“创建”选项"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+      },
+      "raw": {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:36.311Z"
+      }
+    },
+    {
+      "id": "sig-2539737451",
+      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。",
+      "oneLiner": "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容",
+      "summary": {
+        "oneSentence": "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容",
+        "bullets": [
+          "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容和见解。",
+          "例如，您可以说：“按月显示 2026 年收入以及哪些年龄段的转化效果最好。”然后问为什么：“为什么我们的全渠道转化率在网络周期间下降了？购物者去了哪里？” Ask Advisor 会诊断变化，而不仅仅是报告变化，您可以不断询问后续人员以了解更多信息。",
+          "如果您展望明年，只需问：“我如何创建受众？”或“我有多少数据流？”。",
+          "Ask Advisor 已在 Google Analytics 中推出测试版，适用于英语媒体资源。在帮助中心查找更多提示提示。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gemini 功能构建的代理式对话体验，它是年终审查合作伙伴，有助于发现清晰的学习内容和见解。",
+        "例如，您可以说：“按月显示 2026 年收入以及哪些年龄段的转化效果最好。”然后问为什么：“为什么我们的全渠道转化率在网络周期间下降了？购物者去了哪里？” Ask Advisor 会诊断变化，而不仅仅是报告变化，您可以不断询问后续人员以了解更多信息。",
+        "如果您展望明年，只需问：“我如何创建受众？”或“我有多少数据流？”。",
+        "Ask Advisor 已在 Google Analytics 中推出测试版，适用于英语媒体资源。在帮助中心查找更多提示提示。"
+      ],
+      "highlights": [
+        "在锁定 2027 年计划之前，请了解 2026 年哪些措施实际有效以及原因。 Google Analytics 中的 Ask Advisor 是一种利用 Gem",
+        "例如，您可以说：“按月显示 2026 年收入以及哪些年龄段的转化效果最好。”然后问为什么：“为什么我们的全渠道转化率在网络周期间下降了？购物者去了哪里？” As",
+        "如果您展望明年，只需问：“我如何创建受众？”或“我有多少数据流？”。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+      },
+      "raw": {
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:39.386Z"
+      }
+    },
+    {
+      "id": "sig-669a4c7529",
+      "title": "Vercel 工具栏现在支持自定义命令",
+      "oneLiner": "您现在可以将自定义命令添加到 Vercel 工具栏。",
+      "summary": {
+        "oneSentence": "您现在可以将自定义命令添加到 Vercel 工具栏。",
+        "bullets": [
+          "您现在可以将自定义命令添加到 Vercel 工具栏。",
+          "自定义命令是您在代码中定义并从工具栏菜单运行的链接和操作。它们适用于您的团队特定的任务，例如从页面跳转到其 CMS 条目或自动填写表单。",
+          "命令仅对您团队的成员可见。网站访问者和外部协作者看不到它们。",
+          "Components/toolbar-commands.tsx 1 从 '@vercel/toolbar/react' 导入 { useCommand } ； 2 3 useCommand ( { 4 label : ` 在 ${ isDevelopment ? 'product' : 'localhost' } ` "
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：您现在可以将自定义命令添加到 Vercel 工具栏。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "您现在可以将自定义命令添加到 Vercel 工具栏。",
+        "自定义命令是您在代码中定义并从工具栏菜单运行的链接和操作。它们适用于您的团队特定的任务，例如从页面跳转到其 CMS 条目或自动填写表单。",
+        "命令仅对您团队的成员可见。网站访问者和外部协作者看不到它们。",
+        "Components/toolbar-commands.tsx 1 从 '@vercel/toolbar/react' 导入 { useCommand } ； 2 3 useCommand ( { 4 label : ` 在 ${ isDevelopment ? 'product' : 'localhost' } ` 中打开， 5 onSelect : ( ) => { 6 const currentUrl = new URL ( window . location . href ) ; 7 const targetOrigin = isDevelopment ? productionOrigin : localhostOrigin ; 8 window . open ( ` ${ targetOrigin } ${ currentUrl . pathname } ${ currentUrl . 搜索 } ${ currentUrl . hash } ` , '_blank' , 'noopener' ) ; 9 } , 10 可见: isTeamMember , 11 } ) ;在本地主机或生产中打开当前页面的命令",
+        "添加 @vercel/toolbar 包并使用 @vercel/toolbar/react 中的 useCommand 钩子定义命令，或者使用 React 外部 @vercel/toolbar/commands 中的 createCommand。",
+        "有关更多信息，请参阅自定义命令文档。"
+      ],
+      "highlights": [
+        "您现在可以将自定义命令添加到 Vercel 工具栏。",
+        "自定义命令是您在代码中定义并从工具栏菜单运行的链接和操作。它们适用于您的团队特定的任务，例如从页面跳转到其 CMS 条目或自动填写表单。",
+        "命令仅对您团队的成员可见。网站访问者和外部协作者看不到它们。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Toolbar now supports custom commands",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Toolbar now supports custom commands"
+      },
+      "raw": {
+        "title": "Vercel Toolbar now supports custom commands",
+        "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:44.306Z"
+      }
+    },
+    {
+      "id": "sig-00e8920eed",
+      "title": "Nano Banana 3 为您的图像带来精确的创意控制",
+      "oneLiner": "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+      "summary": {
+        "oneSentence": "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+        "bullets": [
+          "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+          "谷歌 DeepMind 产品副经理",
+          "您的浏览器不支持音频元素。",
+          "我们推出 Nano Banana 3，这是我们最新的图像模型，旨在让您精确控制视觉创作。它可以让您隔离对象、将图像分割为可编辑图层并进行详细编辑，而不会干扰场景的其余部分。从今天开始，您可以在 Gemini 应用程序、Google AI Studio 以及 Adob​​e 和 Figma 等创意工具中尝试 Nano B"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google DeepMind 官网发布：Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的角色以及可以持续多次的编辑。",
+        "谷歌 DeepMind 产品副经理",
+        "您的浏览器不支持音频元素。",
+        "我们推出 Nano Banana 3，这是我们最新的图像模型，旨在让您精确控制视觉创作。它可以让您隔离对象、将图像分割为可编辑图层并进行详细编辑，而不会干扰场景的其余部分。从今天开始，您可以在 Gemini 应用程序、Google AI Studio 以及 Adob​​e 和 Figma 等创意工具中尝试 Nano Banana 3。",
+        "我们推出 Nano Banana 3，这是我们最新的图像模型，旨在让您在创建和编辑图片时进行精确控制。它可以理解场景中的各个对象，让您可以将视觉效果分成不同的图层，以便通过简单的点击来调整颜色、交换文本和删除背景。您可以逐步进行更改，同时保持图像之间的字符、光照和布局一致。今天您会发现它已在 Google 工具、Adobe 和 Figma 上推出。",
+        "今天我们要介绍 Nano Banana 3——我们迄今为止最好的图像模型，旨在让人们更精确地控制自己的创作。它直接解决了去年用户的反馈，引入了更精细的控制、透明的背景、可靠的字符一致性和高质量的多轮编辑。",
+        "Nano Banana 3 可让您逐步调整、构建和完善您的作品。在不破坏布局的情况下交换海报标题，在自动调整照明时移动产品，使用精确的十六进制代码重新着色资产，或在透明背景上导出干净的徽标。",
+        "以下是 Nano Banana 3 API 中提供的所有新功能，具体功能因产品而异。",
+        "Nano Banana 3 可以更好地理解图像中的内容。它可以识别单个对象、主题和细节，并可以将它们分成不同的部分。这意味着您可以一次更改一件，而不是每次想要不同的东西时都重新开始。",
+        "将任何图像拆分为图层：将平面图像提示为单独的图层：背景、对象和文​​本。 Nano Banana 3 填充了每块后面隐藏的内容，因此您可以在一层上工作而不会干扰其他层。"
+      ],
+      "highlights": [
+        "Nano Banana 3 是我们迄今为止最好、最精确的图像模型。挑选图像中的任何对象并对其进行编辑，同时场景的其余部分保持不变。它还带来了透明的背景、更一致的",
+        "谷歌 DeepMind 产品副经理",
+        "您的浏览器不支持音频元素。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Nano Banana 3 brings precise creative control to your images",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google DeepMind",
+        "author": "DeepMind",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "home": "https://deepmind.google/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Nano Banana 3 brings precise creative control to your images"
+      },
+      "raw": {
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:49.391Z"
+      }
+    },
+    {
+      "id": "sig-248b3a495e",
+      "title": "什么是 SDK？含义、示例以及 SDK 与 API 指南",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 了解更多 获取 API 密钥 在此页面上",
+          "从头开始构建语音功能是一项耗费大量资源的工作。工程师需要从头开始编写重复代码、处理网络重试并管理手动身份验证工作流程。虽然这是可行的，但效率不高，精益团队可能会发现它完全不可行。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/what-is-an-sdk"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 获取 API 密钥 博客资源 什么是 SDK？更快开发的实用指南 作者：Jack Limebear 发布于 2026 年 12 月 8 日 最后更新于 2026 年 12 月 9 日 听 听这篇文章",
+        "0:00 1.0x 了解更多 获取 API 密钥 在此页面上",
+        "从头开始构建语音功能是一项耗费大量资源的工作。工程师需要从头开始编写重复代码、处理网络重试并管理手动身份验证工作流程。虽然这是可行的，但效率不高，精益团队可能会发现它完全不可行。",
+        "软件开发套件 (SDK) 通过将低级请求包装到预构建的特定于语言的库中，可以更轻松地将语音功能构建到工作流程中。 ElevenAPI 等工具使开发人员可以轻松访问可用于生产的语音功能，而无需从头开始构建音频基础设施。",
+        "本指南解释了 SDK 是什么、它如何工作以及它对 AI 应用程序的核心性能优势。您还将探索 Python、JavaScript、Swift 和其他环境中的 SDK 用例和语音 AI 实现示例。",
+        "软件开发套件是工具、库、文档和代码示例的捆绑集合，开发人员可以使用它们在现有平台上构建自定义解决方案。工程团队不是自己编写每一行代码，而是安装 SDK 作为现成的工具包，并提前几步开始构建过程。",
+        "开发人员使用 SDK 来优化核心构建任务并向其软件添加功能：",
+        "ElevenLabs 维护着适用于 Python、JavaScript 和 TypeScript、Go、Java 和其他几种语言的官方 SDK，以及适用于 React、React Native、Kotlin 和 Swift 的客户端 SDK。",
+        "SDK 和 API 密切相关，但也存在一些明显的差异。虽然应用程序编程接口定义了不同服务之间的通信协议，但 SDK 提供了围绕这些 API 构建的完整的特定于语言的工具包。工程团队通常选择 API 来实现应用程序之间的轻量级直接调用。 SDK 更适合生产 AI 应用程序，因为它们在本机代码库内执行自动化、连接处理和数据格式化工作。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 了解更多 获取 API 密钥 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "What Is An SDK? Meaning, Examples, And SDK Vs API Guide",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "What Is An SDK? Meaning, Examples, And SDK Vs API Guide"
+      },
+      "raw": {
+        "title": "What is an SDK? A practical guide to faster development",
+        "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:04:57.718Z"
+      }
+    },
+    {
+      "id": "sig-76aebb5ab1",
+      "title": "Knowmad 研究所将音频引入开放科学研究",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "对于许多人来说，免费的研究论文仍然遥不可及。阅读它需要一个屏幕或一页、长时间的注意力集中以及流利的出版语言。",
+          "德国智囊团 Knowmad Institut 正在通过影响计划使用 ElevenLabs 制作其《人权与科学多学科研究杂志》论文的完整音频版本，包括英语、西班牙语和德语。这些版本被称为逐字音频论文，使更多读者更容易参与免费的、已发表的研究。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册 博客影响 Knowmad Institut 将音频引入开放科学研究 作者：Kyla M. Persky 发布于 2026 年 12 月 8 日 收听 收听本文",
+        "对于许多人来说，免费的研究论文仍然遥不可及。阅读它需要一个屏幕或一页、长时间的注意力集中以及流利的出版语言。",
+        "德国智囊团 Knowmad Institut 正在通过影响计划使用 ElevenLabs 制作其《人权与科学多学科研究杂志》论文的完整音频版本，包括英语、西班牙语和德语。这些版本被称为逐字音频论文，使更多读者更容易参与免费的、已发表的研究。",
+        "长期以来，学术出版的最大障碍之一就是付费墙。开放获取消除了这一困难，但其他困难仍然存在。对于患有阅读障碍或视力障碍的人、用第二语言阅读的人以及唯一的空闲时间就是通勤的人来说，书面论文仍然很难使用。",
+        "Knowmad Institut 专注于使知识可用和实际可及之间的空间。音频是一条清晰的道路，但学术写作却很难发声。长句子、引文、技术术语、不熟悉的名称、缩写和多于一种语言的段落可能会使整篇论文的合成语音令人厌倦或混乱。",
+        "测试是系统是否能够以足够的清晰度和一致性维持学术材料以适应可重复的编辑过程。 Knowmad Institut 联合创始人兼首席执行官 Martin Díaz 表示：“ElevenLabs 使我们能够实现这一目标。”",
+        "每份逐字录音纸都是使用 ElevenLabs Text to Speech 从经过批准的书面版本制作的。在源语言中，音频遵循已发表的论文。如果存在经过批准的翻译，则音频将遵循该语言版本。每份有声纸在发布前都会根据其书面文本进行审查。",
+        "“逐字记录”意味着忠实于批准的文本。翻译改变了语言，但并不授权团队总结、简化或重写论点。有声纸也是如此。已发表的论文仍然是权威的学术来源，而音频则为同一研究提供了另一种可用的形式。",
+        "每个成品版本都通过该期刊的 Diamond 开放获取模型分发，并存放在 Zenodo 和 Internet Archive 这两个开放研究存储库中。 “松散的 MP3 很容易创建，也很容易失去周围的背景，”Díaz 说。将每个版本与其论文链接起来（如此处和下面的视频所示）可以防止其作为没有上下文的文件在网上传播。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "对于许多人来说，免费的研究论文仍然遥不可及。阅读它需要一个屏幕或一页、长时间的注意力集中以及流利的出版语言。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Knowmad Institut Brings Audio To Open Science Research",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Knowmad Institut Brings Audio To Open Science Research"
+      },
+      "raw": {
+        "title": "Knowmad Institut brings audio to open science research",
+        "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:05:06.205Z"
+      }
+    },
+    {
+      "id": "sig-82fcfc71c6",
+      "title": "Ryanair 在 10 分钟内从脚本到配音",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "按乘客数量计算，瑞安航空是欧洲最大的航空公司集团，每年载客量超过 2 亿人次。其内部创意团队负责撰写、指导和制作航空公司的广告活动和帮助中心视频。它使用 ElevenCreative 中的文本转语音功能生成画外音，然后将其与动画或品牌化身配对。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/ryanair"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 客户案例 Ryanair 利用 ElevenCreative 在 10 分钟内从脚本变为画外音 作者：Joel Ostdiek 发布于 2026 年 12 月 8 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "按乘客数量计算，瑞安航空是欧洲最大的航空公司集团，每年载客量超过 2 亿人次。其内部创意团队负责撰写、指导和制作航空公司的广告活动和帮助中心视频。它使用 ElevenCreative 中的文本转语音功能生成画外音，然后将其与动画或品牌化身配对。",
+        "“我们现在可以轻松地制作完成 90% 的作品，”瑞安航空视频创意主管理查德·沃尔什 (Richard Walsh) 说道。 “要么它本身就能推销这个想法，要么它成为起点，我们花最后 10% 的时间让它准确地到达它需要的地方。”",
+        "Walsh 选择 ElevenLabs 是因为它的音质，他说这是专业和业余工作之间最大的区别。",
+        "在传统的广告制作中，画外音是最后添加的部分之一。剧本经过多轮审查，然后是选角、安排和录制。沃尔什表示，在选择配音艺术家之前，剧本可能已经是第 25 个版本了。在那之前，每个人都只会阅读广告来评判它。",
+        "在《ElevenCreative》中，沃尔什从画外音开始。他编写剧本，在大约 10 分钟内使用文本转语音为其配音，并添加音乐。第一遍决定了整个作品的时间。",
+        "沃尔什说：“你立刻就能感觉到节奏，感觉到这首曲子应该听起来和感觉是什么样的。” “你将线条放置在需要的位置，然后你就可以准确地知道需要拍摄、生成或制作动画的内容，以及每个部分的长度。”",
+        "从那里，他可以在一两个小时内制作出带有画外音的粗略动画剪辑。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Ryanair Goes From Script To Voiceover In 10 Minutes",
+      "originalLang": "en",
+      "date": "2026-12-08",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/ryanair",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Ryanair Goes From Script To Voiceover In 10 Minutes"
+      },
+      "raw": {
+        "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+        "url": "https://elevenlabs.io/blog/ryanair",
+        "fetched": true,
+        "savedAt": "2026-12-09T09:05:14.316Z"
       }
     },
     {
@@ -737,7 +1578,7 @@
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "fetched": true,
         "savedAt": "2026-12-07T05:46:24.844Z",
-        "retranslatedAt": "2026-12-08T09:28:19.609Z"
+        "retranslatedAt": "2026-12-09T09:05:15.583Z"
       }
     },
     {
@@ -914,19 +1755,22 @@
     },
     {
       "id": "sig-124006eff2",
-      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
-      "oneLiner": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay ",
+      "title": "将 Vercel Sandbox 桌面流式传输到您的浏览器或聊天客户端",
+      "oneLiner": "现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
       "summary": {
-        "oneSentence": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source too",
+        "oneSentence": "现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
         "bullets": [
-          "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a brows"
+          "现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
+          "桌面上显示的任何内容都会实时流式传输，例如浏览器、Blender、游戏或终端。您可以从计算机控制远程桌面，观看代理使用屏幕中继 CLI 控制远程桌面，或者在沙箱中与代理一起工作。",
+          "将链接复制到标题 将 Sandbox 桌面流式传输到浏览器 安装 Sandbox CLI 4.12.0 或更高版本并使用 sandbox 登录名进行登录。然后从预构建的屏幕中继图像创建一个沙箱：",
+          "▲ 沙盒创建 --name 桌面 --timeout 30m -p 8080 --image vercel-labs/screen-relay/sandbox-desktop:latest ✅ 创建沙盒桌面。 │ 团队：acme │ 区域：iad1 │ 项目：vercel-sandbox-default-project"
         ],
         "audience": "AI 产品学习者",
-        "readMinutes": 3,
+        "readMinutes": 4,
         "keywords": []
       },
       "insight": {
-        "mainInsight": "待 AI 分析（请配置 DEEPSEEK_API_KEY）",
+        "mainInsight": "Vercel AI 官网发布：现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
         "whyNow": "",
         "problem": "",
         "trend": "",
@@ -934,38 +1778,38 @@
         "outlook": ""
       },
       "learning": {
-        "whyImportant": "",
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
         "productDesign": "",
         "relevance": "",
         "actionItems": [
-          "阅读原文：https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client"
+          "阅读原文（英文）：https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client"
         ]
       },
       "tags": [],
       "importance": {
-        "stars": 3,
-        "reason": "待评分",
-        "readMinutes": 3
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
       },
       "affectedProductIds": [],
       "content": [
-        "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs.",
-        "Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox.",
-        "Copy link to heading Stream a Sandbox desktop to your browser Install the Sandbox CLI 4.12.0 or later and sign in with sandbox login . Then create a sandbox from the prebuilt screen-relay image:",
-        "▲ sandbox create --name desktop --timeout 30m -p 8080 --image vercel-labs/screen-relay/sandbox-desktop:latest ✅ Sandbox desktop created. │ team: acme │ region: iad1 │ project: vercel-sandbox-default-project │ ports: │ • 8080 -> https://sb-a1b2c3d4e5f6.vercel.run ╰ connect with: sandbox ssh desktop Start the sandbox's desktop. The command prints a viewer link with an access token:",
-        "▲ sandbox exec desktop -- screen-relay up -d --public $(sandbox domain desktop 8080) Started default Viewer https://sb-a1b2c3d4e5f6.vercel.run/#token=your_token Display :0 Resolution 1280x720 at 60 fps Logs /vercel/.local/state/screen-relay/default TLS proxy Forward https://sb-a1b2c3d4e5f6.vercel.run to http://127.0.0.1:8080 Stop it: screen-relay down The image includes screen-relay and a desktop, so it starts in seconds. Open the full viewer link in Chrome, Edge, or Safari to control the desktop with your own mouse and keyboard. Anyone with the link can view and control the desktop, so keep it private.",
-        "Vercel Labs rebuilds the latest tag daily from a Vercel Managed Image . For a reproducible environment, pin a version tag or image digest.",
-        "To open an application on the Sandbox desktop, start it with screen-relay run :",
-        "▲ sandbox exec desktop -- screen-relay run -- xfce4-terminal Started xfce4-terminal PID 1222 Display :0 Logs /vercel/.local/state/screen-relay/default/apps.log Read app output: screen-relay logs apps Only one viewer or agent controls input at a time, and the viewer starts with control. To hand the desktop to an agent that can run terminal commands, select Release control in the viewer, then ask the agent to use screen-relay in your sandbox. Select Take control to take it back.",
-        "You can also start the desktop from your own code with the Sandbox SDK for TypeScript or Python, or from any sandbox image by installing screen-relay with npm . Python users can run the same screen-relay CLI through the PyPI launcher with uvx screen-relay , which runs the matching npm CLI version and still needs Node.js 22 or later.",
-        "Copy link to heading Stream a Sandbox desktop to your chat client Vercel MCP can open a live Sandbox desktop inside your chat client, rendered as an MCP App .",
-        "To stream a Sandbox desktop to your chat client:",
-        "Connect your chat client to Vercel MCP and grant it access to the Vercel team the desktop should run in.",
-        "Ask your agent to open a Sandbox desktop. It calls the open_sandbox_desktop tool, and the desktop opens in your chat.",
-        "You can use the desktop with your own mouse and keyboard while the agent takes screenshots, clicks, types, and runs commands on the same screen, with no handoff."
+        "现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
+        "桌面上显示的任何内容都会实时流式传输，例如浏览器、Blender、游戏或终端。您可以从计算机控制远程桌面，观看代理使用屏幕中继 CLI 控制远程桌面，或者在沙箱中与代理一起工作。",
+        "将链接复制到标题 将 Sandbox 桌面流式传输到浏览器 安装 Sandbox CLI 4.12.0 或更高版本并使用 sandbox 登录名进行登录。然后从预构建的屏幕中继图像创建一个沙箱：",
+        "▲ 沙盒创建 --name 桌面 --timeout 30m -p 8080 --image vercel-labs/screen-relay/sandbox-desktop:latest ✅ 创建沙盒桌面。 │ 团队：acme │ 区域：iad1 │ 项目：vercel-sandbox-default-project │ 端口： │ • 8080 -> https://sb-a1b2c3d4e5f6.vercel.run ╰ 连接方式：沙箱 ssh 桌面 启动沙箱的桌面。该命令打印带有访问令牌的查看器链接：",
+        "▲ sandbox exec 桌面 -- screen-relay up -d --public $(沙箱域桌面 8080) 启动默认查看器 https://sb-a1b2c3d4e5f6.vercel.run/#token=your_token 显示 :0 分辨率 1280x720 at 60 fps 日志 /vercel/.local/state/screen-relay/default TLS 代理 转发https://sb-a1b2c3d4e5f6.vercel.run 到 http://127.0.0.1:8080 停止它： screen-relay down 该映像包括 screen-relay 和桌面，因此它会在几秒钟内启动。在 Chrome、Edge 或 Safari 中打开完整查看器链接，即可使用自己的鼠标和键盘控制桌面。知道该链接的任何人都可以查看和控制桌面，因此请保持其私密性。",
+        "Vercel Labs 每天从 Vercel 托管映像重建最新标签。对于可重现的环境，请固定版本标签或图像摘要。",
+        "要在 Sandbox 桌面上打开应用程序，请使用 screen-relay run 启动它：",
+        "▲ sandbox exec 桌面 -- screen-relay run -- xfce4-terminal 已启动 xfce4-terminal PID 1222 Display :0 Logs /vercel/.local/state/screen-relay/default/apps.log 读取应用程序输出：screen-relay 记录应用程序 一次只有一个查看器或代理控制输入，查看器以控制启动。要将桌面交给可以运行终端命令的代理，请在查看器中选择释放控制，然后要求代理在沙箱中使用屏幕中继。选择“取得控制权”以收回控制权。",
+        "您还可以使用适用于 TypeScript 或 Python 的 Sandbox SDK 从您自己的代码启动桌面，或者通过使用 npm 安装 screen-relay 从任何沙箱映像启动桌面。 Python 用户可以通过 PyPI 启动器使用 uvx screen-relay 运行相同的 screen-relay CLI，它运行匹配的 npm CLI 版本，并且仍然需要 Node.js 22 或更高版本。",
+        "将链接复制到标题 将沙盒桌面流式传输到您的聊天客户端 Vercel MCP 可以在您的聊天客户端内打开实时沙盒桌面，呈现为 MCP 应用程序。"
       ],
-      "highlights": [],
-      "translated": false,
+      "highlights": [
+        "现在，您可以使用 Vercel Labs 的开源工具 screen-relay 将 Vercel Sandbox 的桌面流式传输到浏览器或聊天客户端。",
+        "桌面上显示的任何内容都会实时流式传输，例如浏览器、Blender、游戏或终端。您可以从计算机控制远程桌面，观看代理使用屏幕中继 CLI 控制远程桌面，或者在沙箱",
+        "将链接复制到标题 将 Sandbox 桌面流式传输到浏览器 安装 Sandbox CLI 4.12.0 或更高版本并使用 sandbox 登录名进行登录。然后从"
+      ],
+      "translated": true,
       "originalTitle": "Stream a Vercel Sandbox desktop to your browser or chat client",
       "originalLang": "en",
       "date": "2026-12-07",
@@ -981,16 +1825,18 @@
         "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
         "home": "https://vercel.com/blog",
         "lang": "en",
-        "translated": false,
-        "translateMethod": null,
+        "translated": true,
+        "translateMethod": "google",
         "originalTitle": "Stream a Vercel Sandbox desktop to your browser or chat client"
       },
       "raw": {
         "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
         "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
         "fetched": true,
-        "savedAt": "2026-12-08T09:27:19.343Z"
-      }
+        "savedAt": "2026-12-08T09:27:19.343Z",
+        "retranslatedAt": "2026-12-09T09:05:22.628Z"
+      },
+      "translateMethod": "google"
     },
     {
       "id": "sig-819f28e69b",
@@ -10912,7 +11758,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-08T09:28:20.589Z"
+        "retranslatedAt": "2026-12-09T09:05:23.701Z"
       }
     },
     {
@@ -25243,7 +26089,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-08T09:28:21.754Z"
+        "retranslatedAt": "2026-12-09T09:05:25.046Z"
       }
     },
     {
@@ -26362,7 +27208,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-08T09:28:22.899Z"
+        "retranslatedAt": "2026-12-09T09:05:26.236Z"
       }
     },
     {
