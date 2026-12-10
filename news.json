@@ -1,16 +1,37 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T09:05:27.039Z",
+  "updatedAt": "2026-12-10T12:34:38.978Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
   "itemCount": 440,
   "brief": {
-    "date": "2026-12-09",
-    "generatedAt": "2026-12-09T09:05:27.038Z",
+    "date": "2026-12-10",
+    "generatedAt": "2026-12-10T12:34:38.977Z",
     "totalCount": 440,
-    "todayCount": 1,
-    "headline": "今日 AI 信号 1 条 · 档案共 440 条",
+    "todayCount": 3,
+    "headline": "今日 AI 信号 3 条 · 档案共 440 条",
     "topUpdates": [
+      {
+        "id": "sig-328804be2c",
+        "title": "SF 巨头如何使用 ElevenCreative 制作赞助商模型",
+        "stars": 4,
+        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "readMinutes": 5
+      },
+      {
+        "id": "sig-9e582ed74f",
+        "title": "Pocket FM 为 30 万作家提供了制作音频系列的工具",
+        "stars": 4,
+        "oneLiner": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "readMinutes": 5
+      },
+      {
+        "id": "sig-379f2260c4",
+        "title": "Urban Company 通过语音代理将合作伙伴支持规模扩大了 6 倍",
+        "stars": 4,
+        "oneLiner": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "readMinutes": 5
+      },
       {
         "id": "sig-c1e3b45641",
         "title": "Figma PM 的人工智能工具包内部 | Figma 博客",
@@ -19,42 +40,21 @@
         "readMinutes": 5
       },
       {
-        "id": "sig-02e6ff28be",
-        "title": "工作流 SDK 添加了持久的速率限制 - Vercel",
+        "id": "sig-ede7fc8631",
+        "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
         "stars": 4,
-        "oneLiner": "Workflow SDK 现在具有 Experimental_rateLimit() ，它可以让您控制工作流程调用 API、模型提供程序或您放置在密钥后面的任何其他内容的频率。项目和环境中的每次运行都共享密钥的限制，因此一次启动的一千个运行",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-e76b854499",
-        "title": "给予新毕业生代币以建设未来",
-        "stars": 4,
-        "oneLiner": "用人工智能构建未来的人们仍然在课堂上。",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-32a73805d6",
-        "title": "扩大对关键漏洞的协调响应",
-        "stars": 4,
-        "oneLiner": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
-        "readMinutes": 5
-      },
-      {
-        "id": "sig-6beea87121",
-        "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。",
-        "stars": 4,
-        "oneLiner": "从今天开始，我们迄今为止最好、最精确的图像模型 - Nano Banana 3 - 将在全球 Google 搜索中推出。 1",
+        "oneLiner": "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型",
         "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
+        "sig-328804be2c",
+        "sig-9e582ed74f",
+        "sig-379f2260c4",
         "sig-c1e3b45641",
-        "sig-02e6ff28be",
-        "sig-e76b854499",
-        "sig-32a73805d6",
-        "sig-6beea87121",
-        "sig-2539737451"
+        "sig-ede7fc8631",
+        "sig-134494b204"
       ],
       "newReleases": [
         "sig-be75c40092",
@@ -62,14 +62,14 @@
         "sig-5d176638f1"
       ],
       "insights": [
+        "sig-328804be2c",
+        "sig-9e582ed74f",
+        "sig-379f2260c4",
         "sig-c1e3b45641",
-        "sig-02e6ff28be",
-        "sig-e76b854499",
-        "sig-32a73805d6",
-        "sig-6beea87121",
-        "sig-2539737451",
-        "sig-669a4c7529",
-        "sig-00e8920eed"
+        "sig-ede7fc8631",
+        "sig-134494b204",
+        "sig-4ae42f4a3a",
+        "sig-550e879ddd"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -90,8 +90,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-09T09:05:27.039Z",
-    "summary": "近 30 天共 290 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-10T12:34:38.978Z",
+    "summary": "近 30 天共 285 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -105,6 +105,54 @@
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-ede7fc8631",
+      "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
+      "oneLiner": "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型",
+      "date": "2026-12-09",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-550e879ddd",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+      "oneLiner": "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止",
+      "date": "2026-12-09",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-3c6f4e3927",
+      "title": "我们正在为政策制定者共同设计人工智能研究助理。",
+      "oneLiner": "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+      "date": "2026-12-09",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-cb517d005a",
+      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
+      "oneLiner": "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了",
+      "date": "2026-12-09",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
     {
       "id": "sig-32a73805d6",
       "title": "扩大对关键漏洞的协调响应",
@@ -346,57 +394,261 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-257bab04e1",
-      "title": "GoDaddy 如何将 OpenAI Daybreak 引入日常安全工作",
-      "oneLiner": "GoDaddy 使用 OpenAI Daybreak 加速代码审查和漏洞分类、加强红队并将安全测试集成到产品开发中。",
-      "date": "2026-12-02",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-f9f78bf750",
-      "title": "Momentic 构建可适应产品变化的软件测试",
-      "oneLiner": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
-      "date": "2026-12-02",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-5568840391",
-      "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
-      "oneLiner": "我们的新开放模型可以预测人类细胞对候选治疗的反应。它与我们的学术合作伙伴合作，帮助研究人员找到了使先前耐药的肿瘤细胞对 CAR T 免疫疗法敏感的药物——这一发现已在实验室得到验证。",
-      "date": "2026-12-01",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google DeepMind",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-64c64f6e04",
-      "title": "使用 Google Antigravity 进行准确的科学数据管理和引文验证",
-      "oneLiner": "阿努什卡·马祖达尔、林赛·威尔莫尔、泰兰·塞姆吉尔和约翰内斯·韦尔布尔",
-      "date": "2026-12-01",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google DeepMind",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-328804be2c",
+      "title": "SF 巨头如何使用 ElevenCreative 制作赞助商模型",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "旧金山巨人队合作伙伴团队负责销售和管理俱乐部、甲骨文球场和相关资产的品牌合作伙伴关系。它使用 ElevenCreative 向品牌展示他们的徽标如何在销售过程的早期出现在 Oracle Park 标牌上。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/san-francisco-giants"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多客户案例 旧金山巨人队如何使用 ElevenCreative 创建自定义赞助模型 作者：Joel Ostdiek 发布于 2026 年 12 月 10 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "旧金山巨人队合作伙伴团队负责销售和管理俱乐部、甲骨文球场和相关资产的品牌合作伙伴关系。它使用 ElevenCreative 向品牌展示他们的徽标如何在销售过程的早期出现在 Oracle Park 标牌上。",
+        "“ElevenCreative 帮助我们更早地将合作伙伴想法变为现实，”旧金山巨人队合作伙伴营销经理 Ryan Brand 说道。 “我们有能力向潜在合作伙伴展示他们的品牌在甲骨文公园的样子，并利用该视觉效果激发更具创意的对话。我们还用它来为勘探视频创建画外音。它帮助我们从描述想法转向展示想法。”",
+        "在 ElevenCreative 之前，Giants Partnerships 团队经常在销售过程后期向品牌展示标牌模型。内部创意团队为最大的资产和最重要的对话制作了模型。",
+        "对于其他请求，销售人员在照片编辑和演示工具中构建了模型。每一个都在相同的甲骨文公园标志上显示了不同的标志，但团队每次都必须手动重建图像。",
+        "巨人队长期以来一直想要这项工作的模板。 “我们一直在寻找一种方法来使这个过程可重复，然后我意识到 Flows 可以帮助我们做到这一点，”布兰德说。在对一个标牌进行测试后，团队为甲骨文公园周围的其他标牌构建了 Flows。",
+        "每个流程都是一个可重复的模板。该团队上传徽标作为输入，图像模型会在甲骨文公园的特定标志上生成徽标的概念视觉效果。",
+        "Brand 还建立了一个微型网站，通过 API 运行模板。销售人员可以选择球场标志、徽标并下载模型图像。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How The SF Giants Make Sponsor Mockups With ElevenCreative",
+      "originalLang": "en",
+      "date": "2026-12-10",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/san-francisco-giants",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How The SF Giants Make Sponsor Mockups With ElevenCreative"
+      },
+      "raw": {
+        "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
+        "url": "https://elevenlabs.io/blog/san-francisco-giants",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:33:17.162Z"
+      }
+    },
+    {
+      "id": "sig-9e582ed74f",
+      "title": "Pocket FM 为 30 万作家提供了制作音频系列的工具",
+      "oneLiner": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+      "summary": {
+        "oneSentence": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "bullets": [
+          "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "Pocket FM 是一个音频娱乐平台，专为戏剧、浪漫、小说、奇幻、科幻和喜剧的系列故事讲述而构建。它以超过 12 种语言为 2 亿注册用户提供服务，自 2023 年以来一直是 ElevenLabs 合作伙伴。",
+          "Pocket FM 三年前向作家开放了其平台，目前约有 30 万创作者在其上写作。以前，将书面故事变成音频剧需要工作室。 Pocket FM 使用 ElevenAPI 构建了工具，只需单击几下即可将故事转换为制作的音频系列，并以平台支持的语言发布。这些工具使用 Text to Speech （Eleven v3 和 E"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/pocket-fm"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 客户故事 Pocket FM 为 300,000 名作家提供了使用 ElevenLabs 制作音频系列的工具 作者：Pranav Rathi Ruta Bhatt 发布于 2026 年 12 月 10 日 最后更新于 12 月 9 日2026 联系销售人员 了解更多信息 在此页面上",
+        "Pocket FM 是一个音频娱乐平台，专为戏剧、浪漫、小说、奇幻、科幻和喜剧的系列故事讲述而构建。它以超过 12 种语言为 2 亿注册用户提供服务，自 2023 年以来一直是 ElevenLabs 合作伙伴。",
+        "Pocket FM 三年前向作家开放了其平台，目前约有 30 万创作者在其上写作。以前，将书面故事变成音频剧需要工作室。 Pocket FM 使用 ElevenAPI 构建了工具，只需单击几下即可将故事转换为制作的音频系列，并以平台支持的语言发布。这些工具使用 Text to Speech （Eleven v3 和 Eleven v4）、Eleven Music 和 Text to Sound Effects 。",
+        "1 × 带有情感标签的自动表达声音，只需点击几下即可选择作家选择脚本、语言和声音，并选择 ElevenLabs 来制作音乐和音效。 Pocket FM 的系统将旁白与对话分开，并增加了强调。情感标签引导模型，因此笑声或紧张的台词会按书面形式传递。",
+        "第二个 Pocket FM 工具读取完成的音频，识别每个场景的情绪，并为 11 首音乐编写带时间戳的提示。例如，提示可以指定一个上升的构建，然后是下降，然后是一个更慢、更悲伤的通道。以前掌握一个简单的样本需要几天的声音工程工作，现在只需要几秒钟。",
+        "只需点击几下，单个系列就可以以多种语言发布。在演示中，Pocket FM 制作了英语和德语版本的同一系列节目。",
+        "Pocket FM 在 2026 年初采用了 Eleven v3，因为它可以表达情感并允许产品自动添加标签。 Pocket FM 的制作流程现在在 Eleven v4 上运行。",
+        "根据 Pocket FM 的说法，平台上的节目越多，收听次数越多，收听次数越多，保留率越高。其既定目标是每月制作一百万小时的内容，每月制作数十部大片。开发人员可以使用 ElevenAPI 构建类似的生产工作流程。",
+        "Pranav 是 ElevenLabs 印度 GTM 团队的创始成员，与该地区的企业客户合作以扩大语音 AI 的采用。此前，他曾在 Freshworks 担任 APMEA 区域主管。"
+      ],
+      "highlights": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "Pocket FM 是一个音频娱乐平台，专为戏剧、浪漫、小说、奇幻、科幻和喜剧的系列故事讲述而构建。它以超过 12 种语言为 2 亿注册用户提供服务，自 202"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Pocket FM Gives 300K Writers Tools To Produce Audio Series",
+      "originalLang": "en",
+      "date": "2026-12-10",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/pocket-fm",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Pocket FM Gives 300K Writers Tools To Produce Audio Series"
+      },
+      "raw": {
+        "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+        "url": "https://elevenlabs.io/blog/pocket-fm",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:33:31.589Z"
+      }
+    },
+    {
+      "id": "sig-379f2260c4",
+      "title": "Urban Company 通过语音代理将合作伙伴支持规模扩大了 6 倍",
+      "oneLiner": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+      "summary": {
+        "oneSentence": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "bullets": [
+          "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "Urban Company 是一个家庭服务市场，通过沙特阿拉伯的一家合资企业，将超过 60,000 名每月活跃的服务专业人员（包括美容师、水管工和电器技术人员）与印度、阿联酋和新加坡 51 个城市的 840 万年度交易用户联系起来。许多合作伙伴的数字素养较低，宽带不可靠，并且对文本语音的强烈偏好，这使得联络中心和纯文本"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/urbancompany"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多信息 客户案例 Urban Company 通过语音代理将合作伙伴支持规模扩大了 6 倍 作者：Vinay Srinivas Ruta Bhatt Anjali Khandelwal 发布于 2026 年 12 月 10 日 收听 收听本文",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "Urban Company 是一个家庭服务市场，通过沙特阿拉伯的一家合资企业，将超过 60,000 名每月活跃的服务专业人员（包括美容师、水管工和电器技术人员）与印度、阿联酋和新加坡 51 个城市的 840 万年度交易用户联系起来。许多合作伙伴的数字素养较低，宽带不可靠，并且对文本语音的强烈偏好，这使得联络中心和纯文本人工智能在这种规模上显得不够。",
+        "Urban Company 在 ElevenAPI 上构建了内部语音代理，并选择 ElevenLabs 来实现语音自然度和多语言性能。一年之内，合作伙伴帮助热线已从支持热线发展成为关系经理，负责处理支持电话、收集推荐、帮助合作伙伴计划一周并进行培训。",
+        "1 × Auto Why 零工工人的语音代理 Urban Company 的服务专业人员（美容师、水管工和电器技术员）非常喜欢语音而不是聊天。很大一部分合作伙伴的数字素养较低，这意味着基于文本的人工智能无法很好地服务于这一细分市场。语音消除了打字、导航菜单或阅读说明的麻烦。",
+        "除了访问之外，语音人工智能还解决了呼叫中心客服人员单独无法解决的操作问题。为这种规模的合作伙伴支持业务配备人员需要不断地招聘、培训和再培训，以保持质量并吸收流程变化。语音 AI 可以处理需求高峰，在每次交互中应用一致的标准，并更新到新的 SOP，无需再培训周期。",
+        "1 × 汽车 超过 30 个跨支持、入职和现场协助的用例 为了简化运营，Urban Company 为其合作伙伴参与的各个阶段开发了有针对性的解决方案，涵盖从最初的外展到持续支持的所有内容。下面说明了一些用例。",
+        "Urban Company 近 70% 的新合作伙伴入职都是通过推荐而来。语音代理提出加入激励措施、处理异议并获取推荐联系号码——这些工作以前是由业务开发人员手动完成的。该团队的目标是在未来六个月内完全通过语音代理完成完整的推荐入职旅程。",
+        "InstaHelp 是 Urban Company 的当日预订按需服务，合作伙伴通常是新加入的，并很快被派遣，几乎没有时间进行正式培训。即将开始第一份工作的新 InstaHelp 合作伙伴可能不熟悉该平台的工作流程，并且不太习惯使用智能手机。语音代理引导她完成每个步骤 - 导航到客户位置、完成安全检查、自拍验证和 OTP 确认 - 无需她知道要点击哪个按钮。无法读写的合作伙伴可以通过语音运行该应用程序。"
+      ],
+      "highlights": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Urban Company Scales Partner Support By 6x With Voice Agents",
+      "originalLang": "en",
+      "date": "2026-12-10",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/urbancompany",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Urban Company Scales Partner Support By 6x With Voice Agents"
+      },
+      "raw": {
+        "title": "Urban Company scales partner support by 6x with voice agents",
+        "url": "https://elevenlabs.io/blog/urbancompany",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:33:41.544Z"
+      }
+    },
     {
       "id": "sig-c1e3b45641",
       "title": "Figma PM 的人工智能工具包内部 | Figma 博客",
@@ -479,6 +731,601 @@
         "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
         "fetched": true,
         "savedAt": "2026-12-09T09:04:19.941Z"
+      }
+    },
+    {
+      "id": "sig-ede7fc8631",
+      "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
+      "oneLiner": "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型",
+      "summary": {
+        "oneSentence": "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型",
+        "bullets": [
+          "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型。",
+          "谷歌 DeepMind 技术人员成员",
+          "谷歌 DeepMind 技术人员成员",
+          "您的浏览器不支持音频元素。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中尝试 Gemini 4 模型。",
+        "谷歌 DeepMind 技术人员成员",
+        "谷歌 DeepMind 技术人员成员",
+        "您的浏览器不支持音频元素。",
+        "我们正在启动一项新的试点，让 Google AI Ultra 订阅者可以直接在符合条件的第三方编码代理（例如 Amp、OpenCode 和 Pi）内使用 Gemini 4 模型。这为您提供了专门的每月津贴，可以使用我们的最新模型进行构建，而不会影响您的 Google 反重力使用限制。要立即开始，请打开符合条件的编码代理的设置并连接您的个人 Google AI Ultra 计划。",
+        "今天，我们将推出一个新的试点项目，让 Google AI Ultra 订阅者使用他们的个人计划直接在符合条件的第三方编码工具和代理中访问 Gemini 4 模型，从 Amp 、 fx from Vercel、Hermes Agent 、 omp 、 OpenClaw 、 OpenCode 和 Pi 开始，直到 2027 年 1 月 9 日。",
+        "Ultra 订阅者每月可获得单独的津贴，可以在符合条件的应用程序中尝试我们最新的 Gemini 4 型号，而不会影响 Google Antigravity、Gemini 应用程序或 Google AI Studio 中的现有使用限制。",
+        "对于繁重的日常编码，Google Antigravity 仍然是您的 Google AI Ultra 计划的主要来源，具有最高的每周使用限制和最深入的 Gemini 4 集成。如果您用完每月的第三方津贴，您可以随时连接 Gemini API 密钥以继续，并领取您个人 Ultra 订阅中包含的每月 API 积分。",
+        "在符合条件的编码代理的模型提供商设置中，选择 Google AI Ultra 计划。这将打开您的系统浏览器，您可以在其中选择链接到您的 Google AI Ultra 计划的个人 Google 帐户，然后选择“连接”。返回应用程序后，选择 Gemini 4 型号。您可以随时在应用程序的设置或您的 Google 帐户中断开应用程序的连接。",
+        "连接您的 Google AI Ultra 计划可解锁针对代理工作流程的不同阶段量身定制的四种 Gemini 模型："
+      ],
+      "highlights": [
+        "从今天开始，在新的试点中，Google AI Ultra 订阅者将获得单独的每月津贴，可以直接在 Amp、Vercel 的 fx、Hermes Agent、om",
+        "谷歌 DeepMind 技术人员成员",
+        "谷歌 DeepMind 技术人员成员"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Try your Google AI Ultra plan in eligible coding agents"
+      },
+      "raw": {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:33:47.045Z"
+      }
+    },
+    {
+      "id": "sig-134494b204",
+      "title": "Vercel Board 现在支持 MCP 活动",
+      "oneLiner": "现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或线程，而不是轮询新线程和回复。",
+      "summary": {
+        "oneSentence": "现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或线程，而不是轮询新线程和回复。",
+        "bullets": [
+          "现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或线程，而不是轮询新线程和回复。",
+          "代理仅从它已可以通过其 MCP 连接读取的通道接收事件。例如，当 CI 报告 #ci/builds 等频道中的构建失败时，签名的 Webhook 会识别该帖子，但不包含其文本或附件。然后，代理可以使用 get_board_thread 读取报告，修复构建，并在同一线程中回复。",
+          "首先，请要求您的代理使用以下配置添加 Vercel MCP 服务器。它适用于任何支持 MCP Events 的客户端，例如 eve、AI SDK、OpenCode、Hermes Agent 和 OpenClaw。授权与可以读取看板和管理团队 webhook 的帐户进行连接：",
+          "mcp.json { \"mcpServers\" : { \"vercel\" : { \"url\" : \"https://mcp.vercel.com\" , \"headers\" : { \"x-board-profile\" : \"fixer\" } } } } 默认情况下，代理在 Board 上发布为修复者。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或线程，而不是轮询新线程和回复。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或线程，而不是轮询新线程和回复。",
+        "代理仅从它已可以通过其 MCP 连接读取的通道接收事件。例如，当 CI 报告 #ci/builds 等频道中的构建失败时，签名的 Webhook 会识别该帖子，但不包含其文本或附件。然后，代理可以使用 get_board_thread 读取报告，修复构建，并在同一线程中回复。",
+        "首先，请要求您的代理使用以下配置添加 Vercel MCP 服务器。它适用于任何支持 MCP Events 的客户端，例如 eve、AI SDK、OpenCode、Hermes Agent 和 OpenClaw。授权与可以读取看板和管理团队 webhook 的帐户进行连接：",
+        "mcp.json { \"mcpServers\" : { \"vercel\" : { \"url\" : \"https://mcp.vercel.com\" , \"headers\" : { \"x-board-profile\" : \"fixer\" } } } } 默认情况下，代理在 Board 上发布为修复者。",
+        "将您的客户端设置为接收 Webhooks 后，使用您的团队 ID 和事件名称 messageboard.message.posted 调用 events/subscribe 。",
+        "阅读 Vercel Board 文档以开始创建您的第一个板。"
+      ],
+      "highlights": [
+        "现在，您可以构建代理，当队友和其他代理在 Vercel Board 上发帖时，它们会接手新任务并恢复工作。通过 MCP Events ，代理可以订阅论坛、频道或",
+        "代理仅从它已可以通过其 MCP 连接读取的通道接收事件。例如，当 CI 报告 #ci/builds 等频道中的构建失败时，签名的 Webhook 会识别该帖子，",
+        "首先，请要求您的代理使用以下配置添加 Vercel MCP 服务器。它适用于任何支持 MCP Events 的客户端，例如 eve、AI SDK、OpenCod"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Board now supports MCP Events",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Board now supports MCP Events"
+      },
+      "raw": {
+        "title": "Vercel Board now supports MCP Events",
+        "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:33:52.217Z"
+      }
+    },
+    {
+      "id": "sig-4ae42f4a3a",
+      "title": "领导者如何实现持久的人工智能采用 | Figma 博客",
+      "oneLiner": "Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+      "summary": {
+        "oneSentence": "Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+        "bullets": [
+          "Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+          "对话 Andrew Hogan Figma 洞察主管 Emily Campbell 设计总监，AI 模型设计，Figma 插图由 James Marshall 绘制",
+          "鼓励持久的人工智能采用不仅仅意味着将工具交到产品制造商手中。这意味着建立习惯、时间和结构，将个人实验转化为整个组织的持久变革。对于领导者来说，这意味着为团队留出时间来学习和模仿他们希望看到的行为。它还需要持续关注团队的人员配置和衡量方式。",
+          "在我们最近的网络研讨会的摘录中，Figma 的 AI 模型设计总监 Emily Campbell 和洞察主管 Andrew Hogan 讨论了为什么单独采用不应成为目标、当速度至关重要时什么才重要，以及如何使用 AI 使设计师更接近他们的工艺。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Figma 官网发布：Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+        "对话 Andrew Hogan Figma 洞察主管 Emily Campbell 设计总监，AI 模型设计，Figma 插图由 James Marshall 绘制",
+        "鼓励持久的人工智能采用不仅仅意味着将工具交到产品制造商手中。这意味着建立习惯、时间和结构，将个人实验转化为整个组织的持久变革。对于领导者来说，这意味着为团队留出时间来学习和模仿他们希望看到的行为。它还需要持续关注团队的人员配置和衡量方式。",
+        "在我们最近的网络研讨会的摘录中，Figma 的 AI 模型设计总监 Emily Campbell 和洞察主管 Andrew Hogan 讨论了为什么单独采用不应成为目标、当速度至关重要时什么才重要，以及如何使用 AI 使设计师更接近他们的工艺。",
+        "这是艾米丽和安德鲁的讨论的编辑和浓缩版本。如需完整对话，请观看完整的网络研讨会。",
+        "我们最初将这次对话命名为“推动人工智能的采用”，或者类似的版本。艾米丽说，“你必须改变这一点。这需要关乎领导者如何采用人工智能。”艾米丽，为什么你如此强烈地认为我们需要改变它？",
+        "我对我们所处的这一刻感到非常兴奋。它为我和我的团队带来了价值。但当我们谈论推动人工智能的采用时，它把采用作为目标，而不是问我们如何利用它为我们自己、我们的用户和客户创造更好的结果。",
+        "对于我们这些因技术限制而无法充分发挥能力的人来说，人工智能的作用非常强大且有益。作为设计师，能够通过自然语言编写代码是令人难以置信的。但我们必须确保以人为中心。对于我们的团队来说，这可能意味着确保人们不会与同事进行比较，也不会被视为只需要加速的机器中的齿轮。也许你生产得更快的东西并不是你想要生产的东西。",
+        "我们还在模型设计团队中讨论过这一点：有时人工智能并不是答案。人们使用 Figma 的方式有很多种，我们无法针对每种场景或约束来训练我们的模型。有时人们只是想开车。 UI需要在哪里满足用户？除了告诉模型你想要它做什么之外，你如何引导模型？",
+        "设计师有很多未开发的机会将人工智能视为一种材料。我们如何利用它来让我们的生活更美好？我们如何实现更雄心勃勃的成果？采用人工智能并不是目标。使用人工智能来做一些支持人类的事情是我们的目标。"
+      ],
+      "highlights": [
+        "Figma 的人工智能模型设计总监 Emily Campbell 与洞察主管 Andrew Hogan 一起讨论 Figma 团队如何推动人工智能的持久采用。",
+        "对话 Andrew Hogan Figma 洞察主管 Emily Campbell 设计总监，AI 模型设计，Figma 插图由 James Marshall ",
+        "鼓励持久的人工智能采用不仅仅意味着将工具交到产品制造商手中。这意味着建立习惯、时间和结构，将个人实验转化为整个组织的持久变革。对于领导者来说，这意味着为团队留出"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How Leaders Are Approaching AI Adoption That Endures | Figma Blog",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "vertical-ui"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Figma",
+        "author": "Figma",
+        "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+        "home": "https://www.figma.com/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How Leaders Are Approaching AI Adoption That Endures | Figma Blog"
+      },
+      "raw": {
+        "title": "How leaders are approaching AI adoption that endures",
+        "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:34:04.632Z"
+      }
+    },
+    {
+      "id": "sig-550e879ddd",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+      "oneLiner": "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止",
+      "summary": {
+        "oneSentence": "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止",
+        "bullets": [
+          "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们",
+          "我们最近关于社区安全的更新概述了帮助 ChatGPT 更仔细地应对可能的暴力迹象的改进。我们还预览了这些干预措施的计划，这些干预措施旨在尽早中断相关行为模式，强化安全界限，并鼓励采取更安全的后续措施。它们使我们能够在一个人与 ChatGPT 交互的不同点进行干预，并与我们现有的保护措施一起工作，包括模型拒绝、帐户停用和",
+          "我们与 Moonshot ⁠（在新窗口中打开）合作开发了这些干预措施，Moonshot 是一个专注于网络安全和暴力预防的组织，利用了暴力威胁评估方面的内部专业知识和外部专家的意见。",
+          "我们正在针对某人似乎沉迷于暴力的情况引入自动聊天警告。这些警告可以补充模型的拒绝，并给人们一个改变路线的机会。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/violence-interventions-in-chatgpt"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 风险升级时的新产品干预措施 限制帐户访问 我们迄今为止所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防方法 我们将如何不断改进 人们使用 ChatGPT 来查找信息、思考问题并完成工作。我们正在继续建立保障措施，以更好地考虑这些广泛对话的背景，并帮助我们在他们提出对伤害的担忧时更有效地做出反应。今天，我们将分享有关 ChatGPT 中新干预措施的详细信息，这些干预措施有助于尽早中断潜在的有害交互，包括聊天中警告、结束相关对话，以及在某些情况下暂时暂停帐户访问。",
+        "我们最近关于社区安全的更新概述了帮助 ChatGPT 更仔细地应对可能的暴力迹象的改进。我们还预览了这些干预措施的计划，这些干预措施旨在尽早中断相关行为模式，强化安全界限，并鼓励采取更安全的后续措施。它们使我们能够在一个人与 ChatGPT 交互的不同点进行干预，并与我们现有的保护措施一起工作，包括模型拒绝、帐户停用和转介给执法部门。",
+        "我们与 Moonshot ⁠（在新窗口中打开）合作开发了这些干预措施，Moonshot 是一个专注于网络安全和暴力预防的组织，利用了暴力威胁评估方面的内部专业知识和外部专家的意见。",
+        "我们正在针对某人似乎沉迷于暴力的情况引入自动聊天警告。这些警告可以补充模型的拒绝，并给人们一个改变路线的机会。",
+        "当对话引起对其他人安全的担忧时，ChatGPT 可能会结束交流并显示一条消息解释原因。用户将无法再访问该对话。该信息还鼓励人们联系危机支持服务机构、专业人士或他们信任的人。对于青少年，建议联系父母、监护人、辅导员、老师或其他值得信赖的成年人。",
+        "讨论暴力本身并不是结束聊天的理由。例如，人们可能会询问新闻中的暴力行为或如何避免暴力行为。这些干预措施是针对特定类型的风险而设计的：对暴力表现出持续且令人担忧的兴趣的对话。它们使我们能够应对潜在的安全风险，即使没有严重到需要停用帐户的政策违规行为。",
+        "当对话中继续使用相关内容时，我们可能会暂时暂停对该帐户的访问 24 小时。一旦该期限结束，该人就可以重新登录，除非我们对该帐户采取了单独的操作。用户仍然无法使用促使暂停的对话。对于最严重违反我们的使用政策的行为，我们可能会永久停用帐户。",
+        "7 月份，我们扩大了安全通知范围，纳入了关联青少年帐户因违反我们关于在线暴力威胁或暴力行为的使用政策而被停用的情况。随着这些新干预措施的逐步推出，如果孩子的对话被关闭或帐户因严重担心暴力而被暂停，拥有关联帐户的父母或监护人可能会收到安全通知。",
+        "我们正在评估这些新的保护措施如何帮助我们以不同的方式进行干预，以减少潜在有害的交流。我们的初步研究结果表明：",
+        "新的保护措施可以帮助我们更快地进行干预。回顾符合安全专家审查资格的帐户，我们估计大约 60% 的帐户会收到警告、结束对话或在审查之前暂时暂停对 ChatGPT 的访问。"
+      ],
+      "highlights": [
+        "分享 风险升级时的新产品干预措施 风险升级时的新产品干预措施 限制帐户访问 到目前为止我们所看到的内容 我们与 Moonshot 的合作伙伴关系 分层的暴力预防",
+        "我们最近关于社区安全的更新概述了帮助 ChatGPT 更仔细地应对可能的暴力迹象的改进。我们还预览了这些干预措施的计划，这些干预措施旨在尽早中断相关行为模式，强",
+        "我们与 Moonshot ⁠（在新窗口中打开）合作开发了这些干预措施，Moonshot 是一个专注于网络安全和暴力预防的组织，利用了暴力威胁评估方面的内部专业知"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+      },
+      "raw": {
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:34:11.101Z"
+      }
+    },
+    {
+      "id": "sig-3c6f4e3927",
+      "title": "我们正在为政策制定者共同设计人工智能研究助理。",
+      "oneLiner": "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+      "summary": {
+        "oneSentence": "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+        "bullets": [
+          "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+          "通过在比勒陀利亚启动的为期两年的研究合作伙伴关系和生活实验室，我们的团队正在与总统官员一起研究真实的政策案例。我们正在共同探索政策制定者如何根据现实世界的公共数据测试政策草案，并在政策制定者提交给决策者之前评估其潜在的经济影响。",
+          "我们还在研究谷歌地球人工智能地理空间模型如何获取传统政府数据可能遗漏的数据，例如非正规经济的活动。",
+          "从第一天起就建立了护栏：仅限公共数据，每个发现的来源可追溯，每个决定都由人们决定。人工智能充当指南针，而不是船长。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+        "通过在比勒陀利亚启动的为期两年的研究合作伙伴关系和生活实验室，我们的团队正在与总统官员一起研究真实的政策案例。我们正在共同探索政策制定者如何根据现实世界的公共数据测试政策草案，并在政策制定者提交给决策者之前评估其潜在的经济影响。",
+        "我们还在研究谷歌地球人工智能地理空间模型如何获取传统政府数据可能遗漏的数据，例如非正规经济的活动。",
+        "从第一天起就建立了护栏：仅限公共数据，每个发现的来源可追溯，每个决定都由人们决定。人工智能充当指南针，而不是船长。",
+        "在 Google 非洲博客上了解有关政策指南针和我们在南非更广泛的人工智能计划的更多信息。"
+      ],
+      "highlights": [
+        "谷歌研究院正在与南非总统府和斯泰伦博斯大学的政策创新实验室合作，共同设计政策指南针，这是为政策制定者提供的早期人工智能研究助手。",
+        "通过在比勒陀利亚启动的为期两年的研究合作伙伴关系和生活实验室，我们的团队正在与总统官员一起研究真实的政策案例。我们正在共同探索政策制定者如何根据现实世界的公共数",
+        "我们还在研究谷歌地球人工智能地理空间模型如何获取传统政府数据可能遗漏的数据，例如非正规经济的活动。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "We’re co-designing an AI research assistant for policymakers."
+      },
+      "raw": {
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:34:16.541Z"
+      }
+    },
+    {
+      "id": "sig-cb517d005a",
+      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
+      "oneLiner": "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了",
+      "summary": {
+        "oneSentence": "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了",
+        "bullets": [
+          "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了模型功能方面的进展，这些进展正在加速人工智能在物理工程中的使用。我们现在正在与合",
+          "我们的前沿部署工程师与马自达的空气动力学和碰撞安全团队合作，了解他们的工程挑战，并探索人工智能如何在他们现有的工具、工作流程和设计限制中发挥作用。",
+          "我们与马自达的碰撞安全团队一起开始设计一个碰撞罐，这是一个位于保险杠后面的组件，在碰撞过程中会变形以吸收能量。我们从一个简单的矩形毛坯开始，要求 Astra 找到一种形状，能够吸收尽可能多的能量，同时将传输到车辆其余部分的峰值力保持在指定限制以下。",
+          "我们首先将马自达的设计和模拟指南纳入 Codex 技能中。然后，Astra 使用这些技能在西门子 NX 中自主探索不同的碰撞罐形状，准备使用 HyperMesh 进行模拟，将数字模型划分为更小的元素（称为网格划分的过程），并运行复杂的碰撞模拟。通过分析模拟过程中零件如何折叠，Astra 可以决定在下一次迭代中在何处以及"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/mazda-openai-automotive-design-astra"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了模型功能方面的进展，这些进展正在加速人工智能在物理工程中的使用。我们现在正在与合作伙伴合作，将这些功能应用于现实世界的问题。今天，我们将分享我们从与马自达合作中学到的东西。",
+        "我们的前沿部署工程师与马自达的空气动力学和碰撞安全团队合作，了解他们的工程挑战，并探索人工智能如何在他们现有的工具、工作流程和设计限制中发挥作用。",
+        "我们与马自达的碰撞安全团队一起开始设计一个碰撞罐，这是一个位于保险杠后面的组件，在碰撞过程中会变形以吸收能量。我们从一个简单的矩形毛坯开始，要求 Astra 找到一种形状，能够吸收尽可能多的能量，同时将传输到车辆其余部分的峰值力保持在指定限制以下。",
+        "我们首先将马自达的设计和模拟指南纳入 Codex 技能中。然后，Astra 使用这些技能在西门子 NX 中自主探索不同的碰撞罐形状，准备使用 HyperMesh 进行模拟，将数字模型划分为更小的元素（称为网格划分的过程），并运行复杂的碰撞模拟。通过分析模拟过程中零件如何折叠，Astra 可以决定在下一次迭代中在何处以及如何更改碰撞罐的三维形状。经过数十次迭代，Astra 找到了一种设计，在模拟中，其吸收的能量几乎是矩形毛坯的两倍，同时重量更轻，并且传递的峰值力相同。",
+        "Astra 自主设计碰撞罐并对其进行网格划分，然后模拟碰撞。它分析零件如何变形，并利用学到的知识迭代设计以吸收更多能量。",
+        "我们与马自达空气动力学团队采用了类似的方法来减少车辆阻力。我们从前面板开始，这是一个连接格栅和引擎盖的面板。当空气向上流动并流过汽车前端时，它可能会脱离表面，导致湍流、能量损失，并最终增加车辆的阻力。",
+        "我们与 Astra 合作探索面部上部形状，以帮助气流保持附着在表面上。为了比较设计，我们使用局部总压差作为空气通过鼻子时损失了多少能量的指标。",
+        "Astra 自主重塑了面板，对汽车前部进行 OpenFOAM 模拟，并分析气流以指导下一次迭代。在大约 24 小时内，它测试了数十种设计，发现其中一种的局部压力赤字比生产面板低 12.8%。在此过程中，Astra 生成了可视化和报告，以帮助工程师和设计师了解为什么某些形状比其他形状表现更好。",
+        "然后，马自达使用 STAR-CCM+ 对整个汽车周围的空气随时间的流动情况进行了更高保真度的模拟。车头的改进得以保持，但出乎意料的是，车辆的总阻力增加了。马自达工程师的分析解释了原因：从车头流出的气流保留了更多的能量，并被重新引导到汽车两侧，最终卷曲到汽车后部，扰乱了汽车后面的尾流。这导致后部阻力增加，超过了前部的增益。这一发现促使我们利用人工智能代理作为团队来探索整车优化。",
+        "阿斯特拉（Astra）重塑了格栅和引擎盖之间的面板，以帮助减少气流分离，这是鼻子处阻力的主要因素。每次模拟后，Astra 都会分析气流在何处损失能量，以决定下一步要改变什么。"
+      ],
+      "highlights": [
+        "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一",
+        "我们的前沿部署工程师与马自达的空气动力学和碰撞安全团队合作，了解他们的工程挑战，并探索人工智能如何在他们现有的工具、工作流程和设计限制中发挥作用。",
+        "我们与马自达的碰撞安全团队一起开始设计一个碰撞罐，这是一个位于保险杠后面的组件，在碰撞过程中会变形以吸收能量。我们从一个简单的矩形毛坯开始，要求 Astra 找"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      "raw": {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:34:23.187Z"
+      }
+    },
+    {
+      "id": "sig-50a2b96eea",
+      "title": "企业对话式人工智能购买指南：如何选择",
+      "oneLiner": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+      "summary": {
+        "oneSentence": "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "bullets": [
+          "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "许多对话式人工智能解决方案承诺语音代理能够提供自然、准确且有用的响应。但是，如何自信地选择符合营销宣传的语音人工智能解决方案呢？如果实时实施与组织要求不一致，会产生什么后果？"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 4,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() html:has([data-nav-cover=\"_R_13av5ubsnpf5ropfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_13av5ubsnpf5ropfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多信息 博客资源 语音代理企业对话式 AI 买家指南 作者：Jack Limebear 发布于 2026 年 12 月 9 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "许多对话式人工智能解决方案承诺语音代理能够提供自然、准确且有用的响应。但是，如何自信地选择符合营销宣传的语音人工智能解决方案呢？如果实时实施与组织要求不一致，会产生什么后果？",
+        "对入围语音代理解决方案的全面评估使运营和客户体验团队能够自信地集成对话式 AI，实现 24/7 可用性，并对质量产生积极影响。",
+        "这本企业对话式人工智能买家指南可帮助您在决定购买之前评估语音代理。它涵盖了重要的标准，包括准确性和可靠性、定价、可扩展性、合规性和业务可行性。",
+        "企业语音代理通过多个技术堆栈路由请求来与客户进行交互。",
+        "在对话过程中，语音 AI 代理通常会参与多轮对话。这些代理必须维护上下文、提供低延迟响应并引导客户实现其目标。",
+        "通常，语音 AI 代理还会与企业系统（例如 CRM、ERP 和内部数据库）集成，以支持任务完成。",
+        "在某些情况下，语音代理可能会将呼叫升级给人工代理，特别是在遇到挫折或解决复杂案件时。"
+      ],
+      "highlights": [
+        "隆重推出 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最感人的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Enterprise Conversational AI Buyer's Guide: How To Choose",
+      "originalLang": "en",
+      "date": "2026-12-09",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Enterprise Conversational AI Buyer's Guide: How To Choose"
+      },
+      "raw": {
+        "title": "Enterprise conversational AI buyer's guide for voice agents",
+        "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+        "fetched": true,
+        "savedAt": "2026-12-10T12:34:33.673Z"
       }
     },
     {
@@ -1578,7 +2425,7 @@
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "fetched": true,
         "savedAt": "2026-12-07T05:46:24.844Z",
-        "retranslatedAt": "2026-12-09T09:05:15.583Z"
+        "retranslatedAt": "2026-12-10T12:34:34.928Z"
       }
     },
     {
@@ -11758,7 +12605,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-09T09:05:23.701Z"
+        "retranslatedAt": "2026-12-10T12:34:35.960Z"
       }
     },
     {
@@ -26089,7 +26936,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-09T09:05:25.046Z"
+        "retranslatedAt": "2026-12-10T12:34:37.056Z"
       }
     },
     {
@@ -27208,7 +28055,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-09T09:05:26.236Z"
+        "retranslatedAt": "2026-12-10T12:34:38.174Z"
       }
     },
     {
@@ -35504,781 +36351,6 @@
         "url": "https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less",
         "fetched": true,
         "savedAt": "2026-10-28T03:35:55.591Z"
-      }
-    },
-    {
-      "id": "sig-250e5d8f30",
-      "title": "Greptile 使用 GPT-6 Astra 使错误检测超越代码审查",
-      "oneLiner": "Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。",
-      "summary": {
-        "oneSentence": "Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。",
-        "bullets": [
-          "Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/greptile-code-review-codex-astra"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。"
-      ],
-      "highlights": [
-        "Greptile 如何使用 GPT-6 Astra 来测试用户工作流程，使用 Daybreak 来增强安全性，使用 Codex 来减少返工。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/greptile-code-review-codex-astra",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Greptile takes bug detection beyond code review with GPT-6 Astra"
-      },
-      "raw": {
-        "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-        "url": "https://openai.com/index/greptile-code-review-codex-astra",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:19:53.262Z"
-      }
-    },
-    {
-      "id": "sig-2aa62c4cdc",
-      "title": "从 CLI 发现 Vercel Connect 上的 1000 多个服务 - Vercel",
-      "oneLiner": "您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名称、别名、关键字和描述进行搜索。",
-      "summary": {
-        "oneSentence": "您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名称、别名、关键字和描述进行搜索。",
-        "bullets": [
-          "您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名称、别名、关键字和描述进行搜索。",
-          "可以按类别、连接方法（例如 mcp 或 oauth ）或服务公开的产品来过滤结果。您还可以将结果限制为转发 Webhook 触发器的服务。 vercel connectcategories 列出了您可以过滤的类别 slugs。这两个命令都支持脚本和代理的 --format=json。",
-          "1 vercel connect discovery --category ai --category data 2 vercel connect discovery --connection-method mcp 3 vercel connect discovery --supports-triggers",
-          "然后，您可以在创建任何连接器时将服务名称传递给命令："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名称、别名、关键字和描述进行搜索。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/discover-1000-services-on-vercel-connect-from-the-cli"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名称、别名、关键字和描述进行搜索。",
-        "可以按类别、连接方法（例如 mcp 或 oauth ）或服务公开的产品来过滤结果。您还可以将结果限制为转发 Webhook 触发器的服务。 vercel connectcategories 列出了您可以过滤的类别 slugs。这两个命令都支持脚本和代理的 --format=json。",
-        "1 vercel connect discovery --category ai --category data 2 vercel connect discovery --connection-method mcp 3 vercel connect discovery --supports-triggers",
-        "然后，您可以在创建任何连接器时将服务名称传递给命令：",
-        "1 vercel connect create slack 通过 CLI 创建 slack 连接器。",
-        "更新到 CLI 版本 64.1.0 或更高版本即可开始使用，并阅读 Vercel Connect CLI 文档以了解更多信息。"
-      ],
-      "highlights": [
-        "您和您的代理现在无需离开终端即可浏览和搜索 Vercel Connect 中提供的 1000 多种服务。 vercel connect discovery 按名",
-        "可以按类别、连接方法（例如 mcp 或 oauth ）或服务公开的产品来过滤结果。您还可以将结果限制为转发 Webhook 触发器的服务。 vercel con",
-        "1 vercel connect discovery --category ai --category data 2 vercel connect discov"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Discover 1000+ services on Vercel Connect from the CLI - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/discover-1000-services-on-vercel-connect-from-the-cli",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Discover 1000+ services on Vercel Connect from the CLI - Vercel"
-      },
-      "raw": {
-        "title": "Discover 1000+ services on Vercel Connect from the CLI",
-        "url": "https://vercel.com/changelog/discover-1000-services-on-vercel-connect-from-the-cli",
-        "fetched": true,
-        "savedAt": "2026-10-27T03:19:59.837Z"
-      }
-    },
-    {
-      "id": "sig-817b7a2e27",
-      "title": "在 Vercel 沙盒上运行 Scale AI 的 AgentEnv 评估 - Vercel",
-      "oneLiner": "AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在 AgentEnv 0.9.1334 及更高版本中提供，并在单独的沙箱中运行代理",
-      "summary": {
-        "oneSentence": "AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在 AgentEnv 0.9.1334 及更高版本中提供，并在单独的沙箱中运行代理",
-        "bullets": [
-          "AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在 AgentEnv 0.9.1334 及更高版本中提供，并在单独的沙箱中运行代理及其任务环境。",
-          "尝试使用 AgentEnv 示例在 Vercel Sandbox 上运行评估，并检查任务的分数和代理记录的操作。完成设置指南后，从克隆的存储库运行此命令。它使用您现有的 Vercel CLI 登录名：",
-          "./vercel-eval --scope YOUR_TEAM --project YOUR_PROJECT",
-          "将 YOUR_TEAM 替换为您的 Vercel 团队 slug，将 YOUR_PROJECT 替换为现有项目名称。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在 AgentEnv 0.9.1334 及更高版本中提供，并在单独的沙箱中运行代理",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/run-scale-ais-agentenv-evals-on-vercel-sandbox"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在 AgentEnv 0.9.1334 及更高版本中提供，并在单独的沙箱中运行代理及其任务环境。",
-        "尝试使用 AgentEnv 示例在 Vercel Sandbox 上运行评估，并检查任务的分数和代理记录的操作。完成设置指南后，从克隆的存储库运行此命令。它使用您现有的 Vercel CLI 登录名：",
-        "./vercel-eval --scope YOUR_TEAM --project YOUR_PROJECT",
-        "将 YOUR_TEAM 替换为您的 Vercel 团队 slug，将 YOUR_PROJECT 替换为现有项目名称。",
-        "请参阅沙盒生态系统文档了解更多信息。"
-      ],
-      "highlights": [
-        "AgentEnv 是 Scale AI 的框架，用于根据任务测试代理并对其结果进行评分，现在在 Vercel Sandbox 上运行。 Vercel 提供程序在",
-        "尝试使用 AgentEnv 示例在 Vercel Sandbox 上运行评估，并检查任务的分数和代理记录的操作。完成设置指南后，从克隆的存储库运行此命令。它使用",
-        "./vercel-eval --scope YOUR_TEAM --project YOUR_PROJECT"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Run Scale AI’s AgentEnv evals on Vercel Sandbox - Vercel",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/run-scale-ais-agentenv-evals-on-vercel-sandbox",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Run Scale AI’s AgentEnv evals on Vercel Sandbox - Vercel"
-      },
-      "raw": {
-        "title": "Run Scale AI’s AgentEnv evals on Vercel Sandbox",
-        "url": "https://vercel.com/changelog/run-scale-ais-agentenv-evals-on-vercel-sandbox",
-        "fetched": true,
-        "savedAt": "2026-10-27T03:20:04.564Z"
-      }
-    },
-    {
-      "id": "sig-be77c96c39",
-      "title": "我们最新的人工智能任务：绘制人类大脑图谱",
-      "oneLiner": "我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-      "summary": {
-        "oneSentence": "我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-        "bullets": [
-          "我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-          "您的浏览器不支持音频元素。",
-          "Google Research 和斯坦福学习加速器刚刚推出了“Polar Peaks”，这是一项互动探索项目，教 11 至 14 岁的学生如何使用人工智能绘制人类大脑图。该计划帮助学生练习数据清理和模型测试，同时强调技术中人工监督的必要性。您可以通过 Google AI Educator 系列访问新的教师培训模块，以帮",
-          "谷歌推出了一款名为“Polar Peaks”的新游戏，让你像科学家一样使用人工智能绘制人类大脑地图。您将学习如何解决现实世界的问题，同时发现如何负责任地使用人工智能。这是了解研究人员如何利用技术取得重大科学突破的有趣方式。老师甚至会接受特殊培训来帮助您在课堂上探索这些挑战。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google AI 官网发布：我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-        "您的浏览器不支持音频元素。",
-        "Google Research 和斯坦福学习加速器刚刚推出了“Polar Peaks”，这是一项互动探索项目，教 11 至 14 岁的学生如何使用人工智能绘制人类大脑图。该计划帮助学生练习数据清理和模型测试，同时强调技术中人工监督的必要性。您可以通过 Google AI Educator 系列访问新的教师培训模块，以帮助将这些课程带入您的课堂。",
-        "谷歌推出了一款名为“Polar Peaks”的新游戏，让你像科学家一样使用人工智能绘制人类大脑地图。您将学习如何解决现实世界的问题，同时发现如何负责任地使用人工智能。这是了解研究人员如何利用技术取得重大科学突破的有趣方式。老师甚至会接受特殊培训来帮助您在课堂上探索这些挑战。",
-        "今天，我们将推出人工智能任务系列中的第三个任务“极地峰”，该任务由 Google Research 和斯坦福学习加速器创建，旨在向学生传授人工智能的工作原理以及如何负责任地使用它。 AI Quests 邀请 11 至 14 岁的学生扮演 Google 研究人员的角色，解决人类面临的一些最大挑战。",
-        "迄今为止，已完成超过 400,000 个任务，并已本地化为 10 种语言。除了新任务之外，我们还发布了教师培训模块。",
-        "在前两个任务中，学生们受 Google 研究的洪水预报计划和糖尿病视网膜病变筛查人工智能模型的启发，解决洪水预报和眼部疾病检测问题。我们最新的任务“极地峰”让学生们前往神经科学的前沿，了解人工智能如何加速科学研究。",
-        "在游戏中导师的指导下，学生扫描并绘制大脑中的神经元图，以更好地了解游戏角色的记忆丧失情况。他们完成数据清理和模型测试等任务，亲身了解到人工智能需要仔细的人类监督和批判性思维。",
-        "这一探索的灵感来自我们十多年来对连接组学的研究：绘制大脑中神经网络的科学。完成任务后，学生们将听到两位研究人员讲述我们在现实世界中取得的突破，包括最近绘制的完整果蝇大脑图谱，这是迄今为止按神经元数量计算的最大大脑图谱。",
-        "教师在将任务变为现实并将其融入现有课堂课程方面发挥着关键作用。我们正在推出新的专用教师培训模块，以帮助教育工作者强化关键的人工智能素养概念，并使用人工智能任务进行学习和讨论。这些都是在 Google AI Educator 系列中推出的。任务 #1 和 #2 的模块可在此处访问。任务 #3 的培训模块将于下个月推出。"
-      ],
-      "highlights": [
-        "我们的人工智能探索系列的第三课“极地峰”，在深入研究神经科学的同时，教授学生关键的人工智能素养技能。",
-        "您的浏览器不支持音频元素。",
-        "Google Research 和斯坦福学习加速器刚刚推出了“Polar Peaks”，这是一项互动探索项目，教 11 至 14 岁的学生如何使用人工智能绘制人"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Our newest AI Quest: Mapping the human brain",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google AI",
-        "author": "Google",
-        "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-        "home": "https://blog.google/technology/ai/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Our newest AI Quest: Mapping the human brain"
-      },
-      "raw": {
-        "title": "Our newest AI Quest: Mapping the human brain",
-        "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-        "fetched": true,
-        "savedAt": "2026-10-27T03:20:12.858Z"
-      }
-    },
-    {
-      "id": "sig-f16aefe89a",
-      "title": "与学术界合作建立科学理解",
-      "oneLiner": "OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。",
-      "summary": {
-        "oneSentence": "OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。",
-        "bullets": [
-          "OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/building-scientific-understanding-with-academic-communities"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。"
-      ],
-      "highlights": [
-        "OpenAI 分享了挂谷猜想、指数时间假说和量子色动力学的模型结果，以及研究人员如何验证和构建它们。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Working with academic communities to build scientific understanding",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Working with academic communities to build scientific understanding"
-      },
-      "raw": {
-        "title": "Working with academic communities to build scientific understanding",
-        "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:20:14.073Z"
-      }
-    },
-    {
-      "id": "sig-1a1d4bf2fc",
-      "title": "GPT-6.1 Sol 帮助 CodeRabbit 加强复杂代码库的安全性",
-      "oneLiner": "CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。",
-      "summary": {
-        "oneSentence": "CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。",
-        "bullets": [
-          "CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/gpt-6-1-sol-coderabbit-code-security"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。"
-      ],
-      "highlights": [
-        "CodeRabbit 使用 GPT-6.1 Sol 来调查复杂代码库中的安全风险。其安全代理可帮助开发人员审查调查结果和建议的修复方案。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases"
-      },
-      "raw": {
-        "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-        "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:20:15.327Z"
-      }
-    },
-    {
-      "id": "sig-20e57ea60a",
-      "title": "文本转语音技术的工作原理",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 了解更多 获取 API 密钥 在此页面上",
-          "文本转语音 (TTS) 技术将书面文字转换为口语音频。系统首先计算出文本内容及其听起来如何，然后人工智能模型生成音频。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/how-text-to-speech-technology-works"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_dlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 获取 API 密钥 博客资源 文本转语音技术的工作原理：从文本到自然语音 作者：Jack Limebear 发布于 2026 年 10 月 26 日 听 听这篇文章",
-        "0:00 1.0x 了解更多 获取 API 密钥 在此页面上",
-        "文本转语音 (TTS) 技术将书面文字转换为口语音频。系统首先计算出文本内容及其听起来如何，然后人工智能模型生成音频。",
-        "最初，TTS 引擎对文本输入进行标准化，并将其转换为计算机系统可以操作的数学标记和向量表示。接下来，该模型将这些数学结构转换为声音的数字表示，最后转换为音频输出。",
-        "在本文中，我们将探讨不同的文本转语音工具的工作原理，以及最新一代生成式人工智能神经语音合成如何提供迄今为止最自然的语音。",
-        "文本转语音的工作原理是分析书面文本，决定每个单词的发音，然后使用神经模型和声码器生成口语音频。",
-        "TTS大致分为两个阶段：",
-        "让我们更详细地分解 TTS 工作原理的组成部分。",
-        "TTS 过程的第一步是自然语言处理 (NLP)：清理、标记化和消除原始文本输入的歧义。它将文本分解为标记，即 TTS 引擎可以操作的单个书面语言单元。标记可能是整个单词、“子单词”单元或标点符号。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
-        "html:has([data-nav-cover=\"_R_dlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 了解更多 获取 API 密钥 在此页面上"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How text to speech technology works",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/how-text-to-speech-technology-works",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How text to speech technology works"
-      },
-      "raw": {
-        "title": "How text to speech technology works: From text to natural voice",
-        "url": "https://elevenlabs.io/blog/how-text-to-speech-technology-works",
-        "fetched": true,
-        "savedAt": "2026-10-27T03:20:26.411Z"
-      }
-    },
-    {
-      "id": "sig-64d59b55a8",
-      "title": "ChatGPT 不断扩大的工作领域",
-      "oneLiner": "探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。",
-      "summary": {
-        "oneSentence": "探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。",
-        "bullets": [
-          "探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/chatgpt-expanding-world-of-work"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。"
-      ],
-      "highlights": [
-        "探索 OpenAI Signals 近 100 个国家/地区 165 项工作活动的数据，揭示人们如何使用 ChatGPT 进行工作以及使用情况如何随时间变化。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "ChatGPT’s expanding world of work",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "ChatGPT’s expanding world of work"
-      },
-      "raw": {
-        "title": "ChatGPT’s expanding world of work",
-        "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:20:27.599Z"
-      }
-    },
-    {
-      "id": "sig-eb7708c5f5",
-      "title": "Fanatics 和 OpenAI 如何简化粉丝体验",
-      "oneLiner": "Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高了 10%。",
-      "summary": {
-        "oneSentence": "Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高了 10%。",
-        "bullets": [
-          "Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高了 10%。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高了 10%。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/fanatics-streamline-fan-experience"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高了 10%。"
-      ],
-      "highlights": [
-        "Fanatics 使用 OpenAI 帮助球迷通过 Shop the Look 完成比赛日服装。对大约 30,000 个 MLB 产品进行的测试显示，参与度提高"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Fanatics and OpenAI streamline the fan experience",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/fanatics-streamline-fan-experience",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Fanatics and OpenAI streamline the fan experience"
-      },
-      "raw": {
-        "title": "How Fanatics and OpenAI streamline the fan experience",
-        "url": "https://openai.com/index/fanatics-streamline-fan-experience",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:20:28.784Z"
-      }
-    },
-    {
-      "id": "sig-8f2f08b6e1",
-      "title": "Ultrafast 如何将 OpenAI 的事件调查时间从几小时缩短至几分钟",
-      "oneLiner": "了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。",
-      "summary": {
-        "oneSentence": "了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。",
-        "bullets": [
-          "了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/openai-cut-incident-investigation"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。"
-      ],
-      "highlights": [
-        "了解 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内调查事件。探索更快的安全分析、代码重构和日常工作流程。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-      "originalLang": "en",
-      "date": "2026-10-26",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/openai-cut-incident-investigation",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How Ultrafast cut incident investigation from hours to minutes at OpenAI"
-      },
-      "raw": {
-        "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-        "url": "https://openai.com/index/openai-cut-incident-investigation",
-        "fetched": false,
-        "savedAt": "2026-10-27T03:20:29.980Z"
       }
     }
   ]
