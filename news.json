@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T10:50:03.796Z",
+  "updatedAt": "2026-12-17T04:19:14.565Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 430,
+  "itemCount": 426,
   "brief": {
-    "date": "2026-12-16",
-    "generatedAt": "2026-12-16T10:50:03.796Z",
-    "totalCount": 430,
-    "todayCount": 4,
-    "headline": "今日 AI 信号 4 条 · 档案共 430 条",
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T04:19:14.563Z",
+    "totalCount": 426,
+    "todayCount": 0,
+    "headline": "今日 AI 信号 — 条 · 档案共 426 条",
     "topUpdates": [
       {
         "id": "sig-bd3f3d42e2",
@@ -40,10 +40,10 @@
         "readMinutes": 5
       },
       {
-        "id": "sig-483400dde2",
-        "title": "我们如何使 Vercel Flags 快速运行",
+        "id": "sig-9254e71391",
+        "title": "Agent Plugins 1.1 为代理带来了便携式钩子 - Vercel",
         "stars": 4,
-        "oneLiner": "Vercel Flags 每天都会进行超过 250 亿次旗帜评估。每个事件都发生在应用程序的内存中，并在一毫秒内解析，并且标志更新在大约一秒内到达全局每个区域。",
+        "oneLiner": "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
         "readMinutes": 5
       }
     ],
@@ -53,8 +53,8 @@
         "sig-493ba42dc1",
         "sig-0ced037fcc",
         "sig-bab42aca15",
-        "sig-483400dde2",
-        "sig-2aadfbd7df"
+        "sig-9254e71391",
+        "sig-1b0d3f6ab7"
       ],
       "newReleases": [
         "sig-be75c40092",
@@ -66,10 +66,10 @@
         "sig-493ba42dc1",
         "sig-0ced037fcc",
         "sig-bab42aca15",
-        "sig-483400dde2",
-        "sig-2aadfbd7df",
-        "sig-c89a305ded",
-        "sig-4474ad40f1"
+        "sig-9254e71391",
+        "sig-1b0d3f6ab7",
+        "sig-92df34e00b",
+        "sig-486cd75f8f"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -90,8 +90,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-16T10:50:03.796Z",
-    "summary": "近 30 天共 268 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-17T04:19:14.565Z",
+    "summary": "近 30 天共 260 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -114,6 +114,42 @@
         "chatgpt"
       ],
       "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-1b0d3f6ab7",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+      "oneLiner": "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemin",
+      "date": "2026-12-16",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google DeepMind",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-486cd75f8f",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "oneLiner": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+      "date": "2026-12-16",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google DeepMind",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-49d14c1f92",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "oneLiner": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+      "date": "2026-12-16",
+      "productIds": [
+        "gemini"
+      ],
+      "source": "Google AI",
       "tags": [],
       "stars": 4
     },
@@ -354,42 +390,6 @@
         "gemini"
       ],
       "source": "Google AI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-cb517d005a",
-      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-      "oneLiner": "分享马自达的设计流程内部 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为训练任务 展望未来 马自达的设计流程内部 与代理团队一起优化设计 通过代理加速优化 将工作流程转变为培训任务 展望未来 我们最近分享了",
-      "date": "2026-12-09",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-e76431827b",
-      "title": "AI用了多少水和电？",
-      "oneLiner": "（在新窗口中打开） 分享 我们的发现 我们的发现 如何增加数据中心的水量 规模化的电力排放 我们仍然不知道 我们如何改进 我们的前进方向 我们的发现 我们如何增加数据中心的水量 规模化的电力排放 我们仍然不知道 我们如何改进 我们的前进方向",
-      "date": "2026-12-09",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-32a73805d6",
-      "title": "扩大对关键漏洞的协调响应",
-      "oneLiner": "分享 了解漏洞影响范围 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 了解漏洞影响范围 缩小防御者的窗口 将更强大的人工智能交给防御者 人工智能正在帮助安全研究人员发现已使用数十年的软件中的漏洞。随着发现速度的加快，负责",
-      "date": "2026-12-08",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
       "tags": [],
       "stars": 4
     }
@@ -733,6 +733,838 @@
         "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
         "fetched": true,
         "savedAt": "2026-12-16T10:49:25.076Z"
+      }
+    },
+    {
+      "id": "sig-9254e71391",
+      "title": "Agent Plugins 1.1 为代理带来了便携式钩子 - Vercel",
+      "oneLiner": "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
+      "summary": {
+        "oneSentence": "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
+        "bullets": [
+          "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
+          "版本 1.1 发布，支持 ChatGPT 和 Codex、GitHub Copilot、Google Antigravity、Grok Build（以前称为 Cursor）和 Kiro。",
+          "便携式挂钩代理插件为跨兼容代理客户端工作的插件定义了共享包格式。插件可以将解释如何处理任务的技能与 MCP 服务器配置相结合，以获取执行任务所需的工具。版本 1.1 添加了钩子：在代理工作中的定义点运行的可执行处理程序。",
+          "例如，团队可以分发一个包含其编码约定的插件以及在代理使用文件编辑工具后运行的检查。处理程序对受影响的文件运行项目的 linter，并在继续之前将任何结果返回给代理。使用不同客户端的队友可以使用相同的插件将这些说明和检查带入他们的工作中。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文和自动化步骤。",
+        "版本 1.1 发布，支持 ChatGPT 和 Codex、GitHub Copilot、Google Antigravity、Grok Build（以前称为 Cursor）和 Kiro。",
+        "便携式挂钩代理插件为跨兼容代理客户端工作的插件定义了共享包格式。插件可以将解释如何处理任务的技能与 MCP 服务器配置相结合，以获取执行任务所需的工具。版本 1.1 添加了钩子：在代理工作中的定义点运行的可执行处理程序。",
+        "例如，团队可以分发一个包含其编码约定的插件以及在代理使用文件编辑工具后运行的检查。处理程序对受影响的文件运行项目的 linter，并在继续之前将任何结果返回给代理。使用不同客户端的队友可以使用相同的插件将这些说明和检查带入他们的工作中。",
+        "该插件在包根目录的 hooks.json 文件中注册其处理程序：",
+        "hooks.json 1 { 2 \"$schema\" : \"https://agent-plugins.org/schemas/1.1.0/hooks.schema.json\" , 3 \"hooks\" : { 4 \"PostToolUse\" : [ 5 { 6 \"command\" : \"./hooks/check-edited-files\" 7 } 8 ] 9 } 10 } 插件注册一个在之后运行的处理程序每个工具调用",
+        "客户端有不同的编辑文件的工具，并以不同的方式表示他们的输入。一种编辑工具可能需要替换文本，而另一种则需要补丁。",
+        "1.1 版引入了便携式工具配置文件，为钩子处理程序提供了这些操作的通用视图。例如，客户端可以使用 file.modify 配置文件描述文件编辑，无论其本机编辑工具如何表达它。",
+        "工具调用完成后，客户端将 JSON 发送到挂钩处理程序。以下是使用说明性编辑工具成功编辑的完整输入。它的本机名称、输入和结果显示在便携式 tool_profile 旁边：",
+        "1 { 2 \"hook_event_name\" : \"PostToolUse\" , 3 \"session_id\" : \"session-123\" , 4 \"cwd\" : \"/workspace\" , 5 \"tool_use_id\" : \"tool-456\" , 6 \"tool_name\" : \"ReplaceText\" , 7 \"tool_input\" : { 8 \"path\" : \"/workspace/src/app.ts\" , 9 \"old_text\" : \"等待 fetch('/api/status');\" , 10 \"new_text\" : \"const response = wait fetch('/api/status');\" 11 } , 12 \"tool_result\" : \"文件更新成功。\" , 13 “tool_profile” : { 14 “名称” : “file.modify” , 15 “输入” : { 16 “操作” : [ 17 { 18 “种类” : “编辑” , 19 “路径” : “/workspace/src/app.ts” 20 } 21 ] 22 } , 23 “结果” : { } 24 } 25 } 文件编辑后客户端发送给处理程序的输入"
+      ],
+      "highlights": [
+        "Agent Plugins 1.1 现已推出，为代理带来了便携式挂钩。插件作者可以将挂钩与技能和 MCP 服务器配置一起打包，以跨兼容客户端运行检查、提供上下文",
+        "版本 1.1 发布，支持 ChatGPT 和 Codex、GitHub Copilot、Google Antigravity、Grok Build（以前称为 C",
+        "便携式挂钩代理插件为跨兼容代理客户端工作的插件定义了共享包格式。插件可以将解释如何处理任务的技能与 MCP 服务器配置相结合，以获取执行任务所需的工具。版本 1"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Agent Plugins 1.1 brings portable hooks to agents - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Agent Plugins 1.1 brings portable hooks to agents - Vercel"
+      },
+      "raw": {
+        "title": "Agent Plugins 1.1 brings portable hooks to agents",
+        "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:20.946Z"
+      }
+    },
+    {
+      "id": "sig-1b0d3f6ab7",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+      "oneLiner": "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemin",
+      "summary": {
+        "oneSentence": "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemin",
+        "bullets": [
+          "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemini Live 1 则升级了我们的全球规模制作引擎。",
+          "谷歌 DeepMind 研究副总裁",
+          "杰出研究科学家，代表 Gemini 音频和视觉领域",
+          "我们正在推出 Gemini Live 1 和 Gemini Live Duplex 1，这是我们用于实时音频和视频对话的新型号。 Gemini Live Duplex 1 可以同时看、听和说话，因此您可以自然地进行协作，而无需等待轮到您说话。您现在就可以在 Google AI Studio 中尝试这两种模型，或者在移动"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google DeepMind 官网发布：今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemin",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共享基础上，作为我们的全双工模型首次亮相，可以同时看到、听到和说话，而 Gemini Live 1 则升级了我们的全球规模制作引擎。",
+        "谷歌 DeepMind 研究副总裁",
+        "杰出研究科学家，代表 Gemini 音频和视觉领域",
+        "我们正在推出 Gemini Live 1 和 Gemini Live Duplex 1，这是我们用于实时音频和视频对话的新型号。 Gemini Live Duplex 1 可以同时看、听和说话，因此您可以自然地进行协作，而无需等待轮到您说话。您现在就可以在 Google AI Studio 中尝试这两种模型，或者在移动设备上的 Gemini 应用程序中使用 Gemini Live 1。",
+        "我们推出 Gemini Live 1 和 Gemini Live Duplex 1，这是我们专为自然口语对话而构建的最新人工智能模型。 Gemini Live Duplex 1 无需等待尴尬的停顿，而是可以通过摄像头同时说话、聆听和查看。您可以大声进行头脑风暴，展示您正在查看的内容，然后自然地打断，就像与朋友交谈一样。您今天可以在 Gemini 应用程序中尝试 Gemini Live 1。",
+        "今天，我们将推出 Gemini Live 1 和 Gemini Live Duplex 1，推动自然、实时音频和视频对话的前沿。",
+        "两款型号均采用 Gemini 4 Live 型号的升级版基础 — 具有更温暖、更自然、更具表现力的声音以及实时视频和屏幕理解。他们还采用了 Gemini Transcribe 1 版本中引入的新命名系统，标志着音频模型的新时代。每个模型都是针对不同的角色而设计的：",
+        "从今天开始，您可以在 Google AI Studio 中尝试 Gemini Live 1 和 Gemini Live Duplex 1，并通过 Live Interactions API 使用它们进行构建。 Gemini Live 1 现已在移动设备上的 Gemini 应用程序中提供。",
+        "在人工分析语音到语音指数（衡量任务完成情况、推理和人类偏好等方面的音频对话模型）中，Gemini Live Duplex 1 首次亮相时总体排名第一，而 Gemini Live 1 则攀升至第三位。 Gemini Live Duplex 1 还在对话质量和任务完成的帕累托前沿设立了新的标准，将人类的最高偏好与强大的任务准确性相结合。这两个模型还在 Hume 的整体 Real World VoiceEQ 排行榜上名列前茅，该排行榜衡量模型在具有挑战性和对抗性的条件下保持语音自然度和对话质量的能力。",
+        "现在，两种型号均支持隐式上下文缓存，缓存输入令牌可享受 95% 的折扣，有助于降低长时间、多轮语音代理会话的成本。"
+      ],
+      "highlights": [
+        "今天，我们宣布推出 Gemini Live 1 和 Gemini Live Duplex 1。Gemini Live Duplex 1 建立在低延迟视听对话的共",
+        "谷歌 DeepMind 研究副总裁",
+        "杰出研究科学家，代表 Gemini 音频和视觉领域"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google DeepMind",
+        "author": "DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "home": "https://deepmind.google/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "raw": {
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:25.689Z"
+      }
+    },
+    {
+      "id": "sig-92df34e00b",
+      "title": "ElevenAPI 包装：您的 2026 年建筑与 ElevenLabs",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 查看您的 2026 ElevenAPI Wrapped December 有一种方法可以让每个人进行盘点。日历清空，路线图得到审查，在假期电子邮件和最后一次部署冻结之间的某个时间，我们大多数人开始问我们实际完成了什么。你们中的一些人是第一次推出语音代理。你们中的一些人已扩展到数百万个呼叫。你们中的一",
+          "了解 2026 年 ElevenLabs 如何使用我们自己的产品"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/elevenapi-wrapped"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() [data-nav-panel=\"test\"] [data-nav-panel-arm=\"control\"]{display:none}[data-nav-panel=\"test\"] [data-nav-panel-arm=\"test\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_navigation_panel=test')!==-1){p.dataset.navPanel='test';}})() :root { --header-height: 4rem; --标题主高度：4rem； } 跳至内容 产品 解决方案 客户资源 企业定价 产品解决方案 开发者 研究公司 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 查看您的 2026 ElevenAPI Wrapped 博客产品介绍 ElevenAPI Wrapped 作者：Eric Michaelis 于 2026 年 12 月 16 日发布 听 听这篇文章",
+        "0:00 1.0x 查看您的 2026 ElevenAPI Wrapped December 有一种方法可以让每个人进行盘点。日历清空，路线图得到审查，在假期电子邮件和最后一次部署冻结之间的某个时间，我们大多数人开始问我们实际完成了什么。你们中的一些人是第一次推出语音代理。你们中的一些人已扩展到数百万个呼叫。你们中的一些人构建了一些我们仍在思考的东西。这是你的一年，用你的数字表示。查看您的产品今年所说、听到和做了什么，以及您在活跃的 ElevenAPI 构建者中的排名。",
+        "了解 2026 年 ElevenLabs 如何使用我们自己的产品",
+        "1 × Auto 回顾中的内容 ElevenAPI Wrapped 是根据 2026 年您工作区自己的 API 使用情况构建的。您将在其中找到以下内容：",
+        "ElevenAPI Wrapped 现已可用于活动的 ElevenAPI 工作区。",
+        "Eric 是专注于 ElevenAPI 的 B2B 营销团队成员",
+        ":focus-visible]:tw-outline-focus tw-rounded-sm\"> 介绍 ElevenLabs CLI v1 类别产品日期 2026 年 8 月 24 日 Dubbing v2 现已通过 ElevenAPI 提供 类别产品日期 2026 年 8 月 6 日 Finetunes Music API，为您的用户提供独特的声音标识 类别产品日期 2026 年 7 月 22 日 ElevenLabs 现已成为 Kiro Power 类别产品日期 4 月 8 日， 2026年 大规模内容的一体化人工智能创意平台",
+        "ElevenLabs ElevenCreative 开发人员 LinkedIn ElevenLabs ElevenCreative GitHub YouTube ElevenLabs ElevenLabs 开发人员 Discord TikTok Instagram Facebook Reddit 维基百科 Google Company"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 查看您的 2026 ElevenAPI Wrapped December 有一种方法可以让每个人进行盘点。日历清空，路线图得到审查，在假期电"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "ElevenAPI Wrapped: Your 2026 Building With ElevenLabs",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "ElevenAPI Wrapped: Your 2026 Building With ElevenLabs"
+      },
+      "raw": {
+        "title": "Introducing ElevenAPI Wrapped",
+        "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:32.461Z"
+      }
+    },
+    {
+      "id": "sig-486cd75f8f",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "oneLiner": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+      "summary": {
+        "oneSentence": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "bullets": [
+          "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+          "谷歌 DeepMind 杰出研究科学家",
+          "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。",
+          "今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）内最强大的安全控制。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google DeepMind 官网发布：Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "谷歌 DeepMind 杰出研究科学家",
+        "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。",
+        "今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）内最强大的安全控制。",
+        "在谷歌，保护人工智能优先的世界意味着采取全面的方法。这意味着将数十年在漏洞研究方面的领先地位与保护数十亿用户、开发人员和企业的深度防御基础设施相结合，以及 Gemini 模型的坚实基础。",
+        "随着攻击者开始使用代理进行自动化网络攻击，标准防御已不再足够。 Titanium 的构建超越了通用模型可以安全提供的功能，在最具挑战性的安全测试工作流程中提供端到端的前沿性能。",
+        "我们已开始推出 Gemini Titanium，以选择 Google 团队来提高我们自己的生产规模系统的弹性，并帮助保护全球每天依赖我们产品的数十亿用户和组织。",
+        "通过早期测试计划，我们与五位领先的网络研究人员和研究小组共享 Titanium 48 小时，以收集反馈。在例行测试中，他们使用 Titanium 发现并报告了互联网上关键系统上的 100 多个零日漏洞。所有调查结果均经过负责任的披露。",
+        "为了将强大的双重用途能力与比例审查和保障措施相匹配，我们正在为 Fairwind 计划（我们值得信赖的网络防御者计划）引入新的层级。",
+        "Fairwind Beacon 是专为关键基础设施防御和专门安全测试而构建的新层。它将我们来自 Gemini Titanium 等模型的前沿网络安全能力与加强的治理、更严格的资格标准以及专为高保证测试而设计的定制保障措施相结合。访问权限保留给经批准的关键基础设施运营商、联盟政府以及符合这些附加审查标准的授权红队和安全研究提供商。"
+      ],
+      "highlights": [
+        "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "谷歌 DeepMind 杰出研究科学家",
+        "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google DeepMind",
+        "author": "DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "home": "https://deepmind.google/blog/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      "raw": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:37.684Z"
+      }
+    },
+    {
+      "id": "sig-49d14c1f92",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "oneLiner": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+      "summary": {
+        "oneSentence": "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "bullets": [
+          "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+          "谷歌 DeepMind 杰出研究科学家",
+          "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。",
+          "今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）内最强大的安全控制。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Google AI 官网发布：Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：gemini",
+        "actionItems": [
+          "阅读原文（英文）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "gemini"
+      ],
+      "content": [
+        "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "谷歌 DeepMind 杰出研究科学家",
+        "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。",
+        "今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）内最强大的安全控制。",
+        "在谷歌，保护人工智能优先的世界意味着采取全面的方法。这意味着将数十年在漏洞研究方面的领先地位与保护数十亿用户、开发人员和企业的深度防御基础设施相结合，以及 Gemini 模型的坚实基础。",
+        "随着攻击者开始使用代理进行自动化网络攻击，标准防御已不再足够。 Titanium 的构建超越了通用模型可以安全提供的功能，在最具挑战性的安全测试工作流程中提供端到端的前沿性能。",
+        "我们已开始推出 Gemini Titanium，以选择 Google 团队来提高我们自己的生产规模系统的弹性，并帮助保护全球每天依赖我们产品的数十亿用户和组织。",
+        "通过早期测试计划，我们与五位领先的网络研究人员和研究小组共享 Titanium 48 小时，以收集反馈。在例行测试中，他们使用 Titanium 发现并报告了互联网上关键系统上的 100 多个零日漏洞。所有调查结果均经过负责任的披露。",
+        "为了将强大的双重用途能力与比例审查和保障措施相匹配，我们正在为 Fairwind 计划（我们值得信赖的网络防御者计划）引入新的层级。",
+        "Fairwind Beacon 是专为关键基础设施防御和专门安全测试而构建的新层。它将我们来自 Gemini Titanium 等模型的前沿网络安全能力与加强的治理、更严格的资格标准以及专为高保证测试而设计的定制保障措施相结合。访问权限保留给经批准的关键基础设施运营商、联盟政府以及符合这些附加审查标准的授权红队和安全研究提供商。"
+      ],
+      "highlights": [
+        "Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+        "谷歌 DeepMind 杰出研究科学家",
+        "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "gemini"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Google AI",
+        "author": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "home": "https://blog.google/technology/ai/",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      "raw": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:41.983Z"
+      }
+    },
+    {
+      "id": "sig-b3db4fc270",
+      "title": "Vercel Flags 现在显示 SDK 密钥用法",
+      "oneLiner": "Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的应用程序。",
+      "summary": {
+        "oneSentence": "Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的应用程序。",
+        "bullets": [
+          "Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的应用程序。",
+          "使用 Vercel CLI 69.2.0 或更高版本，从链接的项目目录运行此命令，将 <hash-key> 替换为 vercel flags sdk-keys list --json 中的完整 hashKey：",
+          "vercel flags sdk-keys inform < hash-key > --since 30d 检查过去 30 天内的 SDK 密钥及其标志评估。",
+          "vercel flags sdk-keys revoke 还会检查过去三天的评估，并在发现使用情况时发出警告。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的应用程序。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的应用程序。",
+        "使用 Vercel CLI 69.2.0 或更高版本，从链接的项目目录运行此命令，将 <hash-key> 替换为 vercel flags sdk-keys list --json 中的完整 hashKey：",
+        "vercel flags sdk-keys inform < hash-key > --since 30d 检查过去 30 天内的 SDK 密钥及其标志评估。",
+        "vercel flags sdk-keys revoke 还会检查过去三天的评估，并在发现使用情况时发出警告。",
+        "评估报告需要 @vercel/flags-core 1.6.0 或更高版本，包括通过 Flags SDK 适配器使用时。老客户端不会报告评估，因此空结果并不能保证密钥未被使用。",
+        "打开项目的 SDK 密钥页面，或在 SDK 密钥文档中了解更多信息。"
+      ],
+      "highlights": [
+        "Vercel Flags 现在在仪表板和 Vercel CLI 中显示每个 SDK 密钥的最新标志评估。在撤销密钥之前检查密钥的使用情况，以避免中断仍然依赖它的",
+        "使用 Vercel CLI 69.2.0 或更高版本，从链接的项目目录运行此命令，将 <hash-key> 替换为 vercel flags sdk-keys ",
+        "vercel flags sdk-keys inform < hash-key > --since 30d 检查过去 30 天内的 SDK 密钥及其标志评估。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Flags now shows SDK key usage",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Flags now shows SDK key usage"
+      },
+      "raw": {
+        "title": "Vercel Flags now shows SDK key usage",
+        "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:46.769Z"
+      }
+    },
+    {
+      "id": "sig-7a386841ab",
+      "title": "下班后应答指南：提供 24/7 客户支持",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 了解更多 联系销售人员 本页",
+          "想象一下这样一个场景：一个孩子回家时发烧了。父母还不需要去看医生，但他们希望早上预约以防万一。他们尝试联系当地的医生办公室，但该诊所已关门，且没有下班后接听服务。相反，他们联系镇上的另一家医生办公室，通过自动化服务验证他们的身份，预约，并向他们的手机发送确认短信。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/after-hours-answering-guide"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() [data-nav-panel=\"test\"] [data-nav-panel-arm=\"control\"]{display:none}[data-nav-panel=\"test\"] [data-nav-panel-arm=\"test\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_navigation_panel=test')!==-1){p.dataset.navPanel='test';}})() :root { --header-height: 4rem; --标题主高度：4rem； } 跳至内容 产品 解决方案 客户资源 企业定价 产品解决方案 开发者 研究公司 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 了解更多信息 联系销售人员 博客资源 下班后回答指南：如何提供 24/7 客户支持 作者：Jack Limebear 发布于 2026 年 12 月 16 日 听 听这篇文章",
+        "0:00 1.0x 了解更多 联系销售人员 本页",
+        "想象一下这样一个场景：一个孩子回家时发烧了。父母还不需要去看医生，但他们希望早上预约以防万一。他们尝试联系当地的医生办公室，但该诊所已关门，且没有下班后接听服务。相反，他们联系镇上的另一家医生办公室，通过自动化服务验证他们的身份，预约，并向他们的手机发送确认短信。",
+        "过去，只有 Mayo Clinic、Apple 和 Amazon 等大公司才有资源运营 24/7 联络中心。这涉及到寻找愿意承担不方便的晚班、通宵班和周末班的工人的艰巨任务，这通常也意味着这些班次的工资更高或将电话转接到海外。",
+        "如今，像 Reception.ai 这样的人工智能应答服务甚至为精益初创公司提供了用于下班后服务的企业级工具。这些代理还在工作时间遇到大量呼叫时为人工代表提供支持。",
+        "Five9 研究表明，81% 的组织已经在其联络中心内部署了人工智能。考虑这条路线的运营领导者应该首先了解它是如何工作的，他们可以和不能将什么路由到人工智能系统，以及如何衡量投资回报率。",
+        "下班后接听服务可管理标准工作时间以外客户或用户打来的业务电话。运营商依靠这些服务来捕获线索、回答查询并提供持续的 24/7 客户支持。",
+        "当公司部署人工智能接听模型时，自动代理会在下班后或全天候接听电话。它使用定义的业务规则和自动化工作流程处理呼叫者请求。",
+        "尽管如此，人工智能只是运营领导者在实施 24/7 覆盖时可以选择的三种模型之一："
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 了解更多 联系销售人员 本页"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "After-Hours Answering Guide: Offer 24/7 Customer Support",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "After-Hours Answering Guide: Offer 24/7 Customer Support"
+      },
+      "raw": {
+        "title": "After-hours answering guide: How to provide 24/7 customer support",
+        "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:18:54.023Z"
+      }
+    },
+    {
+      "id": "sig-075b3019ff",
+      "title": "IHeartMedia 与 ElevenLabs 将播客本地化为阿拉伯语",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+          "iHeartMedia 每月通过 860 多家拥有的广播电台和 iHeartRadio 覆盖十分之九的美国人，根据 Podtrac 的数据，它是美国下载量第一的播客发行商。它也是一家令人难以置信的以人为本的公司。 2025 年 11 月，该公司承诺其直播人物和发布的播客是“有保证的人”，同时继续使用人工智能工具进行日程"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 6,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/iheartmedia"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() [data-nav-panel=\"test\"] [data-nav-panel-arm=\"control\"]{display:none}[data-nav-panel=\"test\"] [data-nav-panel-arm=\"test\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_navigation_panel=test')!==-1){p.dataset.navPanel='test';}})() :root { --header-height: 4rem; --标题主高度：4rem； } 跳至内容 产品 解决方案 客户资源 企业定价 产品解决方案 开发者 研究公司 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 联系销售人员 了解更多 客户案例 iHeartMedia 使用 ElevenLabs 将英语播客本地化为阿拉伯语 作者：Jess Day Baira Dyakieva 发布于 2026 年 12 月 16 日 听 听这篇文章",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上",
+        "iHeartMedia 每月通过 860 多家拥有的广播电台和 iHeartRadio 覆盖十分之九的美国人，根据 Podtrac 的数据，它是美国下载量第一的播客发行商。它也是一家令人难以置信的以人为本的公司。 2025 年 11 月，该公司承诺其直播人物和发布的播客是“有保证的人”，同时继续使用人工智能工具进行日程安排、受众分析和编辑等工作。这一立场决定了 iHeartMedia 如何采用新技术：该公司让自己的编辑团队随时了解情况，并使人工智能辅助输出达到其人造节目的标准。",
+        "现在，iHeartMedia 正在卡塔尔多哈建立最大的阿拉伯语播客网络，并将其最成功的英语节目翻译成现代标准阿拉伯语，供中东和北非的听众使用。 iHeartMedia 使用 ElevenLabs 上的配音和语音克隆来为《Before Breakfast》、《Tech Stuff》和《Math and Magic》等节目配音。",
+        "1 × 将 100,000 小时的目录自动翻译成现代标准阿拉伯语 播客在过去 10 到 15 年中在美国不断增长，iHeartMedia 现在在世界各地也看到了同样的增长。其中东团队使用阿拉伯语声音、制作人和故事创作原创内容，还翻译 iHeartMedia 的英语节目，以便观众能够听到。",
+        "然而，这种增长水平并非没有挑战。阿拉伯语有多种方言，iHeartMedia 选择与 ElevenLabs 合作。该公司对供应商进行了大约 100,000 小时英语播客内容目录的评估，很少有技术可以在这种规模上发挥作用。 ElevenLabs 在评估期间开始与 iHeartMedia 合作，并对我们的英语到阿拉伯语翻译的进展持开放态度。",
+        "第一个翻译后的剧集带有修订说明，iHeartMedia 与 ElevenLabs 前沿部署的工程团队合作，提高了所有阿拉伯语翻译的语言准确性标准。",
+        "iHeartMedia 多哈翻译主管拥有阿拉伯语言研究博士学位，她每周都会与 ElevenLabs 团队会面。她对语气、节奏、语调和文化措辞的审查指导了 ElevenLabs 如何调整配音输出。这项工作提高了每个人的整体翻译准确性。",
+        "团队添加了新的共享跟踪器、风格指南、术语表、脚本审批步骤和逐个节目的最终确定工作流程。自第一批以来，周转时间和效率显着提高。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 联系销售人员 了解更多 在此页面上"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "IHeartMedia Localizes Podcasts Into Arabic With ElevenLabs",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/iheartmedia",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "IHeartMedia Localizes Podcasts Into Arabic With ElevenLabs"
+      },
+      "raw": {
+        "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
+        "url": "https://elevenlabs.io/blog/iheartmedia",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:19:01.602Z"
+      }
+    },
+    {
+      "id": "sig-7d57a09fb3",
+      "title": "Mark Mildenberger 加入 Vercel 担任首席法务官",
+      "oneLiner": "当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+      "summary": {
+        "oneSentence": "当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+        "bullets": [
+          "当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+          "法务在赢得这种信任方面发挥着核心作用，今天我们欢迎马克·米尔登伯格 (Mark Mildenberger) 担任我们的首席法务官，领导我们的团队。",
+          "法律团队的行动速度与我们的客户一样快 Mark 在 AWS 工作了 14 年多后加入我们，他看到 AWS 的季度收入从不足 10 亿美元增长到 460 亿美元。",
+          "他将商业法律团队从几名律师组建为支持销售和营销的全球组织，然后领导 AWS 全球数据中心建设背后的法律团队。最近，作为首席法律顾问，他负责管理 21 个国家的 500 多名法律专业人士。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+        "法务在赢得这种信任方面发挥着核心作用，今天我们欢迎马克·米尔登伯格 (Mark Mildenberger) 担任我们的首席法务官，领导我们的团队。",
+        "法律团队的行动速度与我们的客户一样快 Mark 在 AWS 工作了 14 年多后加入我们，他看到 AWS 的季度收入从不足 10 亿美元增长到 460 亿美元。",
+        "他将商业法律团队从几名律师组建为支持销售和营销的全球组织，然后领导 AWS 全球数据中心建设背后的法律团队。最近，作为首席法律顾问，他负责管理 21 个国家的 500 多名法律专业人士。",
+        "我看到公司从尝试云到在云上运行整个业务，我发现代理的出现甚至更快。开发人员已经将它们部署在 Vercel 上。我来到这里是为了建立一支与客户一样快速行动的法律团队，以便他们可以放心地将代理交付生产。",
+        "像产品一样构建 Legal，Mark 投资于工具，以便团队可以快速从 Legal 获得答案并继续交付。他有一句台词：“永远不要妨碍。我们就是道路。”",
+        "他还看到了高速增长如何改变公司在销售、产品和实体基础设施方面面临的风险。他知道在问题到来之前要解决哪些问题。",
+        "当代理代表您行事时，您想知道它可以做什么、接触了哪些数据以及谁负责。我们对我们自己的代理商也提出同样的问题。我们的法律工作是快速、清晰地回答这些问题，以便我们都能发货。",
+        "加入我们 如果您想与 Mark 以及 Vercel 的其他人一起工作，请查看我们的空缺职位。"
+      ],
+      "highlights": [
+        "当我们的客户在 Vercel 上运行代理时，他们信任我们提供的软件可以代表他们编写代码、调用模型并采取行动。",
+        "法务在赢得这种信任方面发挥着核心作用，今天我们欢迎马克·米尔登伯格 (Mark Mildenberger) 担任我们的首席法务官，领导我们的团队。",
+        "法律团队的行动速度与我们的客户一样快 Mark 在 AWS 工作了 14 年多后加入我们，他看到 AWS 的季度收入从不足 10 亿美元增长到 460 亿美元。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Mark Mildenberger joins Vercel as Chief Legal Officer"
+      },
+      "raw": {
+        "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+        "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+        "fetched": true,
+        "savedAt": "2026-12-17T04:19:07.949Z"
+      }
+    },
+    {
+      "id": "sig-bbae6dbfdc",
+      "title": "Vercel Sandbox 在公共测试版中添加了托管 GitHub 访问",
+      "oneLiner": "Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 GitHub 令牌或构建您自己的 GitHub 应用程序。使用它来构建编码代理、自动",
+      "summary": {
+        "oneSentence": "Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 GitHub 令牌或构建您自己的 GitHub 应用程序。使用它来构建编码代理、自动",
+        "bullets": [
+          "Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 GitHub 令牌或构建您自己的 GitHub 应用程序。使用它来构建编码代理、自动化存储库维护或运行软件工厂，并将 GitHub 访问范围限定在每个沙箱内。将您的"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 GitHub 令牌或构建您自己的 GitHub 应用程序。使用它来构建编码代理、自动",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 GitHub 令牌或构建您自己的 GitHub 应用程序。使用它来构建编码代理、自动化存储库维护或运行软件工厂，并将 GitHub 访问范围限定在每个沙箱内。将您的 GitHub 帐户连接到 Vercel 并确保 Vercel GitHub 应用程序有权访问存储库。然后，从本地结账中，使用 Vercel Sandbox CLI 运行以下命令：CLI 使用您连接的 GitHub 帐户检测并克隆存储库。默认情况下，它请求推送分支、打开拉取请求以及阅读和评论问题的权限。要指定存储库、允许的操作和 GitHub 帐户，请将 acme/widgets 替换为您的存储库，并将 @github-username 替换为您的 GitHub 用户名：您可以使用 SDK 配置相同的访问权限：GitHub 令牌保留在沙箱之外。出口防火墙对允许的 GitHub 请求进行身份验证，团队所有者可以对沙箱可以访问的存储库和操作设置项目范围的限制。在您的项目中，打开沙箱 > 策略 > 授予以查看每个沙箱的访问权限。团队所有者可以在那里更改其权限。任何有权访问该项目的人都可以连接到其沙箱并使用其 GitHub 权限。在 GitHub 凭证文档中了解更多信息。阅读更多"
+      ],
+      "highlights": [
+        "Vercel Sandbox 现在在公共测试版中支持托管 GitHub 访问。使用已克隆的私有存储库启动沙箱，然后让代理推送分支并打开拉取请求，而无需提供 Gi"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Sandbox adds managed GitHub access in public beta",
+      "originalLang": "en",
+      "date": "2026-12-16",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Sandbox adds managed GitHub access in public beta"
+      },
+      "raw": {
+        "title": "Vercel Sandbox adds managed GitHub access in public beta",
+        "url": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta",
+        "fetched": false,
+        "savedAt": "2026-12-17T04:19:09.376Z"
       }
     },
     {
@@ -6646,7 +7478,7 @@
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "fetched": true,
         "savedAt": "2026-12-07T05:46:24.844Z",
-        "retranslatedAt": "2026-12-16T10:49:59.876Z"
+        "retranslatedAt": "2026-12-17T04:19:10.628Z"
       }
     },
     {
@@ -16791,7 +17623,7 @@
         "このたび、Vercelの日本法人代表に就任いたしました花尾和成です。私は20年以上IT業界に身を置き、そのうち10年以上は、開発者が開発そのものに集中できるようにするプロダクトに携わってまいりました。この経験を活かし、日本の開発者の皆さまと、その先にあるビジネスの価値を最大化することに貢献してまいります。",
         "Vercelには、CEOのギシェルモ・ラウチを筆頭に、日本を好きなメンバーが数多くいます。こうした仲間の後押しを受けながら素晴らしいチームをつくり、Vercelが日本市場にとってかけがえのない存在となることを目指します。そして究極的には、直接的にも間接的にも、Vercelが日本のあらゆる場所で使われている世界を実現したいと考えています。",
         "ここからは、私（Nick Bogaty, CRO）が聞き手を務めた花尾へのインタビューをお届けします。日本市場にどのような可能性を感じているのか、Vercelへの入社を決めた理由とあわせて伺いました。",
-        "Copy link to heading Vercelが日本でさらに成長できるとお考えなのは、なぜですか？ 日本のソフトウェア開発は、まさに転換期を迎えています。日本には革新的な企業が多く、高い技術力を持つ開発者の皆さまが活躍されています。一方で、多くの企業では既存のシステムが複雑になり、最先端のAIの導入がなかなか進んでいません。その結果、AIを十分に活用できていないケースもあります。",
+        "Vercelが日本でさらに成長できるとお考えなのは、なぜですか？ 日本のソフトウェア開発は、まさに転換期を迎えています。日本には革新的な企業が多く、高い技術力を持つ開発者の皆さまが活躍されています。一方で、多くの企業では既存のシステムが複雑になり、最先端のAIの導入がなかなか進んでいません。その結果、AIを十分に活用できていないケースもあります。",
         "日本企業がAIのポテンシャルを引き出すには、AIを試す段階から本番運用へ進む必要があります。Vercelは、その一歩を後押しできると考えています。AIアプリケーションを大規模に、安全かつ安定して、効率よく運用できるよう支える。これはまさに、Vercelが強みを発揮できる領域です。",
         "そして、AIにかかるコストをどう管理するか、どんなルールで運用するか、セキュリティをどう確保するか。いまやどれも技術部門だけでなく、経営陣にとっても優先課題です。最近お会いした経営幹部の方々も、こうした課題に取り組んでいると口をそろえておっしゃっていました。この点でも、Vercelは日本企業の力になれると考えています。"
       ],
@@ -16826,7 +17658,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-16T10:50:00.787Z"
+        "retranslatedAt": "2026-12-17T04:19:11.513Z"
       }
     },
     {
@@ -31157,7 +31989,7 @@
         "url": "https://cursor.com/changelog/voice-chat",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:06.689Z",
-        "retranslatedAt": "2026-12-16T10:50:01.862Z"
+        "retranslatedAt": "2026-12-17T04:19:12.616Z"
       }
     },
     {
@@ -32276,7 +33108,7 @@
         "url": "https://cursor.com/changelog/build-live-apps",
         "fetched": true,
         "savedAt": "2026-11-08T03:54:30.136Z",
-        "retranslatedAt": "2026-12-16T10:50:02.992Z"
+        "retranslatedAt": "2026-12-17T04:19:13.760Z"
       }
     },
     {
@@ -34608,1109 +35440,6 @@
         "url": "https://vercel.com/changelog/vercel-cli-now-diagnoses-setup-problems-with-vercel-doctor",
         "fetched": true,
         "savedAt": "2026-11-09T04:08:14.050Z"
-      }
-    },
-    {
-      "id": "sig-d9f477ed4c",
-      "title": "现在可以使用 vercel.toml 配置项目 - Vercel",
-      "oneLiner": "Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注释并且具有更扁平的结构。",
-      "summary": {
-        "oneSentence": "Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注释并且具有更扁平的结构。",
-        "bullets": [
-          "Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注释并且具有更扁平的结构。",
-          "所有项目现在都可以使用 vercel.toml 。仅使用一个项目配置文件：vercel.toml、vercel.json 或 vercel.ts。",
-          "vercel.toml 1 \"$schema\" = \"https://openapi.vercel.sh/vercel.json\" 2 3 # NextJS 前端 4 [ services.frontend ] 5 root = \"frontend/\" 6 7 # FastAPI 后端 8 [ services.bac"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注释并且具有更扁平的结构。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注释并且具有更扁平的结构。",
-        "所有项目现在都可以使用 vercel.toml 。仅使用一个项目配置文件：vercel.toml、vercel.json 或 vercel.ts。",
-        "vercel.toml 1 \"$schema\" = \"https://openapi.vercel.sh/vercel.json\" 2 3 # NextJS 前端 4 [ services.frontend ] 5 root = \"frontend/\" 6 7 # FastAPI 后端 8 [ services.backend ] 9 root = \"backend/\" 10 入口点 = \"main:app\" 11 12 [ [ rewrites ] ] 13 source = \"/api/(.*)\" 14 目的地 = { service = \"backend\" } 15 16 [[重写] ] 17 源 = \"/(.*)\" 18 目的地 = { service = \"frontend\" } 19 阅读文档。"
-      ],
-      "highlights": [
-        "Vercel 现在支持 vercel.toml，它允许您使用 TOML 配置格式来配置您的项目。支持与 vercel.json 中相同的所有配置属性，但它支持注",
-        "所有项目现在都可以使用 vercel.toml 。仅使用一个项目配置文件：vercel.toml、vercel.json 或 vercel.ts。",
-        "vercel.toml 1 \"$schema\" = \"https://openapi.vercel.sh/vercel.json\" 2 3 # NextJS 前"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Projects can now be configured with vercel.toml - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Projects can now be configured with vercel.toml - Vercel"
-      },
-      "raw": {
-        "title": "Projects can now be configured with vercel.toml",
-        "url": "https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:56:55.480Z"
-      }
-    },
-    {
-      "id": "sig-9a0861c2e6",
-      "title": "Vercel MCP 现在支持客户端 ID 元数据文档 - Vercel",
-      "oneLiner": "任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核每个客户端及其重定向 URI 并将其列入白名单，列表中未列出的任何内容都会被拒绝",
-      "summary": {
-        "oneSentence": "任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核每个客户端及其重定向 URI 并将其列入白名单，列表中未列出的任何内容都会被拒绝",
-        "bullets": [
-          "任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核每个客户端及其重定向 URI 并将其列入白名单，列表中未列出的任何内容都会被拒绝。",
-          "为了进行连接，客户端会发布客户端 ID 元数据文档 (CIMD)，这是在其自己的域上描述它的 JSON 文件，并使用该文件的 HTTPS URL 作为其 OAuth client_id 。这遵循 MCP 授权规范，现在建议使用 CIMD 而不是动态客户端注册。",
-          "由于 Vercel 尚未审查这些客户端，因此同意屏幕会显示每个客户端的来源：其名称、徽标以及为其元数据文档提供服务的主机名，例如“Claude Code by claude.ai”。 CIMD 客户端不会获得 Vercel 验证徽章，因此主机名是您批准时信任的主机名。",
-          "已在 Vercel 注册的应用程序保持不变。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核每个客户端及其重定向 URI 并将其列入白名单，列表中未列出的任何内容都会被拒绝",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/vercel-mcp-now-supports-client-id-metadata-documents"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核每个客户端及其重定向 URI 并将其列入白名单，列表中未列出的任何内容都会被拒绝。",
-        "为了进行连接，客户端会发布客户端 ID 元数据文档 (CIMD)，这是在其自己的域上描述它的 JSON 文件，并使用该文件的 HTTPS URL 作为其 OAuth client_id 。这遵循 MCP 授权规范，现在建议使用 CIMD 而不是动态客户端注册。",
-        "由于 Vercel 尚未审查这些客户端，因此同意屏幕会显示每个客户端的来源：其名称、徽标以及为其元数据文档提供服务的主机名，例如“Claude Code by claude.ai”。 CIMD 客户端不会获得 Vercel 验证徽章，因此主机名是您批准时信任的主机名。",
-        "已在 Vercel 注册的应用程序保持不变。",
-        "阅读 Vercel MCP 文档以连接您的客户端。"
-      ],
-      "highlights": [
-        "任何 MCP 客户端现在都可以请求连接到 Vercel MCP。您仍然登录并批准每个连接，但客户端不再需要先由 Vercel 审核。此前，Vercel 手动审核",
-        "为了进行连接，客户端会发布客户端 ID 元数据文档 (CIMD)，这是在其自己的域上描述它的 JSON 文件，并使用该文件的 HTTPS URL 作为其 OAu",
-        "由于 Vercel 尚未审查这些客户端，因此同意屏幕会显示每个客户端的来源：其名称、徽标以及为其元数据文档提供服务的主机名，例如“Claude Code by "
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel MCP now supports Client ID Metadata Documents - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/vercel-mcp-now-supports-client-id-metadata-documents",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel MCP now supports Client ID Metadata Documents - Vercel"
-      },
-      "raw": {
-        "title": "Vercel MCP now supports Client ID Metadata Documents",
-        "url": "https://vercel.com/changelog/vercel-mcp-now-supports-client-id-metadata-documents",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:00.886Z"
-      }
-    },
-    {
-      "id": "sig-6fd6ad7938",
-      "title": "用更大的错误赏金奖励防御者",
-      "oneLiner": "OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。",
-      "summary": {
-        "oneSentence": "OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。",
-        "bullets": [
-          "OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。"
-      ],
-      "highlights": [
-        "OpenAI 正在提高安全漏洞赏金奖励，并为独立安全研究人员引入报告质量、忠诚度和优先活动奖金。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Rewarding defenders with bigger bug bounties",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Rewarding defenders with bigger bug bounties"
-      },
-      "raw": {
-        "title": "Rewarding defenders with bigger bug bounties",
-        "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-        "fetched": false,
-        "savedAt": "2026-11-03T04:57:02.083Z"
-      }
-    },
-    {
-      "id": "sig-262cfa35f4",
-      "title": "准备下一次安全冲刺以强化 OpenAI",
-      "oneLiner": "OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。",
-      "summary": {
-        "oneSentence": "OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。",
-        "bullets": [
-          "OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。"
-      ],
-      "highlights": [
-        "OpenAI 正在与 Cathedral Systems 一起准备下一次内部安全冲刺，以使用 AI 测试和加强其防御能力。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Preparing our next security sprint to harden OpenAI",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Preparing our next security sprint to harden OpenAI"
-      },
-      "raw": {
-        "title": "Preparing our next security sprint to harden OpenAI",
-        "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-        "fetched": false,
-        "savedAt": "2026-11-03T04:57:03.279Z"
-      }
-    },
-    {
-      "id": "sig-b810030289",
-      "title": "我们于 2026 年 10 月公布的最新 AI 新闻",
-      "oneLiner": "以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-      "summary": {
-        "oneSentence": "以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-        "bullets": [
-          "以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-          "您的浏览器不支持音频元素。",
-          "10 月，我们发布了新的 AI 工具来帮助您工作、保持安全和学习。我们引入了 Gemini 4 Argon 来执行复杂任务，引入 Genie 4 来构建交互式模拟，并更新了 Android 来阻止复杂的诈骗。您还可以使用我们新的 SynthID 检测器来验证内容是否是 AI 生成的。这些更新旨在使技术对您的日常项目、个",
-          "20 多年来，我们投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。为了让您及时了解我们的进展，我们定期汇总 Google 的最新人工智能新闻。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google AI 官网发布：以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-        "您的浏览器不支持音频元素。",
-        "10 月，我们发布了新的 AI 工具来帮助您工作、保持安全和学习。我们引入了 Gemini 4 Argon 来执行复杂任务，引入 Genie 4 来构建交互式模拟，并更新了 Android 来阻止复杂的诈骗。您还可以使用我们新的 SynthID 检测器来验证内容是否是 AI 生成的。这些更新旨在使技术对您的日常项目、个人安全和创意爱好更有帮助。",
-        "20 多年来，我们投资于机器学习和人工智能研究、工具和基础设施，以打造让更多人的日常生活变得更美好的产品。 Google 的团队正在研究如何释放人工智能在医疗保健、危机应对和教育等广泛领域的优势。为了让您及时了解我们的进展，我们定期汇总 Google 的最新人工智能新闻。",
-        "以下是我们 10 月份发布的一些人工智能公告的回顾。",
-        "10 月份，我们在全球发布了一种前沿模型，并在两周后宣布了下一个模型，这凸显了我们对人工智能创新的承诺。在向开发人员、企业、科学家和消费者推出 Gemini 4 Argon（一种前沿推理模型）后，我们发布了 Gemini 4 Carbon，这是我们迄今为止最强大的长期工程和网络安全防御模型。碳说明了我们在加强安全护栏的同时推​​动前沿发展的步伐。 10 月份的其他地方，我们推出了 Genie 4，用于通过原生音频进行实时交互式世界模拟，通过 Google Fitbit Edge 推出了我们最智能的健身追踪器，打破了量子计算领域 20 年的瓶颈，等等。",
-        "今天让 Gemini 4 Argon 投入工作，看看前沿领域的 Gemini 4 下一步会发生什么。经过早期安全测试，Gemini 4 Argon 在全球范围内推出，用于跨 Google AI Studio、Gemini API、Google Cloud、搜索和 Gemini 应用程序的复杂编码、财务分析和法律工作流程，同时还通过 Gemini 4 Argon for Robotics 为物理世界推理提供支持。两周后，我们发布了 Gemini 4 Carbon，这是我们迄今为止最强大的型号，具有最先进的网络安全和长期能力，这展示了我们推动前沿发展的速度有多快。正如我们对 Argon 所做的那样，我们正在采取审慎的方法来推出：Carbon 目前正在通过 Fairwind 计划与美国政府和一部​​分值得信赖的网络防御者进行预发布测试，同时我们会完善安全护栏并扩大合作伙伴测试，然后再向开发人员、企业和消费者更广泛地发布。",
-        "与 Genie 4 一起进入实时互动世界。 Genie 4 为实时交互模拟带来了前所未有的真实感、先进的物理学、逼真的人体运动和原生音频。您可以使用自然语言引导场景的展开。 Genie 4 提高了我们为机器人和 AI 代理创建安全训练环境的能力，这是迈向 AGI 的关键一步。探索 Google DeepMind 博客上的演示。",
-        "在世界各地更轻松地验证人工智能生成的内容。我们已经使用 SynthID 对超过 1800 亿张图像和视频以及 240,000 年的音频添加了水印，我们正在全球范围内以英语扩展 SynthID Detector，以便任何人都可以检查图像、视频或音频剪辑是否是由 AI 生成的。除了搜索、Chrome 和 Gemini 应用程序中每天定期处理超过一百万个请求的内置验证工具之外，SynthID Detector 还可以识别来自 OpenAI、NVIDIA、Kakao 和 Apple 等行业合作伙伴的 AI 内容。",
-        "借助新的 Android 保护措施，防范移动诈骗。 Google 和 Google Messages 中基于人工智能的电话诈骗检测每月已标记出超过 500 万个可疑的诈骗电话和短信。现在，Android 在 Google Messages 中引入了一种可选的增强保护模式，该模式使用 Private AI Compute 和我们最新的云 Gemini 模型来捕获复杂的对话诈骗，并搭配扩展的聊天警报以及更强大的呼叫转发和屏幕共享防御。"
-      ],
-      "highlights": [
-        "以下是我们 10 月份以来一些最大的人工智能更新的回顾，其中包括 Gemini 4 Argon 和 Carbon，以及我们新的世界模型 Genie 4。",
-        "您的浏览器不支持音频元素。",
-        "10 月，我们发布了新的 AI 工具来帮助您工作、保持安全和学习。我们引入了 Gemini 4 Argon 来执行复杂任务，引入 Genie 4 来构建交互式模"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "The latest AI news we announced in October 2026",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google AI",
-        "author": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-        "home": "https://blog.google/technology/ai/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "The latest AI news we announced in October 2026"
-      },
-      "raw": {
-        "title": "The latest AI news we announced in October 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:11.349Z"
-      }
-    },
-    {
-      "id": "sig-553410a0ec",
-      "title": "Vercel MCP 现在将部署呈现为交互式卡 - Vercel",
-      "oneLiner": "Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-      "summary": {
-        "oneSentence": "Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-        "bullets": [
-          "Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-          "该卡显示实时部署状态、构建日志以及源和提交详细信息，一旦部署 URL 准备就绪，就会显示“访问”按钮。您可以将日志发送到聊天中以使用模型进行调试，或者打开全屏视图以在卡片下方阅读它们。对于链接到多个项目的存储库，项目列表可让您在它们之间进行切换。",
-          "该卡是 Vercel MCP 的第一个 MCP 应用程序，基于 MCP 应用程序扩展构建。不支持应用程序的客户端会收到部署状态、预览 URL 并以文本形式提交。 open_deployments 工具通过环境过滤按项目、存储库或提交查找部署。 ChatGPT 通过其连接器设置连接到 Vercel MCP。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-        "该卡显示实时部署状态、构建日志以及源和提交详细信息，一旦部署 URL 准备就绪，就会显示“访问”按钮。您可以将日志发送到聊天中以使用模型进行调试，或者打开全屏视图以在卡片下方阅读它们。对于链接到多个项目的存储库，项目列表可让您在它们之间进行切换。",
-        "该卡是 Vercel MCP 的第一个 MCP 应用程序，基于 MCP 应用程序扩展构建。不支持应用程序的客户端会收到部署状态、预览 URL 并以文本形式提交。 open_deployments 工具通过环境过滤按项目、存储库或提交查找部署。 ChatGPT 通过其连接器设置连接到 Vercel MCP。"
-      ],
-      "highlights": [
-        "Vercel MCP 现在可以将您的部署显示为 ChatGPT 和其他支持 MCP 应用程序的聊天客户端中的交互式卡。",
-        "该卡显示实时部署状态、构建日志以及源和提交详细信息，一旦部署 URL 准备就绪，就会显示“访问”按钮。您可以将日志发送到聊天中以使用模型进行调试，或者打开全屏视",
-        "该卡是 Vercel MCP 的第一个 MCP 应用程序，基于 MCP 应用程序扩展构建。不支持应用程序的客户端会收到部署状态、预览 URL 并以文本形式提交。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel MCP now renders deployments as an interactive card - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel MCP now renders deployments as an interactive card - Vercel"
-      },
-      "raw": {
-        "title": "Vercel MCP now renders deployments as an interactive card",
-        "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:13.830Z"
-      }
-    },
-    {
-      "id": "sig-6fcdcf1823",
-      "title": "重新设计的标志资源管理器更容易覆盖共享 - Vercel",
-      "oneLiner": "Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共享它们。",
-      "summary": {
-        "oneSentence": "Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共享它们。",
-        "bullets": [
-          "Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共享它们。",
-          "资源管理器界面经过重新设计，可以共同定位覆盖、分支推荐和任何相关操作。",
-          "每当分支设置了覆盖时，就会通过对话框向访问部署的队友推荐它们。",
-          "Flags Explorer 适用于所有计划。阅读文档以开始使用。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共享它们。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/flags-explorer-redesigned-for-easier-override-sharing"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共享它们。",
-        "资源管理器界面经过重新设计，可以共同定位覆盖、分支推荐和任何相关操作。",
-        "每当分支设置了覆盖时，就会通过对话框向访问部署的队友推荐它们。",
-        "Flags Explorer 适用于所有计划。阅读文档以开始使用。"
-      ],
-      "highlights": [
-        "Flags Explorer 是 Vercel 工具栏中的一个工具，您可以在其中查看哪些功能标志在您端处于活动状态，并通过为分支设置或通过 URL 与您的团队共",
-        "资源管理器界面经过重新设计，可以共同定位覆盖、分支推荐和任何相关操作。",
-        "每当分支设置了覆盖时，就会通过对话框向访问部署的队友推荐它们。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Flags Explorer redesigned for easier override sharing - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/flags-explorer-redesigned-for-easier-override-sharing",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Flags Explorer redesigned for easier override sharing - Vercel"
-      },
-      "raw": {
-        "title": "Flags Explorer redesigned for easier override sharing",
-        "url": "https://vercel.com/changelog/flags-explorer-redesigned-for-easier-override-sharing",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:19.086Z"
-      }
-    },
-    {
-      "id": "sig-06dd68e009",
-      "title": "带驱动器的 Vercel 沙盒现在启动速度提高了 2.4 倍 - Vercel",
-      "oneLiner": "安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-      "summary": {
-        "oneSentence": "安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-        "bullets": [
-          "安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-          "加速会自动应用于每个使用 Drives 的沙箱，无需升级 SDK 或更改配置。定价保持不变。",
-          "请参阅 Vercel Drives 文档了解更多信息。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/vercel-sandbox-with-drives-now-starts-up-to-2-4x-faster"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-        "加速会自动应用于每个使用 Drives 的沙箱，无需升级 SDK 或更改配置。定价保持不变。",
-        "请参阅 Vercel Drives 文档了解更多信息。"
-      ],
-      "highlights": [
-        "安装驱动器的 Vercel 沙箱现在启动速度更快。中位创建时间从 1.7 秒下降到 0.7 秒，p95 从 2.2 秒下降到 1.6 秒。",
-        "加速会自动应用于每个使用 Drives 的沙箱，无需升级 SDK 或更改配置。定价保持不变。",
-        "请参阅 Vercel Drives 文档了解更多信息。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel Sandbox with Drives now starts up to 2.4x faster - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/vercel-sandbox-with-drives-now-starts-up-to-2-4x-faster",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel Sandbox with Drives now starts up to 2.4x faster - Vercel"
-      },
-      "raw": {
-        "title": "Vercel Sandbox with Drives now starts up to 2.4x faster",
-        "url": "https://vercel.com/changelog/vercel-sandbox-with-drives-now-starts-up-to-2-4x-faster",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:22.475Z"
-      }
-    },
-    {
-      "id": "sig-c9352982d2",
-      "title": "评估另一个项目的 Vercel Flags，无需共享 SDK 密钥。 - 韦尔塞尔",
-      "oneLiner": "项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-      "summary": {
-        "oneSentence": "项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-        "bullets": [
-          "项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-          "以前，在项目之间共享标志需要将服务器 SDK 密钥复制到环境变量中并手动管理。连接的项目使用其部署的身份进行身份验证。对于本地开发，vercel env pull 检索项目的 OIDC 令牌。",
-          "从项目“标志”部分下的“连接”页面或使用 CLI 中的 vercel 标志连接来管理访问。连接授予跨所有环境的只读访问权限。消费者部署确定标志环境（生产部署评估生产标志）。",
-          "在使用者应用程序中，使用源项目的 ID 创建一个适配器。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/evaluate-vercel-flags-from-another-project-without-sharing-sdk-keys"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-        "以前，在项目之间共享标志需要将服务器 SDK 密钥复制到环境变量中并手动管理。连接的项目使用其部署的身份进行身份验证。对于本地开发，vercel env pull 检索项目的 OIDC 令牌。",
-        "从项目“标志”部分下的“连接”页面或使用 CLI 中的 vercel 标志连接来管理访问。连接授予跨所有环境的只读访问权限。消费者部署确定标志环境（生产部署评估生产标志）。",
-        "在使用者应用程序中，使用源项目的 ID 创建一个适配器。",
-        "flags.ts 1 从 'flags/next' 导入 { flag } ； 2 从 '@flags-sdk/vercel' 导入 { createVercelAdapter } ； 3 4 const shareFlagsAdapter = createVercelAdapter({ 5 projectId: 'prj_source', 6 }); 7 8 导出 const newCheckout = flag <boolean> ({ 9 key : 'new-checkout' , 10 defaultValue : false , 11 适配器 : sharedFlagsAdapter ( ) , 12 } ) ;评估连接的源项目中定义的标志。",
-        "无需重新部署即可撤销访问权限。",
-        "项目连接适用于所有计划，并且在直接使用核心库时需要 @flags-sdk/vercel 1.6.0 或更高版本，或者 @vercel/flags-core 1.11.0 或更高版本。从 CLI 管理连接需要 Vercel CLI 63.0.0 或更高版本。",
-        "在 Vercel Flags 文档中了解更多信息"
-      ],
-      "highlights": [
-        "项目连接允许应用程序评估同一团队内另一个 Vercel 项目中定义的标志，而无需管理 SDK 密钥。",
-        "以前，在项目之间共享标志需要将服务器 SDK 密钥复制到环境变量中并手动管理。连接的项目使用其部署的身份进行身份验证。对于本地开发，vercel env pul",
-        "从项目“标志”部分下的“连接”页面或使用 CLI 中的 vercel 标志连接来管理访问。连接授予跨所有环境的只读访问权限。消费者部署确定标志环境（生产部署评估"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Evaluate Vercel Flags from another project without sharing SDK keys. - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/evaluate-vercel-flags-from-another-project-without-sharing-sdk-keys",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Evaluate Vercel Flags from another project without sharing SDK keys. - Vercel"
-      },
-      "raw": {
-        "title": "Evaluate Vercel Flags from another project without sharing SDK keys.",
-        "url": "https://vercel.com/changelog/evaluate-vercel-flags-from-another-project-without-sharing-sdk-keys",
-        "fetched": true,
-        "savedAt": "2026-11-03T04:57:30.630Z"
-      }
-    },
-    {
-      "id": "sig-de4cf53f9d",
-      "title": "在 OpenAI 上扩展 Git",
-      "oneLiner": "OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。",
-      "summary": {
-        "oneSentence": "OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。",
-        "bullets": [
-          "OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/scaling-git-at-openai"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。"
-      ],
-      "highlights": [
-        "OpenAI 如何构建 Pando，这是一个与 Git 兼容的后端，专为 Codex 实现的开发规模而设计。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Scaling Git at OpenAI",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/scaling-git-at-openai",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Scaling Git at OpenAI"
-      },
-      "raw": {
-        "title": "Scaling Git at OpenAI",
-        "url": "https://openai.com/index/scaling-git-at-openai",
-        "fetched": false,
-        "savedAt": "2026-11-09T04:08:16.072Z"
-      }
-    },
-    {
-      "id": "sig-19244c7aa2",
-      "title": "电网保护者计划简介",
-      "oneLiner": "OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。",
-      "summary": {
-        "oneSentence": "OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。",
-        "bullets": [
-          "OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/grid-protectors-program"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。"
-      ],
-      "highlights": [
-        "OpenAI 的电网保护者计划将与公用事业公司合作，帮助未来的计算园区支持电网可靠性并保护消费者的电力成本。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing the Grid Protectors Program",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/grid-protectors-program",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing the Grid Protectors Program"
-      },
-      "raw": {
-        "title": "Introducing the Grid Protectors Program",
-        "url": "https://openai.com/index/grid-protectors-program",
-        "fetched": false,
-        "savedAt": "2026-11-09T04:08:18.376Z"
-      }
-    },
-    {
-      "id": "sig-d55ea9394e",
-      "title": "我们如何将 Hello Kitty® 和朋友们带到Figma | Figma 博客",
-      "oneLiner": "自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-      "summary": {
-        "oneSentence": "自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-        "bullets": [
-          "自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-          "三丽鸥的旗舰角色 Hello Kitty 50 多年来一直是全球文化偶像。她于 1974 年诞生，并于 1975 年在一个小型乙烯基零钱包上首次亮相。多年来，其他熟悉的角色陆续出现，如今，三丽鸥更广阔的宇宙包括超过 450 个角色。",
-          "在 Sanrio®（Hello Kitty® 和 Friends 背后的公司），nakayoku 是一种指导理念。这种精神大致可以翻译为“每个人都和睦相处”，其根源在于这样一种信念：没有人能够在孤立中茁壮成长，分享快乐可以拉近人们的距离。 Figma 也秉持着同样的精神。 Figma 一直都是多人游戏，从浏览器中第一个",
-          "以下是我们今天推出的所有内容，旨在将团队和代理以及他们使用的设计、代码和环境引入 Figma 的全栈创意画布。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/hello-kitty-and-friends-in-figma/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-        "三丽鸥的旗舰角色 Hello Kitty 50 多年来一直是全球文化偶像。她于 1974 年诞生，并于 1975 年在一个小型乙烯基零钱包上首次亮相。多年来，其他熟悉的角色陆续出现，如今，三丽鸥更广阔的宇宙包括超过 450 个角色。",
-        "在 Sanrio®（Hello Kitty® 和 Friends 背后的公司），nakayoku 是一种指导理念。这种精神大致可以翻译为“每个人都和睦相处”，其根源在于这样一种信念：没有人能够在孤立中茁壮成长，分享快乐可以拉近人们的距离。 Figma 也秉持着同样的精神。 Figma 一直都是多人游戏，从浏览器中第一个共享光标到现在在画布上使用代码进行设计设计以及画布上的代码层今天，代码层进入了公开测试版。现在，团队可以在画布上探索和构建由代码支持的原型。",
-        "以下是我们今天推出的所有内容，旨在将团队和代理以及他们使用的设计、代码和环境引入 Figma 的全栈创意画布。",
-        "Figma 社区体验主管 Jordan Scott 表示：“我们看到了三丽鸥将人们聚集在一起的方式与我们的工作方式之间的有机联系。”三丽鸥的角色将世界各地的粉丝联系在一起，这种团结感延伸到了角色本身，Hello Kitty® 成为了更大的朋友圈的一部分。 “Hello Kitty 更强大，因为她被所有角色包围着，”乔丹说。 “在 Figma 中，我们的工作变得更好，因为我们都在文件中，一起协作。”",
-        "Sanrio 精心设计的角色背后对细节的关注也很适合 Figma 的设计师社区。这就是为什么我们与 Sanrio 合作，将友谊和游戏带入 FigJam 及其他领域。从 11 月 1 日开始的一周内，Hello Kitty 和朋友们将与您一起参加 FigJam，您可以从 12 个 Sanrio 角色中选择一位来加入您的头脑风暴。庆祝活动还包括 11 月 6 日至 8 日在纽约市举办的免费快闪活动以纪念 Hello Kitty 的生日，以及世界各地的社区聚会。",
-        "要将 Hello Kitty 和朋友们介绍到您的画布上，只需单击工具栏中的 Hello Kitty 标志性蝴蝶结图标（如上图所示）来选择一个角色。每个角色都有自己的主题，因此您的光标、纸胶带和便利贴会发生变化以匹配。",
-        "FigJam 一直是朋友和同事可以聚集在一起通过音乐、创意邮票和表情符号等功能表达自己（及其反馈）的地方，使其成为 Hello Kitty 和 Friends 的完美家园。让每个角色在板上安顿下来需要花费很多心思，欢迎他们的团队得到了一些老朋友的帮助：FigPals 为 FigPals 找到一个永远的家向我们心爱的 FigPals 致敬，并以一种令人惊讶的方式让他们永远保持亲密关系。",
-        "→ 单击选择窗口中的角色即可更改其姿势。",
-        "→ 从您的社区个人资料中显示您最喜欢的三个角色中释放以 Sanrio® 为主题的五彩纸屑。"
-      ],
-      "highlights": [
-        "自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同",
-        "三丽鸥的旗舰角色 Hello Kitty 50 多年来一直是全球文化偶像。她于 1974 年诞生，并于 1975 年在一个小型乙烯基零钱包上首次亮相。多年来，其",
-        "在 Sanrio®（Hello Kitty® 和 Friends 背后的公司），nakayoku 是一种指导理念。这种精神大致可以翻译为“每个人都和睦相处”，其"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "How We Brought Hello Kitty® And Friends to Figma | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/hello-kitty-and-friends-in-figma/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "How We Brought Hello Kitty® And Friends to Figma | Figma Blog"
-      },
-      "raw": {
-        "title": "How we brought Hello Kitty® and Friends to Figma",
-        "url": "https://www.figma.com/blog/hello-kitty-and-friends-in-figma/",
-        "fetched": true,
-        "savedAt": "2026-11-09T04:08:28.180Z"
-      }
-    },
-    {
-      "id": "sig-2343b5e050",
-      "title": "Figma 和 Sanrio® 庆祝 Hello Kitty® 以及与朋友一起制作东西的乐趣 | Figma 博客",
-      "oneLiner": "为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-      "summary": {
-        "oneSentence": "为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-        "bullets": [
-          "为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-          "Figma（全栈创意画布）和 Sanrio®（流行文化偶像 Hello Kitty® 背后的全球生活方式品牌）携手庆祝一个简单的理念：与朋友一起让事情变得更好。从 11 月 1 日（Hello Kitty 的生日）开始的一周内，三丽鸥的角色们在 FigJam（Figma 的在线白板）中找到了归宿，用于协作，为头脑风暴、",
-          "这标志着三丽鸥首次与 Figma 整合，在团队精神和想象力比以往任何时候都更加重要的时代到来。两家公司对社区有着共同的承诺：Figma 是互联网上最具创意的社区之一，而 Hello Kitty 和 Friends 则以友谊为中心，互相支持，并在代际间传播善意。两人都相信最好的工作是一起完成的，并且有足够的发挥空间。",
-          "Figma 首席营销官 Nairi Hourdajian 表示：“Figma 是一个协作和表达的场所，为每个想法和将其变为现实所需的各种工具提供了空间。三丽鸥深受喜爱的角色在 Figma 中会感到宾至如归，周围的社区也同样关心工艺和创造力。” “这次合作有点怀旧，但很有趣，并提醒我们，有朋友在身边，制作东西会变得更好。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/figma-and-sanrio-celebrate-hello-kitty-and-friends/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-        "Figma（全栈创意画布）和 Sanrio®（流行文化偶像 Hello Kitty® 背后的全球生活方式品牌）携手庆祝一个简单的理念：与朋友一起让事情变得更好。从 11 月 1 日（Hello Kitty 的生日）开始的一周内，三丽鸥的角色们在 FigJam（Figma 的在线白板）中找到了归宿，用于协作，为头脑风暴、小组项目以及介于两者之间的一切带来了一点卡哇伊色彩。 11 月 6 日至 8 日，派对将移师线下，在纽约市举办主题照相亭和免费快闪店，提供限量版礼物和惊喜。",
-        "这标志着三丽鸥首次与 Figma 整合，在团队精神和想象力比以往任何时候都更加重要的时代到来。两家公司对社区有着共同的承诺：Figma 是互联网上最具创意的社区之一，而 Hello Kitty 和 Friends 则以友谊为中心，互相支持，并在代际间传播善意。两人都相信最好的工作是一起完成的，并且有足够的发挥空间。",
-        "Figma 首席营销官 Nairi Hourdajian 表示：“Figma 是一个协作和表达的场所，为每个想法和将其变为现实所需的各种工具提供了空间。三丽鸥深受喜爱的角色在 Figma 中会感到宾至如归，周围的社区也同样关心工艺和创造力。” “这次合作有点怀旧，但很有趣，并提醒我们，有朋友在身边，制作东西会变得更好。”",
-        "Sanrio, Inc. 首席品牌官 Jill Koch 表示：“Hello Kitty 和朋友们一直致力于友谊、创造力以及将人们聚集在一起。我们与 Figma 的合作将这种精神带入了一个与我们一样热爱创造力和自我表达的社区。我们很高兴看到人们如何将自己喜欢的角色融入到自己的作品中，与他人建立联系，并为创作过程带来更多乐趣。”",
-        "以下是如何参与下周的乐趣：",
-        "FigJam 是一个在线白板，朋友们可以在这里聚在一起工作或娱乐，从破冰活动和贺卡到团队会议和聚会计划。截至 11 月 8 日，您可以从 FigJam 中的 12 个 Sanrio 好友中进行选择，包括 Hello Kitty、Pochacco™、My Melody™、Kuromi™、Cinnamoroll™、Pompompurin™ 等。选择一个角色，通过超可爱的光标、主题纸胶带、彩色便签和照相亭自拍框来改变 FigJam 体验。继续即兴创作，发现更多 Hello Kitty 和朋友们的惊喜。",
-        "Figma 的设计师与 Sanrio 密切合作，将每个角色的调色板和个性融入到产品中 我们如何将 Hello Kitty® 和朋友们带入 Figma 自 1974 年 Hello Kitty® 首次登上世界舞台以来，她和她的朋友们通过团结精神和贴心设计将一代又一代的粉丝联系在一起。以下是我们对工艺和社区的共同热爱如何塑造我们与 Sanrio® 在 FigJam 和世界各地的合作。",
-        "Hello Kitty 和朋友们也加入了 Figma 社区，创意人士可以在这里相互交流并分享他们的作品，包括设计模板、技能，甚至游戏。在一周内，您可以通过展示您最喜欢的三个角色并选择三丽鸥主题背景来个性化您的社区个人资料。浏览社区，在新的 Sanrio 游乐场文件中查找 FigJam 提示和技巧，设计着色书页面，并使用可爱的 Figma 幻灯片模板为您的下一次演示带来微笑。",
-        "这场庆祝活动在现实生活中令人感动。周末，Figma 和 Sanrio 将在纽约联合广场附近为 Hello Kitty 举办一场公共派对。在绿色的 Hello Kitty and Friends 卡车上享用值得刷屏的抹茶或草莓牛奶，然后前往车内收集神秘人物钥匙扣并在魅力吧定制它，然后与您的新朋友合影留念。还有更多派对礼品等待着您，包括每天为前 150 名参观者提供的限量版运动衫和补丁。"
-      ],
-      "highlights": [
-        "为了庆祝 Hello Kitty® 的生日，Hello Kitty® 和朋友们将搬进 FigJam，并在纽约举办一场派对。",
-        "Figma（全栈创意画布）和 Sanrio®（流行文化偶像 Hello Kitty® 背后的全球生活方式品牌）携手庆祝一个简单的理念：与朋友一起让事情变得更好。",
-        "这标志着三丽鸥首次与 Figma 整合，在团队精神和想象力比以往任何时候都更加重要的时代到来。两家公司对社区有着共同的承诺：Figma 是互联网上最具创意的社区"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Figma and Sanrio® Celebrate Hello Kitty® and the Joy of Making Things With Friends | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/figma-and-sanrio-celebrate-hello-kitty-and-friends/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Figma and Sanrio® Celebrate Hello Kitty® and the Joy of Making Things With Friends | Figma Blog"
-      },
-      "raw": {
-        "title": "Figma and Sanrio® celebrate Hello Kitty® and the joy of making things with friends",
-        "url": "https://www.figma.com/blog/figma-and-sanrio-celebrate-hello-kitty-and-friends/",
-        "fetched": true,
-        "savedAt": "2026-11-09T04:08:41.641Z"
-      }
-    },
-    {
-      "id": "sig-42299793b6",
-      "title": "Vercel 安全审查简介",
-      "oneLiner": "今天，我们将推出 Vercel 安全审查的公开测试版。",
-      "summary": {
-        "oneSentence": "今天，我们将推出 Vercel 安全审查的公开测试版。",
-        "bullets": [
-          "今天，我们将推出 Vercel 安全审查的公开测试版。",
-          "安全审查是 Vercel Agent 中的一项新功能，与代码审查和调查一样。启用后，它会在每次推送到团队连接的 GitHub 存储库时扫描漏洞。",
-          "结果显示为拉取请求的评论，列在安全仪表板中，并可通过 CLI 获取。经您许可，Vercel Agent 还可以验证并推送修复结果。",
-          "将链接复制到标题 工作原理 安全审查由 GitHub 推送事件触发，包括直接推送到您的生产分支。在 monorepos 中，评论范围仅限于项目的根目录。它的工作原理如下："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：今天，我们将推出 Vercel 安全审查的公开测试版。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/vercel-security-review"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "今天，我们将推出 Vercel 安全审查的公开测试版。",
-        "安全审查是 Vercel Agent 中的一项新功能，与代码审查和调查一样。启用后，它会在每次推送到团队连接的 GitHub 存储库时扫描漏洞。",
-        "结果显示为拉取请求的评论，列在安全仪表板中，并可通过 CLI 获取。经您许可，Vercel Agent 还可以验证并推送修复结果。",
-        "将链接复制到标题 工作原理 安全审查由 GitHub 推送事件触发，包括直接推送到您的生产分支。在 monorepos 中，评论范围仅限于项目的根目录。它的工作原理如下：",
-        "您将代码推送到连接到 Vercel 项目的 GitHub 存储库。",
-        "一旦推送落地，安全审查就会扫描更改的代码是否存在漏洞，例如缺少授权检查或暴露的秘密。",
-        "结果将发布到安全仪表板。在私有和内部存储库上，安全审查还添加了对提交的 GitHub 检查以及对拉取请求的评论。",
-        "您可以通过单击仪表板中的“使用 Vercel Agent 修复”来修复结果，或使用 CLI 提取结果并让您自己的编码代理实施更改。",
-        "当后续安全审查不再检测到某个发现时，它会在仪表板中标记为不再检测到，并且 GitHub 评论将关闭。",
-        "每篇评论都会将推送与基础进行比较，并仅涵盖更改的内容。对于部署，基础是分支之前的部署，因此代理会根据已运行的内容检查更改。由于它仅扫描差异，因此安全审查可在几秒钟内完成，并且可以在每个预览和生产部署上运行。"
-      ],
-      "highlights": [
-        "今天，我们将推出 Vercel 安全审查的公开测试版。",
-        "安全审查是 Vercel Agent 中的一项新功能，与代码审查和调查一样。启用后，它会在每次推送到团队连接的 GitHub 存储库时扫描漏洞。",
-        "结果显示为拉取请求的评论，列在安全仪表板中，并可通过 CLI 获取。经您许可，Vercel Agent 还可以验证并推送修复结果。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing Vercel Security Review",
-      "originalLang": "en",
-      "date": "2026-11-02",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/vercel-security-review",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing Vercel Security Review"
-      },
-      "raw": {
-        "title": "Introducing Vercel Security Review",
-        "url": "https://vercel.com/blog/vercel-security-review",
-        "fetched": true,
-        "savedAt": "2026-11-09T04:08:50.396Z"
       }
     }
   ]
