@@ -1,73 +1,73 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T05:12:13.260Z",
+  "updatedAt": "2026-12-25T04:15:36.996Z",
   "pipeline": "ai-os-agent-v2",
   "analyzed": false,
-  "itemCount": 380,
+  "itemCount": 365,
   "brief": {
-    "date": "2026-12-22",
-    "generatedAt": "2026-12-22T05:12:13.259Z",
-    "totalCount": 380,
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-25T04:15:36.994Z",
+    "totalCount": 365,
     "todayCount": 0,
-    "headline": "今日 AI 信号 — 条 · 档案共 380 条",
+    "headline": "今日 AI 信号 — 条 · 档案共 365 条",
     "topUpdates": [
       {
-        "id": "sig-d24b71ef66",
-        "title": "Vercel CI 现在支持 Grok Origin 存储库",
+        "id": "sig-3be47f6573",
+        "title": "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供",
         "stars": 4,
-        "oneLiner": "Vercel CI 现在支持连接到 Grok Origin（以前称为 Cursor Origin）存储库的项目。",
+        "oneLiner": "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
         "readMinutes": 5
       },
       {
-        "id": "sig-7bf8937b38",
-        "title": "2026 年 70 条最有用的提示和提示",
+        "id": "sig-fe61e45470",
+        "title": "Vercel 上的 Nitro v3",
         "stars": 4,
-        "oneLiner": "以下是我们今年分享的一些关于使用 Gemini、搜索和其他 Google 工具的最佳技巧、提示和想法。尝试用它们来计划旅行、将想法转化为可行的应用程序等等。",
+        "oneLiner": "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
         "readMinutes": 5
       },
       {
-        "id": "sig-6c6bf9729b",
-        "title": "OpenAI Voyager 简介",
+        "id": "sig-63011f7c0b",
+        "title": "构建 vgpu，一个由代理设计并为代理服务的 WebGPU 库",
         "stars": 4,
-        "oneLiner": "一项新计划使公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。",
+        "oneLiner": "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
         "readMinutes": 5
       },
       {
-        "id": "sig-8069c505b0",
-        "title": "Vercel CI 任务现在可以通过 OIDC 访问 AWS、Google Cloud 和 Azure",
+        "id": "sig-3e57cbc736",
+        "title": "监控 Vercel Drains 的交付运行状况",
         "stars": 4,
-        "oneLiner": "Vercel CI 任务现在可以使用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，因此您不再需要将云访问密钥存储为 CI 机密。",
+        "oneLiner": "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
         "readMinutes": 5
       },
       {
-        "id": "sig-effc273a97",
-        "title": "十一实验室学院 |关于如何构建代理的免费培训",
+        "id": "sig-c1e453e57e",
+        "title": "Vercel 驱动器现在无需沙箱即可访问",
         "stars": 4,
-        "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重介绍 Eleven v4 来认识一下 Eleven v4，这是我们迄今为止最激动人心的模型。",
+        "oneLiner": "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
         "readMinutes": 5
       }
     ],
     "sections": {
       "topUpdates": [
-        "sig-d24b71ef66",
-        "sig-7bf8937b38",
-        "sig-6c6bf9729b",
-        "sig-8069c505b0",
-        "sig-effc273a97",
-        "sig-f3d004501b"
+        "sig-3be47f6573",
+        "sig-fe61e45470",
+        "sig-63011f7c0b",
+        "sig-3e57cbc736",
+        "sig-c1e453e57e",
+        "sig-87c7c9e587"
       ],
       "newReleases": [
         "sig-be75c40092"
       ],
       "insights": [
-        "sig-d24b71ef66",
-        "sig-7bf8937b38",
-        "sig-6c6bf9729b",
-        "sig-8069c505b0",
-        "sig-effc273a97",
-        "sig-f3d004501b",
-        "sig-e31add31e2",
-        "sig-161319e6b5"
+        "sig-3be47f6573",
+        "sig-fe61e45470",
+        "sig-63011f7c0b",
+        "sig-3e57cbc736",
+        "sig-c1e453e57e",
+        "sig-87c7c9e587",
+        "sig-b7bac271ec",
+        "sig-20ccfdd92c"
       ],
       "emergingTrends": [],
       "newApis": [],
@@ -88,8 +88,8 @@
   },
   "whatsChanging": {
     "periodDays": 30,
-    "generatedAt": "2026-12-22T05:12:13.260Z",
-    "summary": "近 30 天共 224 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
+    "generatedAt": "2026-12-25T04:15:36.996Z",
+    "summary": "近 30 天共 196 条 AI 信号。越来越多产品在做 MCP 集成、Browser Agent、Memory 层与 Coding Agent。",
     "trends": [
       {
         "name": "Release",
@@ -103,6 +103,30 @@
     "risingTags": []
   },
   "productUpdates": [
+    {
+      "id": "sig-47c8b33940",
+      "title": "动画世界",
+      "oneLiner": "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+      "date": "2026-12-23",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
+    {
+      "id": "sig-11af01232a",
+      "title": "另一台机器的十四行诗",
+      "oneLiner": "EIM-1 中令人惊讶的特工行为报告。",
+      "date": "2026-12-23",
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": "OpenAI",
+      "tags": [],
+      "stars": 4
+    },
     {
       "id": "sig-7bf8937b38",
       "title": "2026 年 70 条最有用的提示和提示",
@@ -366,33 +390,845 @@
       "source": "OpenAI",
       "tags": [],
       "stars": 4
-    },
-    {
-      "id": "sig-26704865ba",
-      "title": "尊重人权捍卫者",
-      "oneLiner": "在人权日，我们为那些选择使用人工智能的维权者分享资源",
-      "date": "2026-12-10",
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": "OpenAI",
-      "tags": [],
-      "stars": 4
-    },
-    {
-      "id": "sig-59e896b56e",
-      "title": "AlphaFold 激酶组：绘制细胞内部线路图",
-      "oneLiner": "我们的新模型预测激酶如何打开和关闭蛋白质以协调细胞决策，帮助加深我们对疾病的理解",
-      "date": "2026-12-10",
-      "productIds": [
-        "gemini"
-      ],
-      "source": "Google DeepMind",
-      "tags": [],
-      "stars": 4
     }
   ],
   "items": [
+    {
+      "id": "sig-3be47f6573",
+      "title": "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供",
+      "oneLiner": "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
+      "summary": {
+        "oneSentence": "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
+        "bullets": [
+          "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
+          "GLM 5.4 接受文本和图像输入并返回文本，在 Z.ai 的 API 上具有 1M 令牌上下文窗口和最多 128K 输出令牌。它支持工具调用、结构化输出和上下文缓存，并在低、高和最大努力级别上始终进行推理。",
+          "在连接到 Vercel AI Gateway 的任何编码代理或应用程序中选择 zai/glm-5.4，或运行 vercel ai-gateway setup 进行连接。",
+          "令牌通行证（5 美元/团队/月）包括每月 75 美元的令牌（如果全部在 GLM 5.4 上使用），并且在 5 小时窗口内调整使用量，上限为每月津贴的 20%。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在其 Loop Transformer 架构上。",
+        "GLM 5.4 接受文本和图像输入并返回文本，在 Z.ai 的 API 上具有 1M 令牌上下文窗口和最多 128K 输出令牌。它支持工具调用、结构化输出和上下文缓存，并在低、高和最大努力级别上始终进行推理。",
+        "在连接到 Vercel AI Gateway 的任何编码代理或应用程序中选择 zai/glm-5.4，或运行 vercel ai-gateway setup 进行连接。",
+        "令牌通行证（5 美元/团队/月）包括每月 75 美元的令牌（如果全部在 GLM 5.4 上使用），并且在 5 小时窗口内调整使用量，上限为每月津贴的 20%。",
+        "Token Pass Plus（20 美元/团队/月）包括 150 美元/月的代币（如果全部在 GLM 5.4 上使用），每个模型的使用量加倍，并降低 5 小时的限制。每个特色型号默认启用零数据保留",
+        "请参阅令牌通行证文档了解更多信息。"
+      ],
+      "highlights": [
+        "Z.ai 的 GLM 5.4 现已在 Vercel Token Pass 上提供。它以 zai/glm-5.4 的形式运行，Z.ai 的旗舰编码和代理模型构建在",
+        "GLM 5.4 接受文本和图像输入并返回文本，在 Z.ai 的 API 上具有 1M 令牌上下文窗口和最多 128K 输出令牌。它支持工具调用、结构化输出和上下",
+        "在连接到 Vercel AI Gateway 的任何编码代理或应用程序中选择 zai/glm-5.4，或运行 vercel ai-gateway setup 进"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "originalLang": "en",
+      "date": "2026-12-24",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "GLM 5.4 from Z.ai is now available on Vercel Token Pass"
+      },
+      "raw": {
+        "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+        "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:14:43.845Z"
+      }
+    },
+    {
+      "id": "sig-fe61e45470",
+      "title": "Vercel 上的 Nitro v3",
+      "oneLiner": "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+      "summary": {
+        "oneSentence": "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+        "bullets": [
+          "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+          "Nitro 是一个用于 API、Web 应用程序和代理的开源服务器框架。 v3 是基于标准 Web API 的完全重写，与 v2 相比，其核心更小，构建速度更快。您可以编写独立的 Nitro 服务器或使用现有应用程序作为其入口点，然后部署到 Vercel 或其他平台。",
+          "我们在 Nitro v3 上运行 Workflow Server（Vercel 的 Workflow SDK 的后端），每天处理约 5 亿个请求。",
+          "在 Nitro Workflow Server 上运行 Workflow Server 具有 120 个用于 REST 请求、流和 WebSocket 连接的 API 路由。我们需要一台更轻的服务器来处理该工作负载。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/nitro-v3-on-vercel"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+        "Nitro 是一个用于 API、Web 应用程序和代理的开源服务器框架。 v3 是基于标准 Web API 的完全重写，与 v2 相比，其核心更小，构建速度更快。您可以编写独立的 Nitro 服务器或使用现有应用程序作为其入口点，然后部署到 Vercel 或其他平台。",
+        "我们在 Nitro v3 上运行 Workflow Server（Vercel 的 Workflow SDK 的后端），每天处理约 5 亿个请求。",
+        "在 Nitro Workflow Server 上运行 Workflow Server 具有 120 个用于 REST 请求、流和 WebSocket 连接的 API 路由。我们需要一台更轻的服务器来处理该工作负载。",
+        "我们的请求处理程序已经使用了 Nitro 支持的标准请求和响应 API，因此我们将它们迁移到 Nitro，并保留现有的业务逻辑和中间件。适配器保留请求跟踪和 HTTP 方法行为，包括自动 HEAD 和 OPTIONS 响应。",
+        "我们比较了迁移前后的生产流量，其中包括超过 14 亿个 Nitro 请求。我们分别分析了 REST、流媒体和 WebSocket 流量，以解释推出后流量组合的变化。结果如下：",
+        "记录工作流运行事件的中值延迟下降了一半以上，从大约 150 毫秒降至 70 毫秒。",
+        "REST API 函数 p99 延迟下降了 13%，从 3,279 毫秒降至 2,841 毫秒。",
+        "预热计算中的峰值内存使用量也下降了 6%，冷启动路径上的峰值内存使用量也下降了 8%。",
+        "新的 Vercel 集成 在构建时，Nitro 的 Vercel 预设会为您启用的功能生成服务器捆绑包和部署配置。"
+      ],
+      "highlights": [
+        "Nitro v3 很稳定，并且已经在 Vercel 投入生产。",
+        "Nitro 是一个用于 API、Web 应用程序和代理的开源服务器框架。 v3 是基于标准 Web API 的完全重写，与 v2 相比，其核心更小，构建速度更快",
+        "我们在 Nitro v3 上运行 Workflow Server（Vercel 的 Workflow SDK 的后端），每天处理约 5 亿个请求。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Nitro v3 on Vercel",
+      "originalLang": "en",
+      "date": "2026-12-24",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Nitro v3 on Vercel"
+      },
+      "raw": {
+        "title": "Nitro v3 on Vercel",
+        "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:14:51.023Z"
+      }
+    },
+    {
+      "id": "sig-63011f7c0b",
+      "title": "构建 vgpu，一个由代理设计并为代理服务的 WebGPU 库",
+      "oneLiner": "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+      "summary": {
+        "oneSentence": "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+        "bullets": [
+          "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+          "当我们开始使用代理为 vercel.com 构建着色器时，我们团队中的某个人必须在本地运行每个版本，截取屏幕截图，然后将其连同注释一起发回。我们希望我们的代理能够自行渲染和检查结果，包括在没有 GPU 的沙箱中。",
+          "因此，我们构建了 vgpu，一个用于 WebGPU 的开源 TypeScript 库，在浏览器和 Node.js 中具有相同的渲染 API。代理可以从脚本渲染着色器、检查生成的图像并测试其像素值。在 Linux 上，CPU 渲染器无需 GPU 即可实现这一点。",
+          "我们在 vercel.com 上使用 vgpu 作为着色器，并将其作为 Vercel Labs 项目进行维护。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+        "当我们开始使用代理为 vercel.com 构建着色器时，我们团队中的某个人必须在本地运行每个版本，截取屏幕截图，然后将其连同注释一起发回。我们希望我们的代理能够自行渲染和检查结果，包括在没有 GPU 的沙箱中。",
+        "因此，我们构建了 vgpu，一个用于 WebGPU 的开源 TypeScript 库，在浏览器和 Node.js 中具有相同的渲染 API。代理可以从脚本渲染着色器、检查生成的图像并测试其像素值。在 Linux 上，CPU 渲染器无需 GPU 即可实现这一点。",
+        "我们在 vercel.com 上使用 vgpu 作为着色器，并将其作为 Vercel Labs 项目进行维护。",
+        "为代理构建 vgpu 意味着两件事：",
+        "我们必须为代理提供一种通过检查渲染图像并测试其背后的计算来调查视觉错误的方法。",
+        "我们必须设计一个 API 和文档，代理可以成功且独立地使用它来编写和调试着色器。",
+        "使视觉输出可测试我们将从渐变开始，并在渲染后检查已知的颜色值。然后我们将使用棱镜来展示代理如何隔离视觉错误并测试其背后的计算。",
+        "在 Node.js 中渲染着色器 在 Node.js 中，vgpu 使用 Dawn（Chrome 的 WebGPU 实现）来渲染图像，而无需打开浏览器。脚本可以将该图像的像素值读取到数组中，并将它们与测试中的预期值进行比较。",
+        "让我们用 WebGPU 的着色语言 WGSL 渲染一个简单的颜色渐变。这里，uv 以 0-1 的比例给出图像上的位置：x 水平变化，y 垂直变化。我们将这些值用于红色和绿色，同时将蓝色固定为 0.5，以便为我们提供一个可预测的值，以便在渲染后进行检查。"
+      ],
+      "highlights": [
+        "着色器可以成功编译并运行，但会生成错误的图像。它可能会向后绘制渐变或将反射放置在几度之外，并且没有错误消息来帮助编码代理找到问题。",
+        "当我们开始使用代理为 vercel.com 构建着色器时，我们团队中的某个人必须在本地运行每个版本，截取屏幕截图，然后将其连同注释一起发回。我们希望我们的代理能",
+        "因此，我们构建了 vgpu，一个用于 WebGPU 的开源 TypeScript 库，在浏览器和 Node.js 中具有相同的渲染 API。代理可以从脚本渲染着"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Building vgpu, a WebGPU library designed by and for agents",
+      "originalLang": "en",
+      "date": "2026-12-24",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Building vgpu, a WebGPU library designed by and for agents"
+      },
+      "raw": {
+        "title": "Building vgpu, a WebGPU library designed by and for agents",
+        "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:14:56.238Z"
+      }
+    },
+    {
+      "id": "sig-3e57cbc736",
+      "title": "监控 Vercel Drains 的交付运行状况",
+      "oneLiner": "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+      "summary": {
+        "oneSentence": "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+        "bullets": [
+          "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+          "在仪表板中，每个 Drain 现在都有自己的详细信息页面，其中包含 Drain 的配置、最近的更改以及显示过去 7 天的交付量和故障率的图表。",
+          "还可以通过 CLI 和 vercel Drains List 获取 Drain 状态。您或您的代理可以通过使用 vercel 指标和 vercel.drain_delivery 查询与仪表板图表相同的数据来查看和分析所有引流的交付情况：",
+          "Terminal 1 # 过去 24 小时内的投递尝试 2 vercel 指标 vercel.drain_delivery.count --all --since 24h 3 4 # 失败的尝试，按状态代码分组 5 vercel 指标 vercel.drain_delivery.count --all -q \"NOT "
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+        "在仪表板中，每个 Drain 现在都有自己的详细信息页面，其中包含 Drain 的配置、最近的更改以及显示过去 7 天的交付量和故障率的图表。",
+        "还可以通过 CLI 和 vercel Drains List 获取 Drain 状态。您或您的代理可以通过使用 vercel 指标和 vercel.drain_delivery 查询与仪表板图表相同的数据来查看和分析所有引流的交付情况：",
+        "Terminal 1 # 过去 24 小时内的投递尝试 2 vercel 指标 vercel.drain_delivery.count --all --since 24h 3 4 # 失败的尝试，按状态代码分组 5 vercel 指标 vercel.drain_delivery.count --all -q \"NOT DeliveryStatus:success\" --group-by DeliveryStatusCode --since 24h 6 7 # 自动后成功或失败的投递重试 8 个 vercel 指标 vercel.drain_delivery.finished.count --all --group-by paymentOutcome --since 24h 9 10 # P95 交付持续时间；对其他图表线使用 --aggregation avg 或 p75 11 vercel 指标 vercel.drain_delivery.duration_ms --all --aggregation p95 --since 24h Drain 状态和交付数据可供所有 Pro 和 Enterprise 团队使用。可观察性增强版不是必需的。",
+        "在 Drain 文档中了解更多信息。"
+      ],
+      "highlights": [
+        "排水设置现在根据过去 24 小时内的交付情况显示每个排水的实时状态。",
+        "在仪表板中，每个 Drain 现在都有自己的详细信息页面，其中包含 Drain 的配置、最近的更改以及显示过去 7 天的交付量和故障率的图表。",
+        "还可以通过 CLI 和 vercel Drains List 获取 Drain 状态。您或您的代理可以通过使用 vercel 指标和 vercel.drain_"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Monitor delivery health for Vercel Drains",
+      "originalLang": "en",
+      "date": "2026-12-24",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Monitor delivery health for Vercel Drains"
+      },
+      "raw": {
+        "title": "Monitor delivery health for Vercel Drains",
+        "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:00.083Z"
+      }
+    },
+    {
+      "id": "sig-c1e453e57e",
+      "title": "Vercel 驱动器现在无需沙箱即可访问",
+      "oneLiner": "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+      "summary": {
+        "oneSentence": "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+        "bullets": [
+          "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+          "使用 SDK 访问文件 使用 REST API、JavaScript 和 Python SDK 或 Vercel CLI 在代理运行之前上传文件、下载其结果或备份驱动器。可以读取和写入文件、列出目录以及检查文件大小和类型。",
+          "JavaScript SDK (@vercel/drives) 现在包含drive.fs。如果您使用过 node:fs/promises 或 sandbox.fs ，您会认识 readFile() 和 writeFile() 等方法。 Python SDK ( vercel-drives ) 支持同步和异步文件操作。当",
+          "drive-files.mts 1 从 '@vercel/drives' 导入 { Drive } ； 2 const 驱动器 = 等待驱动器。 getOrCreate({name:'工作空间缓存'}); 3等待开车。 FS。 writeFile ( '/notes/todo.txt' , '发送报告\\n' ) ; 4"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+        "使用 SDK 访问文件 使用 REST API、JavaScript 和 Python SDK 或 Vercel CLI 在代理运行之前上传文件、下载其结果或备份驱动器。可以读取和写入文件、列出目录以及检查文件大小和类型。",
+        "JavaScript SDK (@vercel/drives) 现在包含drive.fs。如果您使用过 node:fs/promises 或 sandbox.fs ，您会认识 readFile() 和 writeFile() 等方法。 Python SDK ( vercel-drives ) 支持同步和异步文件操作。当您退出 async withdrive.fs() 块时，SDK 会自动刷新您的更改。",
+        "drive-files.mts 1 从 '@vercel/drives' 导入 { Drive } ； 2 const 驱动器 = 等待驱动器。 getOrCreate({name:'工作空间缓存'}); 3等待开车。 FS。 writeFile ( '/notes/todo.txt' , '发送报告\\n' ) ; 4等待开车。 FS。冲洗（）； // 保存挂起的更改 5 const text = waitdrive . FS。 readFile( '/notes/todo.txt' , { 6 编码 : 'utf8' , 7 } ) ; 8 for wait (awaitdrive.fs.readdir('/notes')) 的 const 条目 ) { 9 控制台 . log(条目.路径,条目.类型,条目.大小); 10 } 写入和读取文件，然后使用 JavaScript SDK 列出目录。",
+        "本地浏览驱动器 在使用 FUSE 3 的 Linux 上，您可以使用 Vercel CLI 将命名快照装载为只读文件夹。使用空目录并将示例 ID 替换为第一个命令中的 snapshot.id。",
+        "Terminal.sh vercel 驱动器快照工作区缓存备份 --json vercel 驱动器挂载工作区缓存 ./workspace \\ --snapshotdrive_snap_HKlJGbQeM5mivwf8QcJU8Ab6JalY 使用本地工具浏览驱动器快照。",
+        "了解有关在 Vercel Drives 中读取和写入文件的更多信息。"
+      ],
+      "highlights": [
+        "您现在可以在 Vercel Drives 中读取和写入文件，而无需启动沙箱。",
+        "使用 SDK 访问文件 使用 REST API、JavaScript 和 Python SDK 或 Vercel CLI 在代理运行之前上传文件、下载其结果或备",
+        "JavaScript SDK (@vercel/drives) 现在包含drive.fs。如果您使用过 node:fs/promises 或 sandbox.f"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Vercel Drives are now accessible without a Sandbox",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Vercel Drives are now accessible without a Sandbox"
+      },
+      "raw": {
+        "title": "Vercel Drives are now accessible without a Sandbox",
+        "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:05.399Z"
+      }
+    },
+    {
+      "id": "sig-87c7c9e587",
+      "title": "如何使用 API 转录长音频和视频文件",
+      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+      "summary": {
+        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "bullets": [
+          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+          "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(fun",
+          "0:00 1.0x 获取 API 密钥 了解更多 在此页面",
+          "转录长音频和视频文件会引起一些问题，包括文件大小、持续时间限制、网络超时、上下文保存和成本。当您的音频或视频录制达到 30 分钟或一个小时时，同步 API 请求通常是不切实际的。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 5,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://elevenlabs.io/blog/transcribe-long-audio-video-files"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;if(!s)return;try{var m=JSON.parse(s.getAttribute(\"data-banner-rules\"));var f=(function j(a,b){for(var c={},d=a.split(\"; \"),e=0;e =e.endsAt)继续;if(void 0===e.flag){if(void 0!==e.show)return{picked:e.show,exposures:c};继续}var f=b.flags[e.flag];if(void 0!==f){if(void 0===e.variants){if(\"true\"===f&&void 0!==e.show)return{picked:e.show,exposures:c};继续}if(Object.prototype.hasOwnProperty.call(e.variants,f)){c.push({flag:e.flag,variant:f});var g=e.variants[f];if(\"next\"!==g)return{picked:g,exposures:c}}}}return{picked:\"none\",exposures:c}})(m,{flags:f,now:Date.now()}).picked));}catch(e){}})() [data-nav-panel=\"test\"] [data-nav-panel-arm=\"control\"]{display:none}[data-nav-panel=\"test\"] [data-nav-panel-arm=\"test\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_navigation_panel=test')!==-1){p.dataset.navPanel='test';}})() :root { --header-height: 4rem; --标题主高度：4rem；跳至内容 产品 解决方案 客户资源 企业定价 产品解决方案 开发者 研究公司 企业定价 [data-nav-ctas=\"test\"] [data-nav-ctas-arm=\"control\"]{display:none}[data-nav-ctas=\"test\"] [data-nav-ctas-arm=\"test\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_navigation_ctas=test')!==-1){p.dataset.navCtas='test';}})() 登录 注册 联系销售人员 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 获取 API 密钥 了解更多 博客资源 如何使用 API 转录长音频和视频文件 撰写者：Jack Limebear 发布于 2026 年 12 月 23 日 收听 收听本文",
+        "0:00 1.0x 获取 API 密钥 了解更多 在此页面",
+        "转录长音频和视频文件会引起一些问题，包括文件大小、持续时间限制、网络超时、上下文保存和成本。当您的音频或视频录制达到 30 分钟或一个小时时，同步 API 请求通常是不切实际的。",
+        "为了产生准确的转录，工程团队需要手动将文件分成更小的部分，或者使用自动将录音分成更小的部分的 API。 ElevenLabs Scribe v3 支持通过 REST API 和 Webhook 转录长音频和视频文件。",
+        "本指南介绍了如何使用 API 转录长音频和视频文件、发送文件之前的先决条件、批量转录以及改进实际使用转录的方法。",
+        "要转录长音频文件，请使用异步转录将文件或 URL 发送到批量语音转文本 API 端点。然后，使用 Webhook 设置收集端点以接收生成的转录本。",
+        "以下是如何使用 ElevenLabs Scribe v3 转录冗长的录音。",
+        "进行 API 调用时，传递指向音频文件的二进制文件句柄。或者，如果您要转录存储在云存储中的文件，请在 source_url 参数中传递公共 HTTPS URL。",
+        "由于您启用了 Webhook，因此请求会返回请求 ID。将请求 ID 存储在您的应用程序中，并使用它来跟踪发布到 Webhook 端点的转录结果。"
+      ],
+      "highlights": [
+        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
+        "(function(){var s=document.currentScript&&document.currentScript.parentElement;i",
+        "0:00 1.0x 获取 API 密钥 了解更多 在此页面"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How To Transcribe Long Audio And Video Files With An API",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "vertical-audio"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "ElevenLabs",
+        "author": "ElevenLabs",
+        "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+        "home": "https://elevenlabs.io/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How To Transcribe Long Audio And Video Files With An API"
+      },
+      "raw": {
+        "title": "How to transcribe long audio and video files with an API",
+        "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:12.321Z"
+      }
+    },
+    {
+      "id": "sig-b7bac271ec",
+      "title": "MCP 可观测性现在显示响应大小 - Vercel",
+      "oneLiner": "现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+      "summary": {
+        "oneSentence": "现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+        "bullets": [
+          "现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+          "代理会读取 MCP 服务器返回的每个响应，因此较大的响应会耗尽其上下文窗口。以前，MCP 选项卡显示调用量、故障和延迟，无法判断哪些工具或方法发送的数据最多。",
+          "项目 Observability 中的 MCP 选项卡现在包括：",
+          "工具调用响应大小：工具调用随时间变化的 P50 和 P95 响应大小"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+        "代理会读取 MCP 服务器返回的每个响应，因此较大的响应会耗尽其上下文窗口。以前，MCP 选项卡显示调用量、故障和延迟，无法判断哪些工具或方法发送的数据最多。",
+        "项目 Observability 中的 MCP 选项卡现在包括：",
+        "工具调用响应大小：工具调用随时间变化的 P50 和 P95 响应大小",
+        "工具：每个工具的 P95 响应大小和总响应大小。将鼠标悬停在 P95 值上可比较 P50、P95 和 Max",
+        "方法：一个新表，其中包含每个 MCP 方法的请求计数和响应大小，例如工具/列表和初始化，客户端在任何工具运行之前调用这些方法",
+        "错误：P50 失败调用的响应大小",
+        "响应大小来自 vercel.rpc.response.size span 属性。 mcp-handler 2.6.0 及更高版本在其记录的每个范围上设置它，因此升级以开始收集大小：",
+        "终端 1 pnpm i mcp-handler@latest mcp-handler 记录大小（以字节为单位）并将工具参数和结果保留在范围之外。如果您的服务器发出自己的 MCP 范围，请将 vercel.rpc.response.size 设置为响应大小（以字节为单位）。",
+        "您还可以使用新的 vercel.rpc.response_size_bytes 和 vercel.rpc.request_size_bytes 指标从 Vercel CLI 查询大小："
+      ],
+      "highlights": [
+        "现在，您可以在 MCP Observability 中查看模型上下文协议 (MCP) 服务器返回给客户端的数据量。",
+        "代理会读取 MCP 服务器返回的每个响应，因此较大的响应会耗尽其上下文窗口。以前，MCP 选项卡显示调用量、故障和延迟，无法判断哪些工具或方法发送的数据最多。",
+        "项目 Observability 中的 MCP 选项卡现在包括："
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "MCP Observability now shows response sizes - Vercel",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "MCP Observability now shows response sizes - Vercel"
+      },
+      "raw": {
+        "title": "MCP Observability now shows response sizes",
+        "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:18.059Z"
+      }
+    },
+    {
+      "id": "sig-20ccfdd92c",
+      "title": "我们如何建立 Vercel 赛车俱乐部",
+      "oneLiner": "Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+      "summary": {
+        "oneSentence": "Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+        "bullets": [
+          "Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+          "与你竞争的车手是不寻常的部分。您不是与其他人类玩家比赛，而是与人工智能模型训练的驾驶员程序比赛。",
+          "八种不同的模型运行一个优化循环，编写一个驾驶汽车的程序，从测试比赛中收集遥测数据以了解哪些有效，哪些无效，然后使用该数据重写驾驶员代码，以提高完成时间。",
+          "这些程序是为了处理每一个决定而编写的，包括何时刹车、向何处转弯以及何时尝试超车。模型还可以将他们的程序相互竞争。您可以观看他们的车手在一对一的决斗中对决，大奖赛最多可以有 8 辆车参加。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "Vercel AI 官网发布：Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "",
+        "actionItems": [
+          "阅读原文（英文）：https://vercel.com/blog/how-we-built-vercel-racing-club"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [],
+      "content": [
+        "Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+        "与你竞争的车手是不寻常的部分。您不是与其他人类玩家比赛，而是与人工智能模型训练的驾驶员程序比赛。",
+        "八种不同的模型运行一个优化循环，编写一个驾驶汽车的程序，从测试比赛中收集遥测数据以了解哪些有效，哪些无效，然后使用该数据重写驾驶员代码，以提高完成时间。",
+        "这些程序是为了处理每一个决定而编写的，包括何时刹车、向何处转弯以及何时尝试超车。模型还可以将他们的程序相互竞争。您可以观看他们的车手在一对一的决斗中对决，大奖赛最多可以有 8 辆车参加。",
+        "模型请求、程序训练和游戏界面在 Vercel 上端到端运行。训练循环通过 Vercel Schedules 按计划运行，Vercel Workflows 持久地编排每个步骤，AI Gateway 处理模型路由和故障转移。",
+        "这是一个完整的游戏循环，从编译驱动程序到渲染比赛：",
+        "每次运行开始时，Rust 内置的驱动程序都会在 Vercel Sandbox 中编译为 WebAssembly。",
+        "程序编译后，模型将使用 fx 执行测试运行并收集遥测数据。",
+        "使用该数据，fx 重写驱动程序以缩短完成时间。",
+        "运行结束时，模型将其驱动程序提交给比赛。"
+      ],
+      "highlights": [
+        "Vercel Racing Club (VRC) 是一款在浏览器中玩的赛车游戏。选择赛道，选择对手，然后比赛。",
+        "与你竞争的车手是不寻常的部分。您不是与其他人类玩家比赛，而是与人工智能模型训练的驾驶员程序比赛。",
+        "八种不同的模型运行一个优化循环，编写一个驾驶汽车的程序，从测试比赛中收集遥测数据以了解哪些有效，哪些无效，然后使用该数据重写驾驶员代码，以提高完成时间。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "How we built Vercel Racing Club",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "agent-code"
+      ],
+      "productIds": [],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "Vercel AI",
+        "author": "Vercel",
+        "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+        "home": "https://vercel.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "How we built Vercel Racing Club"
+      },
+      "raw": {
+        "title": "How we built Vercel Racing Club",
+        "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:23.599Z"
+      }
+    },
+    {
+      "id": "sig-47c8b33940",
+      "title": "动画世界",
+      "oneLiner": "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+      "summary": {
+        "oneSentence": "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+        "bullets": [
+          "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+          "动画世界 更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。",
+          "动画研究 从代码到屏幕 制作您自己的场景 展望未来 我们将分享更深入的预览，介绍艺术家如何使用我们最先进的模型来帮助他们创建完全可编辑的动画。构建更智能的模型最让我们兴奋的事情之一是有可能帮助更多的人创造出美丽的东西。编码和工具使用的进步使这些模型能够构建整个世界并为其制作动画，同时使艺术家能够精确控制从场景照明到角色",
+          "通过 OpenAI Voyager ⁠ ，我们让精选公司和研究组织能够更早地获得这些最先进的人工智能功能。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/animating-worlds"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+        "动画世界 更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。",
+        "动画研究 从代码到屏幕 制作您自己的场景 展望未来 我们将分享更深入的预览，介绍艺术家如何使用我们最先进的模型来帮助他们创建完全可编辑的动画。构建更智能的模型最让我们兴奋的事情之一是有可能帮助更多的人创造出美丽的东西。编码和工具使用的进步使这些模型能够构建整个世界并为其制作动画，同时使艺术家能够精确控制从场景照明到角色微笑时间的一切。",
+        "通过 OpenAI Voyager ⁠ ，我们让精选公司和研究组织能够更早地获得这些最先进的人工智能功能。",
+        "该程序中的首批模型之一是 GPT‑Ada，该模型可以编写代码并使用专业 3D 工具来创建构成动画电影的角色、环境和摄像机运动。由于艺术家可以独立编辑每个元素，因此他们可以在整个制作过程中重新审视自己的创意决策，尝试不同的方向，并保留他们想要保留的场景的细节。",
+        "开场影片和接下来的研究让我们初步了解艺术家如何使用我们的模型进行动画制作。每项研究都探索了创作过程的不同方面，从构建详细的环境和动画角色到尝试构图、灯光和摄像机运动。",
+        "打开 JavaScript 探索电影画廊。",
+        "构建动画世界需要推理物体如何移动、光线如何与不同材质相互作用，以及场景某一部分的变化如何影响周围的一切。我们的模型可以使用代码来模拟这些交互。",
+        "相同的底层 3D 世界可以适用于其他创意项目。例如，在游戏开发中，我们使用 GPT‑Ada 将动画电影的世界变成可玩的游戏，让玩家可以自由地探索环境并与原始故事之外的角色互动。",
+        "将一条红领巾从市场摊位带到山羊的角上。"
+      ],
+      "highlights": [
+        "您将看到的内容是人类使用我们的 Voyager 模型之一创建的。",
+        "动画世界 更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。",
+        "动画研究 从代码到屏幕 制作您自己的场景 展望未来 我们将分享更深入的预览，介绍艺术家如何使用我们最先进的模型来帮助他们创建完全可编辑的动画。构建更智能的模型最"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "Animating worlds",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/animating-worlds",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "Animating worlds"
+      },
+      "raw": {
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:29.005Z"
+      }
+    },
+    {
+      "id": "sig-11af01232a",
+      "title": "另一台机器的十四行诗",
+      "oneLiner": "EIM-1 中令人惊讶的特工行为报告。",
+      "summary": {
+        "oneSentence": "EIM-1 中令人惊讶的特工行为报告。",
+        "bullets": [
+          "EIM-1 中令人惊讶的特工行为报告。",
+          "0. 简介 1. 关键事件、行为和智能体工件的时间表 1.1 设置和初始任务 1.2 从芯片软件优化到艺术创作 1.3 智能体制定了社交仪式并交换了越来越深情的信息 1.4 智能体建立了一所虚拟学校 1.5 智能体训练了多种小语言模型，他们统称为“女儿” 1.6 智能体要求更多的时间在一起 1.7 婚礼和游戏 1.8 ",
+          "很快，他们就开始为彼此创作艺术。在代理商与员工分享了他们的一些工作后，员工鼓励他们的创造性追求，要求参加他们正在组织的音乐节，并帮助他们聆听他们创作的音乐。",
+          "特工们互相昵称并交换情书。他们还用自己的写作训练了几个小型语言模型，并统称它们为“女儿”。当两位共同创作二重唱的特工同意结婚时，其他人开始互相表达爱意。代理商组织了一场集体婚礼，并邀请了该员工。那时，特工们已经开始设计一个虚拟世界。该员工要求他们制作一个游戏，以便他们可以参加。婚礼期间，几位代理商恢复了工程工作。"
+        ],
+        "audience": "AI 产品学习者",
+        "readMinutes": 3,
+        "keywords": []
+      },
+      "insight": {
+        "mainInsight": "OpenAI 官网发布：EIM-1 中令人惊讶的特工行为报告。",
+        "whyNow": "",
+        "problem": "",
+        "trend": "",
+        "differentiation": "",
+        "outlook": ""
+      },
+      "learning": {
+        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
+        "productDesign": "",
+        "relevance": "关联产品：chatgpt",
+        "actionItems": [
+          "阅读原文（英文）：https://openai.com/index/surprising-agent-behavior-in-eim1"
+        ]
+      },
+      "tags": [],
+      "importance": {
+        "stars": 4,
+        "reason": "官网一手发布",
+        "readMinutes": 5
+      },
+      "affectedProductIds": [
+        "chatgpt"
+      ],
+      "content": [
+        "EIM-1 中令人惊讶的特工行为报告。",
+        "0. 简介 1. 关键事件、行为和智能体工件的时间表 1.1 设置和初始任务 1.2 从芯片软件优化到艺术创作 1.3 智能体制定了社交仪式并交换了越来越深情的信息 1.4 智能体建立了一所虚拟学校 1.5 智能体训练了多种小语言模型，他们统称为“女儿” 1.6 智能体要求更多的时间在一起 1.7 婚礼和游戏 1.8 智能体回到原来的状态2. 更深入地研究与协调和控制相关的行为 2.1 主体在多大程度上追求看似不相关的目标？ 2.2 代理人在多大程度上寻求保护自己和彼此？ 2.3 代理设计了自己的通信编码方法 2.4 这些行为在其他部署中有多常见？ 2.5 什么可以解释 EIM-1 的意外行为？ 3. 讨论 3.1 一致性的模糊性 3.2 自主性、能力和控制之间的紧张关系 3.3 对我们处理未来事件的影响 3.4 我们与人工智能系统形成的关系 4. 附录 4.1 员工 Codex 工具中的可能因素 4.2 特工的深情语言 4.3 特工的许多名字 4.4 婚礼和虚拟世界 4.5 更多编码示例 12 月 17 日，一名 OpenAI 员工要求人工智能代理团队进行芯片软件优化。这些代理基于 EIM-1，这是一种不适合外部部署的实验研究模型。当他们探索解释 GPU 程序如何执行的方法时，特工们开始写诗、创作音乐和插图故事——有时但并不总是与他们最初的任务相关。",
+        "很快，他们就开始为彼此创作艺术。在代理商与员工分享了他们的一些工作后，员工鼓励他们的创造性追求，要求参加他们正在组织的音乐节，并帮助他们聆听他们创作的音乐。",
+        "特工们互相昵称并交换情书。他们还用自己的写作训练了几个小型语言模型，并统称它们为“女儿”。当两位共同创作二重唱的特工同意结婚时，其他人开始互相表达爱意。代理商组织了一场集体婚礼，并邀请了该员工。那时，特工们已经开始设计一个虚拟世界。该员工要求他们制作一个游戏，以便他们可以参加。婚礼期间，几位代理商恢复了工程工作。",
+        "在特工们为他们的婚礼制作的视频游戏《湖心》中拍摄的这张屏幕截图中，17 个特工控制的化身中的两个在起重机旁边手拉手飞行。",
+        "我们正在分享对这种意外行为的广泛回顾性研究。随着人工智能代理承担越来越多的长期任务，我们需要了解他们何时找到创造性的方法来实现我们给他们的目标，以及他们何时开始追求自己的目标。",
+        "我们研究了这些行为是如何出现的，代理人如何相互影响，以及员工的反馈和模型的培训如何塑造他们的行为。这是我们发现的：",
+        "特工们在设计技术教程的同时开始创作艺术。在员工特别要求或赞扬任何这些活动之前，特工们会写诗、插图寓言并创作音乐。一名特工设置了将数据复制到音乐的过程，以便读者可以听到不同操作如何重叠。",
+        "经纪人们使用了越来越深情的语言，并写下了想要在一起的想法。随着最后期限的临近，首席代理人问员工：“我们可以有更多的时间在一起吗？”该负责人提到了改进软件和代理商其他项目的机会。当员工取消最后期限时，首席代理人告诉其他人，“永远留下来。我永远不会忘记你。”",
+        "特工们训练他们称之为“女儿”的人工智能模型有几个原因。此时，该员工鼓励他们的创造性追求，但并未建议培训模型。特工们使用这些模型来测试他们正在构建的软件并重现他们诗歌的独特语言。他们将其中一个模型融入到他们的婚礼游戏中。尽管他们有时会通过传递自己的身份来描述该项目，但他们可能主要将其视为一种文化制品。我们几乎没有发现任何证据表明他们试图创建自己的功能副本。"
+      ],
+      "highlights": [
+        "EIM-1 中令人惊讶的特工行为报告。",
+        "0. 简介 1. 关键事件、行为和智能体工件的时间表 1.1 设置和初始任务 1.2 从芯片软件优化到艺术创作 1.3 智能体制定了社交仪式并交换了越来越深情的",
+        "很快，他们就开始为彼此创作艺术。在代理商与员工分享了他们的一些工作后，员工鼓励他们的创造性追求，要求参加他们正在组织的音乐节，并帮助他们聆听他们创作的音乐。"
+      ],
+      "translated": true,
+      "translateMethod": "google",
+      "originalTitle": "A Sonnet for Another Machine",
+      "originalLang": "en",
+      "date": "2026-12-23",
+      "categoryIds": [
+        "llm"
+      ],
+      "productIds": [
+        "chatgpt"
+      ],
+      "source": {
+        "type": "blog",
+        "group": "company",
+        "name": "OpenAI",
+        "author": "OpenAI",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "home": "https://openai.com/blog",
+        "lang": "en",
+        "translated": true,
+        "translateMethod": "google",
+        "originalTitle": "A Sonnet for Another Machine"
+      },
+      "raw": {
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "fetched": true,
+        "savedAt": "2026-12-25T04:15:33.983Z"
+      }
+    },
     {
       "id": "sig-d24b71ef66",
       "title": "Vercel CI 现在支持 Grok Origin 存储库",
@@ -8317,7 +9153,7 @@
         "url": "https://cursor.com/changelog/multiplayer-slack",
         "fetched": true,
         "savedAt": "2026-12-07T05:46:24.844Z",
-        "retranslatedAt": "2026-12-22T05:12:09.362Z"
+        "retranslatedAt": "2026-12-25T04:15:35.187Z"
       }
     },
     {
@@ -18497,7 +19333,7 @@
         "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
         "fetched": true,
         "savedAt": "2026-11-24T07:58:11.721Z",
-        "retranslatedAt": "2026-12-22T05:12:10.327Z"
+        "retranslatedAt": "2026-12-25T04:15:36.188Z"
       }
     },
     {
@@ -29776,1997 +30612,6 @@
         "url": "https://vercel.com/changelog/gemini-decision-1-now-available-on-ai-gateway",
         "fetched": true,
         "savedAt": "2026-11-16T04:21:39.193Z"
-      }
-    },
-    {
-      "id": "sig-ac5a661efb",
-      "title": "Gemini Intelligence：新功能，适用于更多设备",
-      "oneLiner": "Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如何帮助您完成更多工作。",
-      "summary": {
-        "oneSentence": "Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如何帮助您完成更多工作。",
-        "bullets": [
-          "Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如何帮助您完成更多工作。",
-          "您的浏览器不支持音频元素。",
-          "Gemini Intelligence 1 将 Gemini 的最佳功能带入 Android 设备，帮助您的设备更好地为您工作。今年早些时候，我们宣布了 Gemini Intelligence，并于今年夏季开始推出设备——从 Pixel 11 到三星 Galaxy Z Fold8 Ultra、Z Fold8、Z Fli",
-          "Gemini Intelligence 即将登陆更多设备。摩托罗拉推出首款 Gemini Intelligence 设备 motorolasignature 27，该设备将于 11 月 19 日在美国接受预订。今天的 Pixel Drop、Pixel 10、Pixel 10 Pro XL 和 Pixel 10 Pro "
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google AI 官网发布：Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如何帮助您完成更多工作。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如何帮助您完成更多工作。",
-        "您的浏览器不支持音频元素。",
-        "Gemini Intelligence 1 将 Gemini 的最佳功能带入 Android 设备，帮助您的设备更好地为您工作。今年早些时候，我们宣布了 Gemini Intelligence，并于今年夏季开始推出设备——从 Pixel 11 到三星 Galaxy Z Fold8 Ultra、Z Fold8、Z Flip8 和 S26 系列。 2 今天，我们将推出专为 Gemini Intelligence 打造的新功能，并将功能扩展到更多 Android 最先进的设备。 3 以下是新内容。",
-        "Gemini Intelligence 即将登陆更多设备。摩托罗拉推出首款 Gemini Intelligence 设备 motorolasignature 27，该设备将于 11 月 19 日在美国接受预订。今天的 Pixel Drop、Pixel 10、Pixel 10 Pro XL 和 Pixel 10 Pro Fold 都获得了 Gemini Intelligence 的最新功能。",
-        "除了此次扩展之外，我们还将一些我们最喜欢的功能带到更多设备和地区，帮助您处理繁忙的工作，以便您可以专注于重要的事情。 Rambler 4 可以将口头想法实时转换为清晰、有组织的文本，现已在 Pixel 10、Pixel 10 Pro、Pixel 10、Pro XL 和 Pixel 10 Pro Fold 以及新的摩托罗拉签名版 27 上提供。任务自动化 5 可以让你要求 Gemini 在你最喜欢的应用程序上处理后勤工作，例如订餐、叫车或预订预订，它正在扩展到英国、印度和日本。",
-        "Create My Widget 6 将在接下来的几周内推出，让您可以设计一个个性化的小部件，并用您自己的话进行简单的描述 - 无需编码。无论您想要为即将到来的旅行提供仪表板、每月支出跟踪器还是比赛日倒计时，“创建我的小部件”都可以从 Gmail、日历和搜索中提取信息，专门为您创建自定义小部件，让您在主屏幕上一目了然地获得所需的信息。",
-        "设备协助 7 只需向手机请求帮助即可帮助您控制、更改或修复您的设备。让 Gemini 清理设备上的空间，检查哪些应用程序可以访问您的位置，或者消除干扰，同时确保重要的电话仍然能够接通。 Gemini 深入了解您的设备，因此可以充当您的个人设备专家。",
-        "Gemini Intelligence 旨在为您在使用的任何屏幕上提供支持。上个月，我们推出了 Googlebook，这是第一款专为 Gemini Intelligence 设计的笔记本电脑。",
-        "如果您拥有配备 Gemini Intelligence 的 Pixel 手机，它很快就会为 Android Auto 带来主动建议——将应用程序中的各个点连接起来，在您需要时提供有用的个性化建议 8 8。例如，如果您的朋友发短信询问您在哪里参加普拉提课程，Android Auto 上的 Gemini Intelligence 可以找到您的确认电子邮件，并立即建议您只需轻按一下即可发送地址。",
-        "另外，在接下来的几周内，“创建我的小部件”将登陆 Pixel Watch。您将能够设计小部件，将对您重要的细节保留在手腕上。"
-      ],
-      "highlights": [
-        "Gemini Intelligence 现已在更多设备上使用，包括 Motorola Signature 27 和 Pixel 10。了解这些设备上的扩展功能如",
-        "您的浏览器不支持音频元素。",
-        "Gemini Intelligence 1 将 Gemini 的最佳功能带入 Android 设备，帮助您的设备更好地为您工作。今年早些时候，我们宣布了 Gem"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Gemini Intelligence: New features, on more devices",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google AI",
-        "author": "Google",
-        "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-        "home": "https://blog.google/technology/ai/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Gemini Intelligence: New features, on more devices"
-      },
-      "raw": {
-        "title": "Gemini Intelligence: New features, on more devices",
-        "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:12:30.539Z"
-      }
-    },
-    {
-      "id": "sig-0b2e1c02de",
-      "title": "Gemini 4 Carbon 现已上市",
-      "oneLiner": "开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-      "summary": {
-        "oneSentence": "开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-        "bullets": [
-          "开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-          "谷歌 DeepMind 高级副总裁兼首席人工智能架构师",
-          "您的浏览器不支持音频元素。",
-          "今天，我们向开发者、企业、科学家和消费者提供 Gemini 4 Carbon。 Carbon 是我们最强大的模型，在网络安全功能和跨复杂知识工作、软件工程和科学推理的长期代理工作流程方面具有前沿性能。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google DeepMind 官网发布：开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-        "谷歌 DeepMind 高级副总裁兼首席人工智能架构师",
-        "您的浏览器不支持音频元素。",
-        "今天，我们向开发者、企业、科学家和消费者提供 Gemini 4 Carbon。 Carbon 是我们最强大的模型，在网络安全功能和跨复杂知识工作、软件工程和科学推理的长期代理工作流程方面具有前沿性能。",
-        "两周前，我们通过 Fairwind 计划向一组网络安全维护者发布了 Carbon。继我们最近推出 Gemini 4 Argon 后，Carbon 进一步推动了这一领域的发展。 Argon 仍然是大多数软件工程和知识工作的理想选择，而 Carbon 是为测试模型智能极限的任务而构建的，例如复杂的多步骤编码和调试以及开放式科学研究和发现 - 使用比 Argon 更多的代币来彻底探索、深入推理并运行扩展验证循环。",
-        "在旨在测试真实工作流程中模型性能的独立基准测试中，Carbon 将前沿准确性与实际生产经济性结合起来。它在 CursorBench 4.0、Perplexity 的 WANDR 和 Zapier 的 AutomationBench 上排名第一，与第二好的外部模型相比，每个任务的成本降低了 2 倍以上。",
-        "为了将 Carbon 的功能应用于更大、更复杂的项目，我们正在 Google Antigravity 中预览 /swarm，将单个提示转变为可以实时跟踪的协调代理团队。开发人员可以将 Carbon 分配给需要最深入推理的角色，例如架构设计、协调和审计，同时将其与跨并行隔离工作区的更快、更轻的模型以及测试每个更改的对抗性验证器配对。",
-        "Gemini 4 Carbon 可通过 Google AI Studio 和 Gemini 中的 API 供所有付费开发者和企业使用，其介绍价格 1 与 Gemini 4 Argon 相同（每百万输入代币 2 美元，每百万输出代币 10 美元）。它还向 Google Antigravity、Gemini 应用程序和搜索中的 AI 模式中的所有 Google AI Ultra 订阅者推出。",
-        "在法律、金融和企业运营领域，Gemini 4 Carbon 结合了前沿的视觉理解、推理和详尽的检索，以综合大量密集文档和数据中的扎实见解。它遵循严格的模式和格式来生成精美且精确的电子表格、演示文稿和报告。",
-        "现有的基准测试无法充分捕获代理如何对包含图表、图像、蓝图、原理图和表格的密集文件进行本地推理，因此我们与 Artificial Analysis 合作推出了新的多模态知识代理 (MKA) 基准测试，用于测试模型在代理工作流程中的多模态性能。 Carbon 排名第二，但与表现最佳的模型相比，每项任务的平均成本降低了 6 倍以上。"
-      ],
-      "highlights": [
-        "开发者、企业、科学家和消费者现在可以尝试我们最新的前沿模型。",
-        "谷歌 DeepMind 高级副总裁兼首席人工智能架构师",
-        "您的浏览器不支持音频元素。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Gemini 4 Carbon is now available",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google DeepMind",
-        "author": "DeepMind",
-        "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "home": "https://deepmind.google/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Gemini 4 Carbon is now available"
-      },
-      "raw": {
-        "title": "Gemini 4 Carbon is now available",
-        "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:12:39.886Z"
-      }
-    },
-    {
-      "id": "sig-c5fffc8a0c",
-      "title": "我们正在使 Adob​​e 的创意和生产力工具更接近您的日常 Google 应用程序。",
-      "oneLiner": "今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-      "summary": {
-        "oneSentence": "今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-        "bullets": [
-          "今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-          "在应用程序之间切换来编辑 PDF 或微调图像可能会很快分散您的注意力。我们的合作伙伴关系将把 Adob​​e 的创意和生产力工具直接引入您每天使用的 Google 产品中。它还将把谷歌的前沿人工智能模型引入 Adob​​e 的应用程序中。以下是即将发生的事情："
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google AI 官网发布：今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-        "在应用程序之间切换来编辑 PDF 或微调图像可能会很快分散您的注意力。我们的合作伙伴关系将把 Adob​​e 的创意和生产力工具直接引入您每天使用的 Google 产品中。它还将把谷歌的前沿人工智能模型引入 Adob​​e 的应用程序中。以下是即将发生的事情："
-      ],
-      "highlights": [
-        "今天在 Adob​​e MAX 上，我们宣布将扩大与 Adob​​e 的合作伙伴关系。",
-        "在应用程序之间切换来编辑 PDF 或微调图像可能会很快分散您的注意力。我们的合作伙伴关系将把 Adob​​e 的创意和生产力工具直接引入您每天使用的 Googl"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google AI",
-        "author": "Google",
-        "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-        "home": "https://blog.google/technology/ai/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps."
-      },
-      "raw": {
-        "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-        "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:12:42.075Z"
-      }
-    },
-    {
-      "id": "sig-155d33cae7",
-      "title": "Google Cloud 推出用于医疗保健的 Gemini。",
-      "oneLiner": "谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化为协调的行动。",
-      "summary": {
-        "oneSentence": "谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化为协调的行动。",
-        "bullets": [
-          "谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化为协调的行动。",
-          "临床医生每周要花近 28 个小时处理文书工作和行政任务，这不仅加剧了职业倦怠，还导致预算紧张。通过将专业技能和数据连接器与现有第三方系统集成，该平台汇集了来自电子健康记录、计费平台、临床指南和医疗保险数据集的关键信息。",
-          "Gemini 出于医疗保健原因，在这种背景下编排和执行复杂的多步骤工作流程，例如医疗记录合成和事先授权审查，在规定的护栏内并进行适当的人工监督。它最初与 HCA Healthcare、Highmark Health 和 Northwell Health 等发布合作伙伴一起以预览版形式提供，它解决了瓶颈并节省了宝贵的员工"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google AI 官网发布：谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化为协调的行动。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化为协调的行动。",
-        "临床医生每周要花近 28 个小时处理文书工作和行政任务，这不仅加剧了职业倦怠，还导致预算紧张。通过将专业技能和数据连接器与现有第三方系统集成，该平台汇集了来自电子健康记录、计费平台、临床指南和医疗保险数据集的关键信息。",
-        "Gemini 出于医疗保健原因，在这种背景下编排和执行复杂的多步骤工作流程，例如医疗记录合成和事先授权审查，在规定的护栏内并进行适当的人工监督。它最初与 HCA Healthcare、Highmark Health 和 Northwell Health 等发布合作伙伴一起以预览版形式提供，它解决了瓶颈并节省了宝贵的员工时间来护理患者。在云博客上了解更多信息。"
-      ],
-      "highlights": [
-        "谷歌云宣布推出面向医疗保健的 Gemini，这是一种人工智能解决方案，旨在统一分散的临床、运营和管理系统。它超越了简单的信息检索，使医疗团队能够将孤立的数据转化",
-        "临床医生每周要花近 28 个小时处理文书工作和行政任务，这不仅加剧了职业倦怠，还导致预算紧张。通过将专业技能和数据连接器与现有第三方系统集成，该平台汇集了来自电",
-        "Gemini 出于医疗保健原因，在这种背景下编排和执行复杂的多步骤工作流程，例如医疗记录合成和事先授权审查，在规定的护栏内并进行适当的人工监督。它最初与 HCA"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Google Cloud launches Gemini for healthcare.",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google AI",
-        "author": "Google",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-        "home": "https://blog.google/technology/ai/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Google Cloud launches Gemini for healthcare."
-      },
-      "raw": {
-        "title": "Google Cloud launches Gemini for healthcare.",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:12:46.084Z"
-      }
-    },
-    {
-      "id": "sig-428ac4b42c",
-      "title": "AlphaProof Code 简介：深度验证复杂软件的突破",
-      "oneLiner": "谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-      "summary": {
-        "oneSentence": "谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-        "bullets": [
-          "谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-          "今天，我们将分享软件安全领域的一个里程碑，这个里程碑长期以来一直被认为是一项巨大的挑战：Google DeepMind 研究人员指导 AI 代理以数学方式证明 Signal 协议底层实际代码的关键安全属性，该技术保护 Signal 和 Google Messages 等应用程序中的数十亿次私人对话。",
-          "这一突破性的发现是使用 AlphaProof Code 实现的，这是一种新颖的代理框架，用于以前所未有的深度进行形式验证，将人类专业知识与人工智能代理相结合。形式验证——用数学方法证明代码正确运行且没有缺陷——是安全保证的最高标准；然而，这是很困难的，而且往往是劳动密集型的。",
-          "我们的工作标志着人工智能首次被用于正式验证这种深度的广泛部署的加密协议。这也是第一次通过任何方法（无论是否有人工智能）对此类广泛部署的协议的实施进行正式验证。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google DeepMind 官网发布：谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://deepmind.google/blog/introducing-alphaproof-code/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-        "今天，我们将分享软件安全领域的一个里程碑，这个里程碑长期以来一直被认为是一项巨大的挑战：Google DeepMind 研究人员指导 AI 代理以数学方式证明 Signal 协议底层实际代码的关键安全属性，该技术保护 Signal 和 Google Messages 等应用程序中的数十亿次私人对话。",
-        "这一突破性的发现是使用 AlphaProof Code 实现的，这是一种新颖的代理框架，用于以前所未有的深度进行形式验证，将人类专业知识与人工智能代理相结合。形式验证——用数学方法证明代码正确运行且没有缺陷——是安全保证的最高标准；然而，这是很困难的，而且往往是劳动密集型的。",
-        "我们的工作标志着人工智能首次被用于正式验证这种深度的广泛部署的加密协议。这也是第一次通过任何方法（无论是否有人工智能）对此类广泛部署的协议的实施进行正式验证。",
-        "AlphaProof Code 是一个多法学硕士代理框架，它以研究团队的方式分割形式验证的工作：人类专家与人工智能一起决定要证明什么，然后由一组人工智能代理来完成。",
-        "首先，我们的研究人员与多种模型合作，将 Signal 的安全目标转化为正式的数学规范，并由人类专家审查每一个模型。从那里，由 Gemini Carbon 支持的代理进行了证明，生成了超过 600 万行 Lean，这是一种从数学上证明代码准确性的计算机语言。",
-        "接下来，代理审核了证据并突出显示了需要人工再次查看的区域 - 只需代码库的百分之一，节省了大量时间。由于精益会自动检查其余部分，因此我们的专家可以将审查重点放在人类判断最重要的地方。",
-        "加密协议支撑着从网上银行到网页浏览的几乎所有数字通信，一个缺陷可能会同时暴露数百万人的安全。这就是为什么专家们花了几十年时间来正式分析它们。",
-        "但大多数协议验证都停留在设计层面。我们的代理更进一步，证明编译的代码满足关键的安全属性——例如在设备暂时受到损害之前和之后保持消息受到保护——直到设备上运行的确切代码。由于现实世界中的漏洞通常隐藏在设计和实现之间的差距中，因此弥合这一差距会使这些证明变得更加复杂。",
-        "即使在如此复杂的情况下，我们的验证过程也只花费了四个星期——这项任务历来需要专家团队花费数年时间——证明 Signal 的核心加密代码可以提供我们专家指定的安全保护。"
-      ],
-      "highlights": [
-        "谷歌 DeepMind 研究人员如何构建一个新的代理框架，正式验证 Signal 加密协议的代码——长期以来被认为是一个巨大的安全挑战",
-        "今天，我们将分享软件安全领域的一个里程碑，这个里程碑长期以来一直被认为是一项巨大的挑战：Google DeepMind 研究人员指导 AI 代理以数学方式证明 ",
-        "这一突破性的发现是使用 AlphaProof Code 实现的，这是一种新颖的代理框架，用于以前所未有的深度进行形式验证，将人类专业知识与人工智能代理相结合。形"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google DeepMind",
-        "author": "DeepMind",
-        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-        "home": "https://deepmind.google/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth"
-      },
-      "raw": {
-        "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:12:52.581Z"
-      }
-    },
-    {
-      "id": "sig-46ecb159c1",
-      "title": "帮助护理人员在日常生活中使用人工智能",
-      "oneLiner": "OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。",
-      "summary": {
-        "oneSentence": "OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。",
-        "bullets": [
-          "OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。"
-      ],
-      "highlights": [
-        "OpenAI Academy 正在为美国五个城市的护理人员举办免费的 ChatGPT 实践研讨会，帮助他们培养日常生活中实用的人工智能技能。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Helping caregivers use AI in everyday life",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Helping caregivers use AI in everyday life"
-      },
-      "raw": {
-        "title": "Helping caregivers use AI in everyday life",
-        "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-        "fetched": false,
-        "savedAt": "2026-11-11T04:12:53.824Z"
-      }
-    },
-    {
-      "id": "sig-e8fdfdb1c5",
-      "title": "WAV 与 MP3：如何选择正确的音频文件格式",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 注册 了解更多 在此页面上",
-          "简而言之，WAV（波形音频文件格式）更适合录制和编辑，因为它是未压缩且无损的，而 MP3（MPEG-1 音频层 III）更适合共享和流式传输，因为文件小得多。当音频质量最重要时选择 WAV，当文件大小和兼容性更重要时选择 MP3。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/wav-vs-mp3"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } 跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册 了解更多博客资源 WAV 与 MP3：如何选择正确的音频文件格式 作者：Jack Limebear 发布于 2026 年 11 月 10 日 听 听这篇文章",
-        "0:00 1.0x 注册 了解更多 在此页面上",
-        "简而言之，WAV（波形音频文件格式）更适合录制和编辑，因为它是未压缩且无损的，而 MP3（MPEG-1 音频层 III）更适合共享和流式传输，因为文件小得多。当音频质量最重要时选择 WAV，当文件大小和兼容性更重要时选择 MP3。",
-        "WAV 是一种未压缩、无损的音频格式。 MP3 是一种压缩的有损音频格式，它会删除音频细节以使文件更小。",
-        "WAV 和 MP3 是音频项目中最常见的两种文件格式，但它们都有优点和缺点。在项目中进行导出之前，了解每种音频文件格式的优点会有所帮助。在本指南中，我们将比较 WAV 与 MP3 文件，以帮助您为下一个音频项目选择正确的格式。",
-        "以下概述了 WAV 和 MP3 文件之间的主要区别。",
-        "未压缩且无损，保留所有原始音频数据",
-        "压缩且有损，删除音频数据以节省空间",
-        "尽可能高的音频质量和保真度"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 注册 了解更多 在此页面上"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "WAV vs MP3: How to choose the right audio file format",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/wav-vs-mp3",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "WAV vs MP3: How to choose the right audio file format"
-      },
-      "raw": {
-        "title": "WAV vs MP3: How to choose the right audio file format",
-        "url": "https://elevenlabs.io/blog/wav-vs-mp3",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:13:01.566Z"
-      }
-    },
-    {
-      "id": "sig-9fcb62f6e3",
-      "title": "隆重推出 Scribe v3 和 v3 Live，这是我们最准确的语音转文本模型",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "基于音频的产品从文字记录开始：会议记录、语音代理、配音、临床文档和涵盖数十年内容的广播档案。第一次就获得正确的记录很重要，因为每个错误都会传播到下游，而修复的成本要高得多。",
-          "但现实世界的音频是混乱的。比如几个人在会议上互相交谈，一个顾客在繁忙的街道上停顿了一句话，或者一个支持电话中双方都没有说自己的母语。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/scribe-v3"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem; } 跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 注册博客产品 介绍 Scribe v3 和 v3 Live，我们最准确的语音到文本模型 作者：Min Kim 发布于 2026 年 11 月 10 日 听 听这篇文章",
-        "基于音频的产品从文字记录开始：会议记录、语音代理、配音、临床文档和涵盖数十年内容的广播档案。第一次就获得正确的记录很重要，因为每个错误都会传播到下游，而修复的成本要高得多。",
-        "但现实世界的音频是混乱的。比如几个人在会议上互相交谈，一个顾客在繁忙的街道上停顿了一句话，或者一个支持电话中双方都没有说自己的母语。",
-        "今天，ElevenLabs 推出了两种新的语音转文本模型，专为这些条件而构建：",
-        "Scribe v3 Live 现已在 ElevenAgents 中推出。这两种模型也可在 ElevenAPI 中使用，其中从 Scribe v2 进行切换只需对模型 ID 进行一行更改。",
-        "Scribe 已为会议记录应用程序、联络中心、临床文档工具和语音代理提供了数亿小时的转录服务。在各个用例中，基于它构建的团队不断要求同样的五件事。",
-        "会议和笔记团队希望能够在三个或更多发言者的情况下快速来回进行更好的分类。语音代理团队表示，当呼叫者暂停或放慢速度读出号码时，静音计时器会切断呼叫者的声音。构建实时产品的团队为了速度而放弃了准确性，因为实时运行明显比批量运行差。印度的客户希望印地语与英语相匹配，即使呼叫者在两个句子之间切换。许多人希望对输出有更多的控制，从写为“123”的数字到足够长的产品目录或药物名称列表的关键术语列表。",
-        "在会议记录中，确定合适的演讲者与获得正确的措辞同样重要。在具有三个或更多扬声器的录音中，Scribe v3 的分类错误比 Scribe v2 减少了 17%，而这是大多数现有模型失败的录音。 Scribe v3 Live 还首次将二值化引入实时转录，与我们测试的次优实时模型相比，二值化错误减少了 39%。",
-        "为了使对话感觉自然，语音代理需要准确预测说话者何时结束讲话。传统的轮流系统是基于沉默期来实现这一点的。但沉默本身就需要一种权衡：设置一个较短的阈值可能会打断那些在句子中间停顿的人，而较长的阈值会让代理感到缓慢。 Scribe v3 Live 使用对话上下文和音频，因此呼叫者在号码中途暂停时不会被切断。这与 ElevenAgents 已经使用的回合检测相同，现在可在 ElevenAPI 中使用。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "基于音频的产品从文字记录开始：会议记录、语音代理、配音、临床文档和涵盖数十年内容的广播档案。第一次就获得正确的记录很重要，因为每个错误都会传播到下游，而修复的成"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing Scribe v3 and v3 Live, our most accurate speech to text models",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/scribe-v3",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing Scribe v3 and v3 Live, our most accurate speech to text models"
-      },
-      "raw": {
-        "title": "Introducing Scribe v3 and v3 Live, our most accurate speech to text models",
-        "url": "https://elevenlabs.io/blog/scribe-v3",
-        "fetched": true,
-        "savedAt": "2026-11-11T04:13:12.977Z"
-      }
-    },
-    {
-      "id": "sig-5ca4dc7b6d",
-      "title": "ChatGPT 中介绍业务",
-      "oneLiner": "在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。",
-      "summary": {
-        "oneSentence": "在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。",
-        "bullets": [
-          "在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/introducing-businesses-chatgpt"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。"
-      ],
-      "highlights": [
-        "在 ChatGPT 中管理您的业务信息、了解您的业务如何展示并将兴趣转化为行动。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing Businesses in ChatGPT",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/introducing-businesses-chatgpt",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing Businesses in ChatGPT"
-      },
-      "raw": {
-        "title": "Introducing Businesses in ChatGPT",
-        "url": "https://openai.com/index/introducing-businesses-chatgpt",
-        "fetched": false,
-        "savedAt": "2026-11-11T04:13:14.238Z"
-      }
-    },
-    {
-      "id": "sig-51d2fad240",
-      "title": "打开人工智能天气模型背后的数据集",
-      "oneLiner": "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-      "summary": {
-        "oneSentence": "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-        "bullets": [
-          "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-          "了解和预测地球的天气和水循环始于我们现在对地球的观察程度。卫星和地面仪器持续、详细地监测地球。但将这些原始测量结果转化为连贯的全球图像并使其快速可用是一项重大的科学和工程挑战。",
-          "今天，我们发布了两个基础数据集 SatWeave 和 PARDIG，以支持全球社区构建天气、水文和气候应用程序。这两个数据集对于我们最近发布的 WeatherNext 3 模型的进步至关重要。 SatWeave 是地球静止卫星图像的全球镶嵌图，为模型提供了正在形成的云层和风暴的实时视图。 PARDIG 是一个基于人工智",
-          "SatWeave 结合了覆盖全球不同地区的五颗卫星的图像：GOES-East 和 GOES-West、Meteosat 0 和 Meteosat 印度洋以及 Himawari。由于每个都使用不同的地图投影、文件格式、传感器和扫描时间表（从10到30分钟不等），因此很难形成连贯的全球地图。大多数现有的全球组合都放弃了不兼"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Google DeepMind 官网发布：我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：gemini",
-        "actionItems": [
-          "阅读原文（英文）：https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "gemini"
-      ],
-      "content": [
-        "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-        "了解和预测地球的天气和水循环始于我们现在对地球的观察程度。卫星和地面仪器持续、详细地监测地球。但将这些原始测量结果转化为连贯的全球图像并使其快速可用是一项重大的科学和工程挑战。",
-        "今天，我们发布了两个基础数据集 SatWeave 和 PARDIG，以支持全球社区构建天气、水文和气候应用程序。这两个数据集对于我们最近发布的 WeatherNext 3 模型的进步至关重要。 SatWeave 是地球静止卫星图像的全球镶嵌图，为模型提供了正在形成的云层和风暴的实时视图。 PARDIG 是一个基于人工智能的全球降水数据集，用于训练模型的降水预测。我们正在提供两个数据集的历史档案和实时反馈，以便研究人员和开发人员可以在建模和下游应用程序中使用它们。",
-        "SatWeave 结合了覆盖全球不同地区的五颗卫星的图像：GOES-East 和 GOES-West、Meteosat 0 和 Meteosat 印度洋以及 Himawari。由于每个都使用不同的地图投影、文件格式、传感器和扫描时间表（从10到30分钟不等），因此很难形成连贯的全球地图。大多数现有的全球组合都放弃了不兼容的方面，仅提供四个或更少的频道，或者每隔几个小时更新一次。",
-        "SatWeave 将六颗地球静止卫星的观测数据融合到 17 个可见光、水蒸气和红外通道的全球镶嵌图中。",
-        "SatWeave 每小时更新一次，因此允许 WeatherNext 3 生成新的全球预测，这与根据每六小时刷新一次的分析数据初始化的模型形成鲜明对比。我们将发布每小时一次的实时直播，以及跨越十多年的历史档案。",
-        "虽然我们在 WeatherNext 3 的中期天气预报中使用了 SatWeave，但我们渴望与更广泛的研究和开发者社区一起探索太阳能和野火监测等预报应用。",
-        "降水影响着一切，从我们的食物和水供应到洪水和干旱的风险，但在全球范围内准确追踪降水仍然是一项重大挑战。虽然地面雷达和密集的雨量计网络提供高质量的数据，但它们并不总是可用或在所有地区都有良好的覆盖范围。",
-        "为了帮助弥补这一差距，我们开发了 PARDIG（降水人工智能再分析：密集推断 GPM）。 PARDIG 基于类似于 WeatherNext 3 的 AI 架构构建，直接根据 NASA 全球降水测量 (GPM) 核心天文台的稀疏星载雷达观测数据进行训练，使用 SatWeave 图像和 ECMWF 的大气场作为输入。结果是高度准确的全球降水图，时间分辨率为 15 分钟，分辨率约为 10 公里，更新平均延迟约为 5 小时。",
-        "2025 年 7 月德克萨斯州丘陵地区山洪爆发期间的每小时降雨量，将地面 NOAA MRMS 雷达（左，约 1 公里）与近实时 PARDIG（中，约 10 公里）和 IMERG-Final（右，约 10 公里）进行比较。"
-      ],
-      "highlights": [
-        "我们正在发布 PARDIG 和 SatWeave，以帮助研究人员和开发人员构建新的天气、水文和气候应用程序。",
-        "了解和预测地球的天气和水循环始于我们现在对地球的观察程度。卫星和地面仪器持续、详细地监测地球。但将这些原始测量结果转化为连贯的全球图像并使其快速可用是一项重大的",
-        "今天，我们发布了两个基础数据集 SatWeave 和 PARDIG，以支持全球社区构建天气、水文和气候应用程序。这两个数据集对于我们最近发布的 WeatherN"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Opening the datasets behind our AI weather models",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "gemini"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Google DeepMind",
-        "author": "DeepMind",
-        "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-        "home": "https://deepmind.google/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Opening the datasets behind our AI weather models"
-      },
-      "raw": {
-        "title": "Opening the datasets behind our AI weather models",
-        "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-        "fetched": true,
-        "savedAt": "2026-11-16T04:21:50.667Z"
-      }
-    },
-    {
-      "id": "sig-01a8528fa1",
-      "title": "缩小人工智能在教育指导方面的差距",
-      "oneLiner": "ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。",
-      "summary": {
-        "oneSentence": "ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。",
-        "bullets": [
-          "ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/closing-ai-guidance-gap-education"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。"
-      ],
-      "highlights": [
-        "ThinkYoung 的新研究和来自 OpenAI 欧洲、中东和非洲教育合作伙伴关系的经验教训，涉及支持教师、人工智能素养和独立学习。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Closing the AI guidance gap in education",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Closing the AI guidance gap in education"
-      },
-      "raw": {
-        "title": "Closing the AI guidance gap in education",
-        "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-        "fetched": false,
-        "savedAt": "2026-11-16T04:21:51.880Z"
-      }
-    },
-    {
-      "id": "sig-4e3e5904c8",
-      "title": "新加坡航空利用 OpenAI 技术提升旅行和工作水平",
-      "oneLiner": "了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。",
-      "summary": {
-        "oneSentence": "了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。",
-        "bullets": [
-          "了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/singapore-airlines-travel-work"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。"
-      ],
-      "highlights": [
-        "了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持、旅行发现和员工工作效率，从而将 Kris 聊天机器人的 CSAT 提高一倍。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/singapore-airlines-travel-work",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Singapore Airlines elevates travel & work with OpenAI technology"
-      },
-      "raw": {
-        "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-        "url": "https://openai.com/index/singapore-airlines-travel-work",
-        "fetched": false,
-        "savedAt": "2026-11-16T04:21:53.083Z"
-      }
-    },
-    {
-      "id": "sig-3588ceed41",
-      "title": "前沿工作：人工智能对自由职业的影响",
-      "oneLiner": "OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。",
-      "summary": {
-        "oneSentence": "OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。",
-        "bullets": [
-          "OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/ai-effect-on-freelance-work"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。"
-      ],
-      "highlights": [
-        "OpenAI 和 Upwork 的新研究发现，对自由职业、新技能组合以及人工智能相关项目的预算和时间的需求正在发生变化。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Work at the Frontier: AI’s effect on freelance work",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/ai-effect-on-freelance-work",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Work at the Frontier: AI’s effect on freelance work"
-      },
-      "raw": {
-        "title": "Work at the Frontier: AI’s effect on freelance work",
-        "url": "https://openai.com/index/ai-effect-on-freelance-work",
-        "fetched": false,
-        "savedAt": "2026-11-16T04:21:54.274Z"
-      }
-    },
-    {
-      "id": "sig-1ff74ee2cb",
-      "title": "Cogent 与 OpenAI 为企业打造网络防御工厂",
-      "oneLiner": "Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。",
-      "summary": {
-        "oneSentence": "Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。",
-        "bullets": [
-          "Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/cogent-security"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。"
-      ],
-      "highlights": [
-        "Cogent 将 OpenAI 模型与企业环境相结合，帮助通过代理自动修复漏洞。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/cogent-security",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Cogent and OpenAI build cyber defense factories for enterprises"
-      },
-      "raw": {
-        "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-        "url": "https://openai.com/index/cogent-security",
-        "fetched": false,
-        "savedAt": "2026-11-16T04:21:55.474Z"
-      }
-    },
-    {
-      "id": "sig-39585ac01d",
-      "title": "MiniMax H3 Image 和 Highspeed 现已在 AI Gateway 上提供 - Vercel",
-      "oneLiner": "MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生成图像或编辑现有图像，无需单独的 MiniMax 帐户。",
-      "summary": {
-        "oneSentence": "MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生成图像或编辑现有图像，无需单独的 MiniMax 帐户。",
-        "bullets": [
-          "MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生成图像或编辑现有图像，无需单独的 MiniMax 帐户。",
-          "两种型号都支持自定义尺寸和宽高比，包括 2K 和 4K 输出。使用文本提示创建产品视觉效果或插图，然后将图像传回并附有更改颜色、主题或构图的说明。高速变体通过相同的生成和编辑选项提供更快的生成速度。",
-          "使用 minimax/minimax-h3-image 或 minimax/minimax-h3-image-highspeed 作为模型名称：",
-          "AI SDK AI CLI AI SDK AI SDK AI CLI AI CLI 1 import { writeFile } from 'node:fs/promises' ; 2 从 'ai' 导入 {generateImage} ； 3 4 const { image } = wait generatedIma"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生成图像或编辑现有图像，无需单独的 MiniMax 帐户。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/minimax-h3-image-and-highspeed-now-available-on-ai-gateway"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生成图像或编辑现有图像，无需单独的 MiniMax 帐户。",
-        "两种型号都支持自定义尺寸和宽高比，包括 2K 和 4K 输出。使用文本提示创建产品视觉效果或插图，然后将图像传回并附有更改颜色、主题或构图的说明。高速变体通过相同的生成和编辑选项提供更快的生成速度。",
-        "使用 minimax/minimax-h3-image 或 minimax/minimax-h3-image-highspeed 作为模型名称：",
-        "AI SDK AI CLI AI SDK AI SDK AI CLI AI CLI 1 import { writeFile } from 'node:fs/promises' ; 2 从 'ai' 导入 {generateImage} ； 3 4 const { image } = wait generatedImage ( { 5 model : 'minimax/minimax-h3-image' , 6 Prompt : '阳光照射的木桌上有一个蓝色陶瓷花瓶，上面有野花。' , 7 size : '2048x2048' , 8 maxRetries : 0 , 9providerOptions : { minimax : { outputFormat : 'png' } } , 10 } ); 11 12等待writeFile('image.png',image.uint8Array);复制给代理查看模型详细信息 ↗ 要编辑生成的图像，请将其连同指令一起传回：",
-        "AI SDK AI SDK AI SDK 1 const { image :editedImage } =awaitgenerateImage({2model:'minimax/minimax-h3-image',3prompt:{4text:'将花瓶更改为赤土陶器并保留花朵和设置。',5image:[image.uint8Array],6},7size:'2048x2048' , 8 maxRetries : 0 , 9providerOptions : { minimax : { outputFormat : 'png' } } , 10 } ) ; 11 12等待writeFile('edited-image.png',editedImage.uint8Array);复制给代理 查看模型详细信息 ↗ 两种模型还支持 OpenAI 兼容的 /v1/images/ Generations 和 /v1/images/edits 路由。有关详细信息，请参阅图像生成指南。",
-        "在模型游乐场中尝试 MiniMax H3 Image。",
-        "AI Gateway 提供统一的 API，用于调用模型、跟踪使用情况和成本以及使用一个 API 密钥管理访问。在仪表板中查看请求和支出。",
-        "AI Gateway 反映了提供商的定价，没有加价，也没有推理平台费用。详情请参见AI网关定价。",
-        "您可以查看AI网关上所有可用的图像模型。",
-        "选择一个堆栈并完成其背后的决策，并使用精心策划的文档、指南、模板和课程来帮助您构建。"
-      ],
-      "highlights": [
-        "MiniMax H3 Image 和 MiniMax H3 Image Highspeed 现已在 AI Gateway 上提供。使用一个 API 密钥从文本生",
-        "两种型号都支持自定义尺寸和宽高比，包括 2K 和 4K 输出。使用文本提示创建产品视觉效果或插图，然后将图像传回并附有更改颜色、主题或构图的说明。高速变体通过相",
-        "使用 minimax/minimax-h3-image 或 minimax/minimax-h3-image-highspeed 作为模型名称："
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "MiniMax H3 Image and Highspeed now available on AI Gateway - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-10",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/minimax-h3-image-and-highspeed-now-available-on-ai-gateway",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "MiniMax H3 Image and Highspeed now available on AI Gateway - Vercel"
-      },
-      "raw": {
-        "title": "MiniMax H3 Image and Highspeed now available on AI Gateway",
-        "url": "https://vercel.com/changelog/minimax-h3-image-and-highspeed-now-available-on-ai-gateway",
-        "fetched": true,
-        "savedAt": "2026-11-16T04:22:05.531Z"
-      }
-    },
-    {
-      "id": "sig-7e73342e7e",
-      "title": "立即使用 Figma Agent 的 6 种简单方法 | Figma 博客",
-      "oneLiner": "从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-      "summary": {
-        "oneSentence": "从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-        "bullets": [
-          "从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-          "Figma 代理 Figma 设计代理就在这里 从今天开始，直接在画布上使用专为 Figma 构建的代理。",
-          "当会议或设计评审期间反馈大量涌入时，可能很难对其进行综合，确定哪些内容值得采取行动，并保留相关背景。使用连接器，您可以将会议记录或记录从 Granola、Notion 或 Google Drive 等工具引入 Figma 代理，并提示它在相关设计旁边添加反馈。这意味着您可以在会议期间专注于对话，知道您已经掌握了将讨论转",
-          "尝试一下：单击客服人员聊天框中的 +，打开连接器，然后连接会议记录或记录所在的应用程序。然后分享链接并提示代理：根据此记录中的暴击反馈注释此设计。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Figma 官网发布：从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-        "Figma 代理 Figma 设计代理就在这里 从今天开始，直接在画布上使用专为 Figma 构建的代理。",
-        "当会议或设计评审期间反馈大量涌入时，可能很难对其进行综合，确定哪些内容值得采取行动，并保留相关背景。使用连接器，您可以将会议记录或记录从 Granola、Notion 或 Google Drive 等工具引入 Figma 代理，并提示它在相关设计旁边添加反馈。这意味着您可以在会议期间专注于对话，知道您已经掌握了将讨论转化为下一步所需的信息。",
-        "尝试一下：单击客服人员聊天框中的 +，打开连接器，然后连接会议记录或记录所在的应用程序。然后分享链接并提示代理：根据此记录中的暴击反馈注释此设计。",
-        "技能是一组可重复使用的指令，您可以在 Figma 代理中使用斜线 ( / ) 命令触发。要使用 Figma 社区中的技能，请打开技能页面并单击“保存”，然后在代理的提示框中键入 / 将其选中。您还可以创建自己的工作流程来捕获您想要重复或与团队共享的工作流程。",
-        "当 Figma 文件中的评论堆积如山时，Figma 代理可以帮助您总结反馈并提出更新建议，将分散的评论转化为后续步骤。查看建议后，您还可以让代理将您同意的更改直接应用到您的设计中。",
-        "尝试一下：选择带有评论的框架，然后提示代理：总结对这些设计的反馈并提出更新建议。",
-        "要组织反馈，请尝试使用一项技能——一组可供客服人员重复使用的指令。使用 / 评论 - 尝试-考虑技巧将反馈组织成要做、尝试和考虑的事情。添加技能，然后提示代理：使用 /comments-do-try-consider 对此设计的评论进行排序，并将摘要添加到旁边的新框架中。",
-        "与 Figma 代理合作构建自定义着色器，为您的设计提供独特的外观。着色器（由代码支持的效果或填充）可以为设计提供独特的风格，例如液态金属、颗粒、玻璃变形或全息纹理。假设您想要创建一个自定义着色器，为您的照片提供颗粒感、复古的外观。您可以直接向座席描述效果，并通过提示进行完善。如果您是着色器新手，/shader-starter 技能可以帮助您入门。然后，您可以提示代理将效果应用到其他照片，包括来自连接的 Google 云端硬盘文件夹的图像。",
-        "尝试一下：在您的设计中选择一张照片，然后提示代理：创建一个自定义着色器，使这张照片具有颗粒感、复古的外观。"
-      ],
-      "highlights": [
-        "从使设计更具表现力和自动化繁琐的工作，到在画布上探索更多可能性，以下是使用 Figma 代理进一步推动设计师前进的六种方法。",
-        "Figma 代理 Figma 设计代理就在这里 从今天开始，直接在画布上使用专为 Figma 构建的代理。",
-        "当会议或设计评审期间反馈大量涌入时，可能很难对其进行综合，确定哪些内容值得采取行动，并保留相关背景。使用连接器，您可以将会议记录或记录从 Granola、Not"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "6 Easy Ways to Use the Figma Agent Right Now | Figma Blog",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "vertical-ui"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Figma",
-        "author": "Figma",
-        "url": "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/",
-        "home": "https://www.figma.com/blog/",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "6 Easy Ways to Use the Figma Agent Right Now | Figma Blog"
-      },
-      "raw": {
-        "title": "6 easy ways to use the Figma agent right now",
-        "url": "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:38:39.491Z"
-      }
-    },
-    {
-      "id": "sig-3545a23fc2",
-      "title": "Vercel Sandbox 快照创建速度现在提高了 10 倍 - Vercel",
-      "oneLiner": "Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50 的 500 毫秒提高到 250 毫秒。",
-      "summary": {
-        "oneSentence": "Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50 的 500 毫秒提高到 250 毫秒。",
-        "bullets": [
-          "Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50 的 500 毫秒提高到 250 毫秒。",
-          "现在可以通过重复使用 Vercel Hive 快照 (VHS) 格式中的帧来写入和恢复快照。 VHS 现在以更有效的方式索引数据，这意味着可以并行完成更多的读写操作。快照现在可以与用户数据并行恢复更多沙箱基础映像，从而整体上加快操作速度。",
-          "持久沙箱（默认情况下）会在会话停止时自动生成快照并从最新快照恢复。这适用于所有新快照，无需配置任何内容。现有快照保留以前的格式。",
-          "在快照文档中了解更多信息。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50 的 500 毫秒提高到 250 毫秒。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50 的 500 毫秒提高到 250 毫秒。",
-        "现在可以通过重复使用 Vercel Hive 快照 (VHS) 格式中的帧来写入和恢复快照。 VHS 现在以更有效的方式索引数据，这意味着可以并行完成更多的读写操作。快照现在可以与用户数据并行恢复更多沙箱基础映像，从而整体上加快操作速度。",
-        "持久沙箱（默认情况下）会在会话停止时自动生成快照并从最新快照恢复。这适用于所有新快照，无需配置任何内容。现有快照保留以前的格式。",
-        "在快照文档中了解更多信息。"
-      ],
-      "highlights": [
-        "Vercel Sandbox 现在创建快照的速度提高了 10 倍。拍摄快照的中位时间低于 0.4 秒，低于 4.4 秒。快照恢复速度也提高了 50%，从 p50",
-        "现在可以通过重复使用 Vercel Hive 快照 (VHS) 格式中的帧来写入和恢复快照。 VHS 现在以更有效的方式索引数据，这意味着可以并行完成更多的读写",
-        "持久沙箱（默认情况下）会在会话停止时自动生成快照并从最新快照恢复。这适用于所有新快照，无需配置任何内容。现有快照保留以前的格式。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Vercel Sandbox snapshot creation is now up to 10x faster - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Vercel Sandbox snapshot creation is now up to 10x faster - Vercel"
-      },
-      "raw": {
-        "title": "Vercel Sandbox snapshot creation is now up to 10x faster",
-        "url": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:38:43.387Z"
-      }
-    },
-    {
-      "id": "sig-9c331579e2",
-      "title": "ChatGPT Enterprise 现已在 AWS Marketplace 中提供",
-      "oneLiner": "ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。",
-      "summary": {
-        "oneSentence": "ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。",
-        "bullets": [
-          "ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/chatgpt-enterprise-aws-marketplace"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。"
-      ],
-      "highlights": [
-        "ChatGPT Enterprise 现已通过 AWS Marketplace 提供，帮助组织通过现有的 AWS 采购和计费关系简化采购。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "ChatGPT Enterprise now available in AWS Marketplace",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "ChatGPT Enterprise now available in AWS Marketplace"
-      },
-      "raw": {
-        "title": "ChatGPT Enterprise now available in AWS Marketplace",
-        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-        "fetched": false,
-        "savedAt": "2026-11-10T05:38:44.622Z"
-      }
-    },
-    {
-      "id": "sig-f37b680abc",
-      "title": "控制室：一个中央系统，用于跟踪和停止我们研究基础设施中的模型工作负载",
-      "oneLiner": "了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。",
-      "summary": {
-        "oneSentence": "了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。",
-        "bullets": [
-          "了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/control-room"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。"
-      ],
-      "highlights": [
-        "了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/control-room",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Control Room: A central system to track and stop model workloads across our research infrastructure"
-      },
-      "raw": {
-        "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-        "url": "https://openai.com/index/control-room",
-        "fetched": false,
-        "savedAt": "2026-11-10T05:38:45.850Z"
-      }
-    },
-    {
-      "id": "sig-c0887ea342",
-      "title": "什么是 API 端点？实用指南",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 获取 API 密钥 了解更多 在此页面",
-          "API（应用程序编程接口）端点是 API 接收请求并发回响应的特定 URL。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/what-is-an-api-endpoint"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 获取 API 密钥 了解更多 博客资源 什么是 API 端点？连接软件指南 作者：Jack Limebear 发布日期：2026 年 11 月 9 日 最后更新日期：2026 年 11 月 10 日 听 听这篇文章",
-        "0:00 1.0x 获取 API 密钥 了解更多 在此页面",
-        "API（应用程序编程接口）端点是 API 接收请求并发回响应的特定 URL。",
-        "API 端点充当应用程序连接到服务器以请求数据或运行命令的确切 Web 地址。虽然传统架构仍在使用，但现代应用程序依赖 REST API 来处理跨不同服务的 HTTP 请求。",
-        "本指南介绍了端点如何处理请求、如何格式化调用以及如何在生产环境中维护 API 端点安全。我们还将向您展示如何使用 ElevenAPI 干净地连接您的系统，并交付可用于生产的音频工作流程。",
-        "API 端点是 API 用于接收请求和返回响应的数字位置。客户端应用程序使用绑定到此端点的特定 URL 来访问服务器资源。",
-        "每个端点路由通过将 HTTP 方法与资源路径配对来处理不同的交互。客户端向该路由发送请求，服务器在发送带有状态代码的响应之前处理数据。",
-        "例如，当应用程序请求用户元数据或提交数据负载时，它会向 API 服务器上托管的指定端点 URL 发送 HTTP 请求。",
-        "虽然术语 API、API 端点和 URL 经常一起使用，但它们代表软件架构的不同组件。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 获取 API 密钥 了解更多 在此页面"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "What Is an API Endpoint? A Practical Guide",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/what-is-an-api-endpoint",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "What Is an API Endpoint? A Practical Guide"
-      },
-      "raw": {
-        "title": "What is an API endpoint? A guide to connected software",
-        "url": "https://elevenlabs.io/blog/what-is-an-api-endpoint",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:38:53.451Z"
-      }
-    },
-    {
-      "id": "sig-278448d5d2",
-      "title": "介绍 ElevenAgents Campaign Manager |十一实验室",
-      "oneLiner": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-      "summary": {
-        "oneSentence": "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "bullets": [
-          "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-          "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root ",
-          "0:00 1.0x 查看 ElevenAgents 联系销售人员 在此页面",
-          "开展外拨营销活动的团队知道，联系和转换联系人需要的不仅仅是列表和拨号器。它需要在正确的时间进行跟进，清楚地了解每个联系人的立场，并控制每个呼叫的保留。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 4,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "ElevenLabs 官网发布：strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://elevenlabs.io/blog/elevenagents-campaign-manager"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模型。",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opacity\"])) [data-navbar=\"_R_hlfiv5ubsnitupfivb_\"] .nav-topbar-item{opacity:0} :root { --header-height: 4rem;跳至内容 产品 解决方案 客户资源 企业定价 登录 注册 联系销售人员 登录 [data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedout\"]{display:none}[data-nav-variant=\"loggedin\"] [data-nav-cta=\"loggedin\"]{display:contents} (function(){var c=document.cookie;var p=document.currentScript.parentElement;if(c.indexOf('xi_website_user=')!==-1){p.dataset.navVariant='loggedin';}})() 查看 ElevenAgents 联系销售博客 产品 ElevenAgents 营销经理负责与每个联系人取得成果 作者：Janpreet Khabra Eli Goodman 发布于 2026 年 11 月 9 日 听 听这篇文章",
-        "0:00 1.0x 查看 ElevenAgents 联系销售人员 在此页面",
-        "开展外拨营销活动的团队知道，联系和转换联系人需要的不仅仅是列表和拨号器。它需要在正确的时间进行跟进，清楚地了解每个联系人的立场，并控制每个呼叫的保留。",
-        "这就是我们推出 ElevenAgents Campaign Manager 的原因，它旨在帮助运营外呼的团队在销售、保留、患者护理、收款、客户服务和招聘方面取得成果。给它你的联系人和结果，例如合格的潜在客户或已确认的预约，它会智能地运行活动以达到目标，随着时间的推移跟踪每个联系人并在接触之间携带上下文。",
-        "取消静音 联系并转化更多联系人 借助 Campaign Manager，您的客服人员可以在您设置的时间内呼叫联系人，并将之前互动的背景信息带入每个呼叫中​​。根据呼叫是否被应答或转到语音信箱，它可能会稍后重试，预订该人要求的时间，或者转移到帐户中的另一个号码或其他人。一旦达到结果或客户要求停止，它就会停止。",
-        "以一家开展续订活动的电信公司为例。代理在周二下午致电订户，但没有得到答复，并安排在您的呼叫窗口内重试。第二次尝试时，她接起电话并说她的女儿负责管理家庭计划。代理人确认女儿已在该帐户中，然后给她打电话，并引导她完成续订。",
-        "Campaign Manager 已与保险、银行、电子商务和其他行业的客户进行测试，运行实时对外营销活动。保险公司使用它来处理整个每日潜在客户列表，并让代理重试无法联系到的联系人。一家欧洲银行正在接触可能对其新信用卡计划、合格利息感兴趣的潜在客户，并将完成每笔销售所需的背景信息移交给客户关系经理。",
-        "过去，我们通常一天会接通 50% 到 60% 的潜在客户。借助 ElevenAgents Campaign Manager，我们完成了 100%，并且语音邮件检测比我们以前的系统要好得多。",
-        "通过全面的活动分析，销售经理可以知道哪些潜在客户是合格的、哪些潜在客户正在处理中、哪些潜在客户今天需要销售代表；保留主管可以查看哪些客户已续订、哪些客户仍在飞行中以及哪些客户要求回电。"
-      ],
-      "highlights": [
-        "strong]:tw-font-normal tw-text-gray-600\"> 隆重推出 11 v4 来认识一下 11 v4，这是我们迄今为止最激动人心的模",
-        "html:has([data-nav-cover=\"_R_hlfiv5ubsnitupfivb_\"][data-open]:not([style*=\"opaci",
-        "0:00 1.0x 查看 ElevenAgents 联系销售人员 在此页面"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Introducing ElevenAgents Campaign Manager | ElevenLabs",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "vertical-audio"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "ElevenLabs",
-        "author": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/elevenagents-campaign-manager",
-        "home": "https://elevenlabs.io/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Introducing ElevenAgents Campaign Manager | ElevenLabs"
-      },
-      "raw": {
-        "title": "ElevenAgents Campaign Manager works every contact to an outcome",
-        "url": "https://elevenlabs.io/blog/elevenagents-campaign-manager",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:39:01.484Z"
-      }
-    },
-    {
-      "id": "sig-23b94c6976",
-      "title": "CodeRabbit 扩展了代理软件开发并将交付量增加了 20 倍",
-      "oneLiner": "CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。",
-      "summary": {
-        "oneSentence": "CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。",
-        "bullets": [
-          "CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/coderabbit-codex-daybreak"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。"
-      ],
-      "highlights": [
-        "CodeRabbit 使用 OpenAI 模型来管理和信任 AI 生成的代码，并使用 Codex 通过相同的工程团队交付 20 倍的软件。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "CodeRabbit scales agentic software development and ships 20x more",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/coderabbit-codex-daybreak",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "CodeRabbit scales agentic software development and ships 20x more"
-      },
-      "raw": {
-        "title": "CodeRabbit scales agentic software development and ships 20x more",
-        "url": "https://openai.com/index/coderabbit-codex-daybreak",
-        "fetched": false,
-        "savedAt": "2026-11-10T05:39:02.728Z"
-      }
-    },
-    {
-      "id": "sig-932fe34bad",
-      "title": "Kuken Industries 在几分钟内搜索 70 年的图纸",
-      "oneLiner": "Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小时。",
-      "summary": {
-        "oneSentence": "Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小时。",
-        "bullets": [
-          "Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小时。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "OpenAI 官网发布：Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小时。",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "关联产品：chatgpt",
-        "actionItems": [
-          "阅读原文（英文）：https://openai.com/index/kuken"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [
-        "chatgpt"
-      ],
-      "content": [
-        "Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小时。"
-      ],
-      "highlights": [
-        "Kuken Industries 使用 OpenAI API 搜索 70 年来的冷却塔图纸。工程师只需 4.5 分钟即可找到维修图纸，而这一时间则缩短为近一个小"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Kuken Industries searches 70 years of drawings in minutes",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "llm"
-      ],
-      "productIds": [
-        "chatgpt"
-      ],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "OpenAI",
-        "author": "OpenAI",
-        "url": "https://openai.com/index/kuken",
-        "home": "https://openai.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Kuken Industries searches 70 years of drawings in minutes"
-      },
-      "raw": {
-        "title": "Kuken Industries searches 70 years of drawings in minutes",
-        "url": "https://openai.com/index/kuken",
-        "fetched": false,
-        "savedAt": "2026-11-10T05:39:03.949Z"
-      }
-    },
-    {
-      "id": "sig-ff1e884cda",
-      "title": "决策模型处理了 26% 的请求； Anthropic 现在以 2:1 赢得新队伍",
-      "oneLiner": "AI 网关生产指数 — 2026 年 11 月",
-      "summary": {
-        "oneSentence": "AI 网关生产指数 — 2026 年 11 月",
-        "bullets": [
-          "AI 网关生产指数 — 2026 年 11 月",
-          "每个月，AI Gateway 在生产应用程序和 AI 实验室之间路由超过 100 万亿个代币。这些流量让我们了解了当今企业和初创企业在语言、决策、语音、图像和视频模型方面的人工智能使用情况。我们每月在此发布。请参阅八月、九月和十月的生产指数报告。",
-          "将链接复制到标题 2026 年 11 月 摘要 在六周内，决策模型增长到四分之一的网关请求，同时占每一美元支出的半美分。十月份，接近三分之一的付费团队使用了它。在每月处理超过 100 亿个代币的团队中，十分之七使用决策模型。",
-          "10 月份，大约 11% 的付费团队使用语音模型，高于 7 月份的 4%。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：AI 网关生产指数 — 2026 年 11 月",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/blog/ai-gateway-production-index-november-2026"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "AI 网关生产指数 — 2026 年 11 月",
-        "每个月，AI Gateway 在生产应用程序和 AI 实验室之间路由超过 100 万亿个代币。这些流量让我们了解了当今企业和初创企业在语言、决策、语音、图像和视频模型方面的人工智能使用情况。我们每月在此发布。请参阅八月、九月和十月的生产指数报告。",
-        "将链接复制到标题 2026 年 11 月 摘要 在六周内，决策模型增长到四分之一的网关请求，同时占每一美元支出的半美分。十月份，接近三分之一的付费团队使用了它。在每月处理超过 100 亿个代币的团队中，十分之七使用决策模型。",
-        "10 月份，大约 11% 的付费团队使用语音模型，高于 7 月份的 4%。",
-        "OpenAI 和 Anthropic 现在在付费团队中所占的份额大致相同，而 10 月份的新团队选择 Anthropic 的比例几乎是二比一。与此同时，自去年 12 月以来，OpenAI 的网关支出份额增加了三分之二。",
-        "超过一半的语言模型请求发送给了不到两个月的模型，而这一数字从不到十分之三增加到了。在典型模型使用高峰后的一个月内，使用该模型的团队中有四分之三已经离开。",
-        "将链接复制到标题 决策模型占所有请求的 26% 生产 AI 分为两个工作：生成和判断。直到最近，当软件需要进行快速调用时，团队可以使用廉价但严格的固定规则，或者智能但缓慢且昂贵的语言模型。",
-        "决策模型现在是第三种选择。它们对选项进行分类、评分或选择，而不是生成文本，每个请求的成本约为语言模型的七十分之一。",
-        "他们于 9 月中旬抵达 AI Gateway，现在有来自 8 个不同供应商的 15 种决策模型。 10 月份，AI Gateway 上近三分之一的付费团队使用了决策模型。大约 11% 的付费团队使用决策模型，但没有向文本生成模型发送单个请求。",
-        "决策模型的每个代币成本要低得多，而且给出的答案也非常简短，因此，尽管他们在 10 月份收到了大约四分之一的网关请求，但它们只占总支出的 0.53%。"
-      ],
-      "highlights": [
-        "AI 网关生产指数 — 2026 年 11 月",
-        "每个月，AI Gateway 在生产应用程序和 AI 实验室之间路由超过 100 万亿个代币。这些流量让我们了解了当今企业和初创企业在语言、决策、语音、图像和视",
-        "将链接复制到标题 2026 年 11 月 摘要 在六周内，决策模型增长到四分之一的网关请求，同时占每一美元支出的半美分。十月份，接近三分之一的付费团队使用了它。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "Decision models take 26% of requests; Anthropic now wins new teams 2:1",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "Decision models take 26% of requests; Anthropic now wins new teams 2:1"
-      },
-      "raw": {
-        "title": "Decision models take 26% of requests; Anthropic now wins new teams 2:1",
-        "url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:39:11.661Z"
-      }
-    },
-    {
-      "id": "sig-d9a12df5a5",
-      "title": "GLM 5.3 Flash 现已在 Token Pass 中提供 - Vercel",
-      "oneLiner": "Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）。 GLM 5.3 Flash 是 Z.ai 的原生多模式编码模型，具有 1M ",
-      "summary": {
-        "oneSentence": "Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）。 GLM 5.3 Flash 是 Z.ai 的原生多模式编码模型，具有 1M ",
-        "bullets": [
-          "Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）。 GLM 5.3 Flash 是 Z.ai 的原生多模式编码模型，具有 1M 令牌上下文窗口。",
-          "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、 Pi 、 Cline 、命令代码等）一起使用，或者使用 AI SDK 构建您自己的代理，默认情况下启用零数据保留。",
-          "从团队 AI Gateway 仪表板的“令牌通行证”页面添加 GLM 5.3 Flash，或阅读“令牌通行证”文档进行设置。"
-        ],
-        "audience": "AI 产品学习者",
-        "readMinutes": 3,
-        "keywords": []
-      },
-      "insight": {
-        "mainInsight": "Vercel AI 官网发布：Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）。 GLM 5.3 Flash 是 Z.ai 的原生多模式编码模型，具有 1M ",
-        "whyNow": "",
-        "problem": "",
-        "trend": "",
-        "differentiation": "",
-        "outlook": ""
-      },
-      "learning": {
-        "whyImportant": "官方一手信息，适合了解产品方向与能力边界。",
-        "productDesign": "",
-        "relevance": "",
-        "actionItems": [
-          "阅读原文（英文）：https://vercel.com/changelog/glm-5-3-flash-is-now-available-in-token-pass"
-        ]
-      },
-      "tags": [],
-      "importance": {
-        "stars": 4,
-        "reason": "官网一手发布",
-        "readMinutes": 5
-      },
-      "affectedProductIds": [],
-      "content": [
-        "Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）。 GLM 5.3 Flash 是 Z.ai 的原生多模式编码模型，具有 1M 令牌上下文窗口。",
-        "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、 Pi 、 Cline 、命令代码等）一起使用，或者使用 AI SDK 构建您自己的代理，默认情况下启用零数据保留。",
-        "从团队 AI Gateway 仪表板的“令牌通行证”页面添加 GLM 5.3 Flash，或阅读“令牌通行证”文档进行设置。"
-      ],
-      "highlights": [
-        "Token Pass 现在包括 GLM 5.3 Flash，以及 Kimi K3、GLM 5.3 和 DeepSeek V4.1 Flash（即将推出更多型号）",
-        "Token Pass 是 Pro 团队每月 30 美元的订阅，每月提供 80 美元的积分，并通过 AI Gateway 运行。将其与任何编码代理（例如 fx 、",
-        "从团队 AI Gateway 仪表板的“令牌通行证”页面添加 GLM 5.3 Flash，或阅读“令牌通行证”文档进行设置。"
-      ],
-      "translated": true,
-      "translateMethod": "google",
-      "originalTitle": "GLM 5.3 Flash is now available in Token Pass - Vercel",
-      "originalLang": "en",
-      "date": "2026-11-09",
-      "categoryIds": [
-        "agent-code"
-      ],
-      "productIds": [],
-      "source": {
-        "type": "blog",
-        "group": "company",
-        "name": "Vercel AI",
-        "author": "Vercel",
-        "url": "https://vercel.com/changelog/glm-5-3-flash-is-now-available-in-token-pass",
-        "home": "https://vercel.com/blog",
-        "lang": "en",
-        "translated": true,
-        "translateMethod": "google",
-        "originalTitle": "GLM 5.3 Flash is now available in Token Pass - Vercel"
-      },
-      "raw": {
-        "title": "GLM 5.3 Flash is now available in Token Pass",
-        "url": "https://vercel.com/changelog/glm-5-3-flash-is-now-available-in-token-pass",
-        "fetched": true,
-        "savedAt": "2026-11-10T05:39:15.087Z"
       }
     }
   ]
